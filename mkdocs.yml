@@ -1,0 +1,10 @@
+﻿site_name: Otros
+site_url: http://cc.ahora.es/docs/products/otros/
+docs_dir: docs
+theme:
+  name: material
+nav:
+  - Inicio: index.md
+  - ERP personalizaciones ahoraSCO:
+      - Inicio: ERP personalizaciones_ahoraSCO/Ahora procesos_ahoraSCO/Librería.md
+
