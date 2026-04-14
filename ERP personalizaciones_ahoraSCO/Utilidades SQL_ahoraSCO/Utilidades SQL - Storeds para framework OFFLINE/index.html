@@ -1,0 +1,1048 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="http://cc.ahora.es/docs/products/otros/ERP%20personalizaciones_ahoraSCO/Utilidades%20SQL_ahoraSCO/Utilidades%20SQL%20-%20Storeds%20para%20framework%20OFFLINE/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Utilidades SQL - Storeds para framework OFFLINE - Otros</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#utilidades-sql-storeds-para-framework-offline" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Otros" class="md-header__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Otros
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Utilidades SQL - Storeds para framework OFFLINE
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Otros" class="md-nav__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Otros
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ERP personalizaciones ahoraSCO
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ERP personalizaciones ahoraSCO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Ahora%20procesos_ahoraSCO/Librer%C3%ADa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#utilidades-sql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Utilidades SQL
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Utilidades SQL">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#autor-daniel-ernesto-lutz-llano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autor: Daniel Ernesto Lutz Llano
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="utilidades-sql-storeds-para-framework-offline">Utilidades SQL - Storeds para framework OFFLINE</h1>
+<h3 id="_1"></h3>
+<h3 id="utilidades-sql">Utilidades SQL</h3>
+<p>Storeds necesarias en el modelo de datos para el generador de aplicaciones offline.</p>
+<p>Ver código ejemplo</p>
+<pre><code class="language-sql">--STOREDS APP OFFLINE
+IF EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[splitJSONstring]') AND type in (N'FN', N'IF', N'TF', N'FS', N'FT'))
+DROP FUNCTION [dbo].[splitJSONstring]
+GO
+
+CREATE FUNCTION [dbo].[splitJSONstring] ( @stringToSplit NVARCHAR(MAX) )
+RETURNS
+ @returnList TABLE ([id] int identity,[Name] [nvarchar] (max))
+AS
+ BEGIN
+
+ DECLARE @name NVARCHAR(MAX)
+ DECLARE @pos INT
+ DECLARE @separator NVARCHAR(MAX)=N'},{'
+
+ WHILE CHARINDEX(@separator, @stringToSplit) &gt; 0
+ BEGIN
+ SELECT @pos = CHARINDEX(@separator, @stringToSplit)
+ SELECT @name = SUBSTRING(@stringToSplit, 1, @pos)
+
+ INSERT INTO @returnList
+ SELECT @name
+
+ SELECT @stringToSplit = SUBSTRING(@stringToSplit, @pos + 2, LEN(@stringToSplit)- @pos)
+ END
+
+ INSERT INTO @returnList
+ SELECT @stringToSplit
+
+ RETURN
+END
+
+GO
+
+IF EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[pNet_funParseJSON]') AND type in (N'P', N'PC'))
+DROP PROCEDURE [dbo].[pNet_funParseJSON]
+GO
+
+CREATE PROCEDURE [dbo].[pNet_funParseJSON]( @JSON NVARCHAR(MAX))
+/*
+RETURNS @hierarchy table
+(
+ element_id int IDENTITY(1, 1) NOT NULL, /* internal surrogate primary key gives the order of parsing and the list order */
+ parent_id int, /* if the element has a parent then it is in this column. The document is the ultimate parent, so you can get the structure from recursing from the document */
+ object_id int, /* each list or object has an object id. This ties all elements to a parent. Lists are treated as objects here */
+ name nvarchar(2000), /* the name of the object */
+ stringvalue nvarchar(max) NULL, /*the string representation of the value of the element. */
+ valuetype nvarchar(100) NOT null /* the declared type of the value represented as a string in stringvalue*/
+)
+ */
+AS
+
+BEGIN
+ DECLARE
+ @firstobject int, --the index of the first open bracket found in the JSON string
+ @opendelimiter int,--the index of the next open bracket found in the JSON string
+ @nextopendelimiter int,--the index of subsequent open bracket found in the JSON string
+ @nextclosedelimiter int,--the index of subsequent close bracket found in the JSON string
+ @type nvarchar(10),--whether it denotes an object or an array
+ @nextclosedelimiterChar CHAR(1),--either a '}' or a ']'
+ @contents nvarchar(MAX), --the unparsed contents of the bracketed expression
+ @start int, --index of the start of the token that you are parsing
+ @end int,--index of the end of the token that you are parsing
+ @param int,--the parameter at the end of the next Object/Array token
+ @endofname int,--the index of the start of the parameter at end of Object/Array token
+ @token nvarchar(max),--either a string or object
+ @value nvarchar(MAX), -- the value as a string
+ @name nvarchar(200), --the name as a string
+ @parent_id int,--the next parent ID to allocate
+ @lenjson int,--the current length of the JSON String
+ @characters NCHAR(62),--used to convert hex to decimal
+ @result BIGINT,--the value of the hex symbol being parsed
+ @index SMALLINT,--used for parsing the hex value
+ @escape int --the index of the next escape character
+
+ /* in this temporary table we keep all strings, even the names of the elements, since they are 'escaped'
+ * in a different way, and may contain, unescaped, brackets denoting objects or lists. These are replaced in
+ * the JSON string by tokens representing the string
+ */
+
+ if object_id('tempdb..#strings') is not null begin
+ DROP TABLE #strings
+ END
+
+ if object_id('tempdb..#hierarchy') is not null begin
+ DROP TABLE #hierarchy
+ END
+
+ if object_id('tempdb..#substitutions') is not null begin
+ DROP TABLE #substitutions
+ END
+
+ if object_id('tempdb..#splits') is not null begin
+ DROP TABLE #splits
+ END
+
+create table #hierarchy
+(
+ element_id int IDENTITY(1, 1) NOT NULL, /* internal surrogate primary key gives the order of parsing and the list order */
+ parent_id int, /* if the element has a parent then it is in this column. The document is the ultimate parent, so you can get the structure from recursing from the document */
+ object_id int, /* each list or object has an object id. This ties all elements to a parent. Lists are treated as objects here */
+ name nvarchar(2000), /* the name of the object */
+ stringvalue nvarchar(max) NULL, /*the string representation of the value of the element. */
+ valuetype nvarchar(100) NOT null /* the declared type of the value represented as a string in stringvalue*/
+)
+
+ CREATE TABLE #strings
+ (
+ string_id int IDENTITY(1, 1) PRIMARY KEY,
+ stringvalue nvarchar(MAX)
+ )
+
+ create table #substitutions (
+ from_string varchar(5) not null primary key,
+ to_string varchar(5) not null
+ )
+
+ create table #splits (
+ id int identity(1,1) primary key,
+ string nvarchar(max)
+ )
+
+ insert into #substitutions(from_string,to_string)
+ SELECT '\&quot;' AS from_string, '&quot;' AS to_string
+ UNION ALL
+ SELECT '\\', '\'
+ UNION ALL
+ SELECT '\/', '/'
+ UNION ALL
+ SELECT '\b', CHAR(08)
+ UNION ALL
+ SELECT '\f', CHAR(12)
+ UNION ALL
+ SELECT '\n', CHAR(10)
+ UNION ALL
+ SELECT '\r', CHAR(13)
+ UNION ALL
+ SELECT '\t', CHAR(09)
+
+insert into #splits(string)
+ select name from dbo.splitJSONstring(@json)
+ order by id
+
+--SELECT * FROM #SPLITS
+
+ declare @idstring int
+ declare @nextjson nvarchar(max)=N''
+
+ while exists(
+ select 1 from #splits
+ ) begin
+
+ SELECT TOP 1
+ @JSON = STRING,
+ @IDSTRING = ID,
+ @firstobject =null,
+ @opendelimiter = null,
+ @nextopendelimiter = null,
+ @nextclosedelimiter = null,
+ @type = null,
+ @nextclosedelimiterChar =null,
+ @contents =null,
+ @start =null,
+ @end =null,
+ @param =null,
+ @endofname =null,
+ @token =null,
+ @value =null,
+ @name =null,
+ @parent_id =null,
+ @lenjson =null,
+ @characters=null,
+ @result =null,
+ @index =null,
+ @escape =null
+
+ FROM #splits ORDER BY Id
+
+ --print cast(@IDSTRING as varchar(10))
+
+/* initialise the characters to convert hex to ascii */
+ SELECT
+ @characters = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ',
+ @parent_id = 0;
+
+/* firstly we process all strings. This is done because [{} and ] aren't escaped in strings, which complicates an iterative parse. */
+ WHILE 1 = 1 /* forever until there is nothing more to do */
+ BEGIN
+ --print cast(@start as varchar(10))
+ SELECT @start = PATINDEX('%[^a-zA-Z][&quot;]%', @json collate SQL_Latin1_General_CP850_Bin); /* next delimited string */
+ IF @start = 0 BREAK /*no more so drop through the WHILE loop */
+ IF SUBSTRING(@json, @start+1, 1) = '&quot;'
+ BEGIN /* Delimited name */
+ SET @start = @start+1;
+ SET @end = PATINDEX('%[^\][&quot;]%', RIGHT(@json, LEN(@json+'|')-@start) collate SQL_Latin1_General_CP850_Bin);
+ END
+
+ IF @end = 0 /*no end delimiter to last string*/
+ BREAK /* no more */
+
+ SELECT @token = SUBSTRING(@json, @start+1, @end-1)
+
+ /* now put in the escaped control characters */
+ SELECT @token = REPLACE(@token, from_string, to_string)
+ FROM #substitutions
+ /*
+ (
+ SELECT '\&quot;' AS from_string, '&quot;' AS to_string
+ UNION ALL
+ SELECT '\\', '\'
+ UNION ALL
+ SELECT '\/', '/'
+ UNION ALL
+ SELECT '\b', CHAR(08)
+ UNION ALL
+ SELECT '\f', CHAR(12)
+ UNION ALL
+ SELECT '\n', CHAR(10)
+ UNION ALL
+ SELECT '\r', CHAR(13)
+ UNION ALL
+ SELECT '\t', CHAR(09)
+ ) substitutions
+ */
+
+ SELECT @result = 0, @escape = 1
+
+ /*Begin to take out any hex escape codes*/
+ WHILE @escape &gt; 0
+ BEGIN
+ /* find the next hex escape sequence */
+ SELECT
+ @index = 0,
+ @escape = PATINDEX('%\x[0-9a-f][0-9a-f][0-9a-f][0-9a-f]%', @token collate SQL_Latin1_General_CP850_Bin)
+
+ IF @escape &gt; 0 /* if there is one */
+ BEGIN
+ WHILE @index  0
+ BEGIN /* WHILE PATINDEX */
+ IF @type = 'object' /*it will be a 0-n list containing a string followed by a string, number,boolean, or null*/
+ BEGIN
+ SELECT @end = CHARINDEX(':', ' '+@contents) /*if there is anything, it will be a string-based name.*/
+ SELECT @start = PATINDEX('%[^A-Za-z@][@]%', ' '+@contents collate SQL_Latin1_General_CP850_Bin) /*AAAAAAAA*/
+
+ SELECT
+ @token = SUBSTRING(' '+@contents, @start + 1, @end - @start - 1),
+ @endofname = PATINDEX('%[0-9]%', @token collate SQL_Latin1_General_CP850_Bin),
+ @param = RIGHT(@token, LEN(@token)-@endofname+1)
+
+ SELECT
+ @token = LEFT(@token, @endofname - 1),
+ @contents = RIGHT(' ' + @contents, LEN(' ' + @contents + '|') - @end - 1)
+
+ SELECT @name = stringvalue
+ FROM #strings
+ WHERE string_id = @param /*fetch the name*/
+
+ END
+ ELSE
+ BEGIN
+ SELECT @name = null
+ END
+
+ SELECT @end = CHARINDEX(',', @contents) /*a string-token, object-token, list-token, number,boolean, or null*/
+
+ IF @end = 0
+ SELECT @end = PATINDEX('%[-A-Za-z0-9@+.e][^-A-Za-z0-9@+.e]%', @contents+' ' collate SQL_Latin1_General_CP850_Bin) + 1
+
+ SELECT @start = PATINDEX('%[^-A-Za-z0-9@+.e][-A-Za-z0-9@+.e]%', ' ' + @contents collate SQL_Latin1_General_CP850_Bin)
+ /*select @start,@end, LEN(@contents+'|'), @contents */
+
+ SELECT
+ @value = RTRIM(SUBSTRING(@contents, @start, @end-@start)),
+ @contents = RIGHT(@contents + ' ', LEN(@contents+'|') - @end)
+
+ IF SUBSTRING(@value, 1, 7) = '@object'
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, object_id, valuetype)
+
+ SELECT @name, @parent_id, SUBSTRING(@value, 8, 5),
+ SUBSTRING(@value, 8, 5), 'object'
+
+ ELSE
+ IF SUBSTRING(@value, 1, 6) = '@array'
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, object_id, valuetype)
+
+ SELECT @name, @parent_id, SUBSTRING(@value, 7, 5), SUBSTRING(@value, 7, 5), 'array'
+
+ ELSE
+ IF SUBSTRING(@value, 1, 7) = '@string'
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
+
+ SELECT @name, @parent_id, stringvalue, 'string'
+ FROM #strings
+ WHERE string_id = SUBSTRING(@value, 8, 5)
+
+ ELSE
+ IF @value IN ('true', 'false')
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
+
+ SELECT @name, @parent_id, @value, 'boolean'
+
+ ELSE
+ IF @value = 'null'
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
+
+ SELECT @name, @parent_id, null, 'null'
+
+ ELSE
+ IF PATINDEX('%[^0-9]%', @value collate SQL_Latin1_General_CP850_Bin) &gt; 0
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
+
+ SELECT @name, @parent_id, @value, 'real'
+
+ ELSE
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
+
+ SELECT @name, @parent_id, @value, 'int'
+ END /* WHILE PATINDEX */
+ END /* WHILE 1=1 forever until there is nothing more to do */
+
+ INSERT INTO #hierarchy (name, parent_id, stringvalue, object_id, valuetype)
+ SELECT '-', NULL, '', @parent_id - 1, @type
+
+select * from #hierarchy
+
+END
+
+GO
+
+if exists (select * from sys.tables where name = 'Net_Offline_Sync') begin
+drop table Net_Offline_Sync
+end
+go
+
+/****** Object: Table [dbo].[Net_Offline_Sync] Script Date: 22/02/2016 9:42:43 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Net_Offline_Sync](
+ [IdSync] [int] IDENTITY(1,1) NOT NULL,
+ [IdApp] [nvarchar](50) NOT NULL,
+ [FechaSync] [smalldatetime] NOT NULL CONSTRAINT [DF_Net_Offline_Sync_FechaSync] DEFAULT (getdate()),
+ [Usuario] [nvarchar](150) NOT NULL,
+ [JsonValue] [nvarchar](max) NOT NULL,
+ [Finalizado] [bit] NOT NULL CONSTRAINT [DF_Net_Offline_Sync_Finalizado] DEFAULT ((0)),
+ [Error] [bit] NOT NULL CONSTRAINT [DF_Net_Offline_Sync_Error] DEFAULT ((0)),
+ [ErrorDesc] [nvarchar](max) NULL,
+ [SyncGUID] [uniqueidentifier] NOT NULL,
+ [IdEmpleado] [int] NOT NULL CONSTRAINT [DF_Net_Offline_Sync_IdEmpleado] DEFAULT ((0)),
+ CONSTRAINT [PK_Net_Offline_Sync] PRIMARY KEY CLUSTERED
+(
+ [IdSync] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+
+if exists (select * from sys.types where name = 'JSONHierarchy' ) begin
+ drop type JSONHierarchy
+end
+go
+/****** Object: UserDefinedTableType [dbo].[JSONHierarchy] Script Date: 22/02/2016 9:45:11 ******/
+CREATE TYPE [dbo].[JSONHierarchy] AS TABLE(
+ [element_id] [int] NOT NULL,
+ [parent_ID] [int] NULL,
+ [Object_ID] [int] NULL,
+ [NAME] [nvarchar](2000) NULL,
+ [StringValue] [nvarchar](max) NULL,
+ [ValueType] [varchar](10) NOT NULL
+)
+GO
+
+IF EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[pNet_offline_sync]') AND type in (N'P', N'PC'))
+DROP PROCEDURE [dbo].[pNet_offline_sync]
+GO
+
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE Procedure [dbo].[pNet_offline_sync]
+
+@SyncGUID nvarchar(max),
+
+@StoredRet nvarchar(150)
+
+as
+
+BEGIN
+
+declare @Json nvarchar(max)
+
+select @Json='{'+jsonvalue+'}' from net_offline_sync where convert(nvarchar(max),syncGUID)=@SyncGUID
+
+DECLARE @TabPropiedades JSONHierarchy;
+insert into @TabPropiedades
+--select * from dbo.funParseJson(@Json)
+exec pNet_funParseJSON @json
+
+declare @Fields as nvarchar(max)
+
+declare @Ids as nvarchar(max)
+
+declare @name as nvarchar(max)
+
+declare CursorPivot CURSOR for
+
+SELECT
+
+name,
+
+'Select top 1 @FieldsRET=left(S,len(s)-1) from (SELECT parent_id,replace(replace(convert(varchar(max),(SELECT convert(varchar(max),name)
+
+FROM @TabPropiedades A WHERE A.parent_id = B.parent_id FOR XML PATH(''name''), TYPE)),'''',''''),'''','','') S
+
+FROM @TabPropiedades B where parent_id in (select object_id from @TabPropiedades where parent_id ='+convert(varchar,object_id)+')) Oper' as Fields,
+
+'Select distinct @IdsRET=left(S,len(s)-1) from(
+
+SELECT replace(replace(convert(varchar(max),(SELECT convert(varchar(max),parent_id)
+
+FROM (select distinct parent_id from @TabPropiedades A where parent_id in (select object_id from @TabPropiedades where parent_id ='+convert(varchar,object_id)+') ) X
+
+FOR XML PATH(''parent_id''), TYPE)),''
+'',''''),''
+'','','') S
+
+) Oper' as Ids
+
+FROM @TabPropiedades where parent_id =(select object_id FROM @TabPropiedades where parent_id is null)
+
+OPEN CursorPivot
+
+FETCH NEXT FROM CursorPivot INTO @name,@Fields, @Ids
+
+declare @SqlPivot as nvarchar(max)
+
+set @sqlpivot=''
+
+DECLARE @ParmDefinition nvarchar(500);
+
+WHILE @@FETCH_STATUS = 0 BEGIN
+
+declare @FieldsRet as nvarchar(max)
+
+declare @IdsRET as nvarchar(max)
+
+SET @ParmDefinition = N'@TabPropiedades JSONHierarchy readonly, @FieldsRet varchar(max) OUTPUT';
+
+ EXECUTE sp_executesql @fields, @ParmDefinition, @tabpropiedades = @tabpropiedades, @FieldsRet=@FieldsRet OUTPUT;
+
+SET @ParmDefinition = N'@TabPropiedades JSONHierarchy readonly, @IdsRET varchar(max) OUTPUT';
+
+ EXECUTE sp_executesql @Ids, @ParmDefinition, @tabpropiedades = @tabpropiedades, @IdsRET=@IdsRET OUTPUT;
+
+set @SqlPivot=@SqlPivot+'
+
+ SELECT parent_ID,'+@FieldsRET+'
+
+ INTO #'+@name+'
+
+ FROM
+
+ (SELECT parent_ID,name,stringValue
+
+ FROM @TabPropiedades where parent_ID in ('+@IdsRET+') ) p
+
+ PIVOT
+
+ (
+
+ MAX (stringValue)
+
+ FOR NAME IN ('+@FieldsRET+')
+
+ ) AS pvt
+
+ ORDER BY parent_ID;'
+
+FETCH NEXT FROM CursorPivot INTO @name,@Fields, @Ids
+
+END
+
+CLOSE CursorPivot
+
+DEALLOCATE CursorPivot
+
+set @SqlPivot = @SqlPivot +';exec '+@StoredRet+''''+@SyncGUID+''''
+
+SET @ParmDefinition = N'@TabPropiedades JSONHierarchy readonly';
+
+EXECUTE sp_executesql @SqlPivot, @ParmDefinition, @tabpropiedades = @tabpropiedades;
+
+return -1
+
+END
+
+GO
+
+--esta stored va en ambas BBDD
+
+if exists (select * from sys.procedures where name = 'CRM_GetJSON') begin
+ drop procedure [CRM_GetJSON]
+end
+GO
+
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE PROCEDURE [dbo].[CRM_GetJSON] (
+@ParameterSQL AS VARCHAR(MAX)
+)
+AS
+BEGIN
+SET ANSI_NULLS ON
+SET QUOTED_IDENTIFIER ON
+
+DECLARE @SQL NVARCHAR(MAX)
+DECLARE @XMLString VARCHAR(MAX)
+DECLARE @XML XML
+DECLARE @Paramlist NVARCHAR(1000)
+SET @Paramlist = N'@XML XML OUTPUT'
+SET @SQL = 'WITH PrepareTable (XMLString) '
+SET @SQL = @SQL + 'AS ( '
+SET @SQL = @SQL + @ParameterSQL+ ' FOR XML PATH(''row''), ROOT(''table'') , ELEMENTS XSINIL '
+SET @SQL = @SQL + ') '
+SET @SQL = @SQL + 'SELECT @XML = XMLString FROM PrepareTable '
+
+EXEC sp_executesql @SQL, @Paramlist, @XML=@XML OUTPUT
+
+SET @XMLString = CAST(@XML AS VARCHAR(MAX))
+
+ SET @XMLString=REPLACE(@XMLString,'xsi:nil=&quot;True&quot;','')
+
+DECLARE @JSON VARCHAR(MAX)
+DECLARE @JSONROW VARCHAR(MAX)
+DECLARE @Row VARCHAR(MAX)
+DECLARE @RowStart INT
+DECLARE @RowEnd INT
+DECLARE @FieldStart INT
+DECLARE @FieldEnd INT
+DECLARE @KEY VARCHAR(MAX)
+DECLARE @Value VARCHAR(MAX)
+
+DECLARE @StartRoot VARCHAR(100); SET @StartRoot = ''
+DECLARE @EndRoot VARCHAR(100); SET @EndRoot = ''
+DECLARE @StartField VARCHAR(100); SET @StartField = ''
+DECLARE @TabRows TABLE(Valor varchar(MAX))
+
+SET @RowStart = CharIndex(@StartRoot, @XMLString, 0)
+SET @JSON = ''
+
+WHILE @RowStart &gt; 0
+BEGIN
+ SET @RowStart = @RowStart+Len(@StartRoot)
+ SET @RowEnd = CharIndex(@EndRoot, @XMLString, @RowStart)
+ SET @Row = SubString(@XMLString, @RowStart, @RowEnd-@RowStart)
+ SET @JSON = @JSON+'{'
+ SET @JSONROW=''
+ -- for each row
+ SET @FieldStart = CharIndex(@StartField, @Row, 0)
+ WHILE @FieldStart &gt; 0
+ BEGIN
+ -- parse node key
+ SET @FieldStart = @FieldStart+Len(@StartField)
+ SET @FieldEnd = CharIndex(@EndField, @Row, @FieldStart)
+ SET @KEY = SubString(@Row, @FieldStart, @FieldEnd-@FieldStart)
+
+ IF RIGHT(@KEY,1)='/' BEGIN --Valor NULL
+ SET @KEY=LEFT(@KEY,LEN(@KEY)-1)
+
+SET @JSONROW= @JSONROW+'&quot;'+@KEY+'&quot;:null,'
+ END ELSE BEGIN
+
+-- parse node value
+ SET @FieldStart = @FieldEnd+1
+ SET @FieldEnd = CharIndex('0
+ SET @JSONROW =',{'+ SubString(@JSONROW, 0, LEN(@JSONROW))+'}'
+
+ INSERT INTO @TabRows(Valor)
+ VALUES(@JSONROW)
+
+--/ for each row
+
+ SET @RowStart = CharIndex(@StartRoot, @XMLString, @RowEnd)
+END
+
+select '[' + STUFF((
+ select
+ Valor
+ from @TabRows
+ for xml path(''), type
+ ).value('.', 'varchar(max)'), 1, 1, '') + ']' Json
+
+END
+GO
+</code></pre>
+<h5 id="autor-daniel-ernesto-lutz-llano">Autor: Daniel Ernesto Lutz Llano</h5>
+<p><a href="./" title="Teclas de acceso rápido"></a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
