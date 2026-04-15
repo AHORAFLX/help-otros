@@ -1,0 +1,408 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="http://cc.ahora.es/docs/products/otros/TPV/TPV%20-%20Personalizador/TPV%20-%20Caso%20pr%C3%A1ctico%203-%20Mostrar%20el%20saldo%20pendiente%20del%20cliente/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>TPV - Caso práctico 3: Mostrar el saldo pendiente del cliente. - Otros</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tpv-caso-practico-3-mostrar-el-saldo-pendiente-del-cliente" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Otros" class="md-header__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Otros
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              TPV - Caso práctico 3: Mostrar el saldo pendiente del cliente.
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Otros" class="md-nav__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Otros
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="tpv-caso-practico-3-mostrar-el-saldo-pendiente-del-cliente">TPV - Caso práctico 3: Mostrar el saldo pendiente del cliente.</h1>
+<p>En este caso práctico vamos a añadir una ventana con el saldo pendiente del cliente, si lo tuviera, al cambiar el cliente del ticket. Es importante tener en cuenta que se trata de un ejemplo genérico. Si lo quieres implementar en tu entorno debes asegurarte de que estás obteniendo los datos deseados.</p>
+<p>A rasgos generales, vamos a necesitar:</p>
+<ul>
+<li>Un modelo que muestre la información</li>
+<li>Un subproceso que muestre el modelo y continúe el flujo de la operativa estándar --&gt; un proceso para encapsularlo --&gt; un menú para llamarlo.</li>
+<li>Modificar el proceso estándar en el que se quiere insertar</li>
+<li>Una vista que devuelva los datos deseados</li>
+</ul>
+<p>Antes de comenzar con el personalizador, crearemos la vista en la base de datos. Para continuar, debemos asegurarnos de que el resultado que devuelve es el deseado. Así, luego será más fácil comprobar que nuestra personalización es correcta.</p>
+<pre><code class="language-sql">-- Crea la vista con las necesidades del cliente
+CREATE VIEW [dbo].[vpers_Clientes_Efectos_Pdtes] AS
+
+      select sum(pendienteeuros) as Saldo, idcliente from VClientes_Efectos_Pdtes group by idcliente
+
+    GO
+
+    -- Asigna permisos a la vista que acabas de crear
+    zpermisos 'vpers_Clientes_Efectos_Pdtes'
+
+
+    GO
+
+</code></pre>
+<p>En nuestro caso, queremos un botón en el formulario que ponga 'Continuar' para seguir con el ticket de venta, por lo que vamos a prepararlo antes que el modelo, así, cuando editemos el modelo, lo haremos sin interrupciones. Para ello necesitaremos un subproceso, un proceso y un menú, por ese orden</p>
+<p>Crearemos un subproceso llamado 'Pers - Cerrar y continuar' con los siguientes parámetros: </p>
+<p><img alt="" src="../../../docs_assets/images/QVFiPHWDqk6aLPHlCCSeHrl4XO5wGZ2ExQ.png" /></p>
+<p>A continuación crearemos un proceso en el área Formulario llamado 'Pers - Continuar' que llame al subproceso que acabamos de crear</p>
+<p><img alt="" src="../../../docs_assets/images/fQxBugeliNC0bxbfBu9JkWmPA5mOqDbhXw.png" /></p>
+<p>Por último, antes de pasar al modelo, tenemos que crear un menú llamado 'Pers - Mnu Continuar' que ejecute el proceso recién creado</p>
+<p><img alt="" src="../../../docs_assets/images/AyvoGzuzoBrfOGxPQucY38_2590dszJxZw.png" /></p>
+<p>Una vez creada la vista y el menú, comenzamos con el modelo. </p>
+<p>En primer lugar, crearemos un nuevo modelo de petición de datos con los siguientes parámetros:</p>
+<p><img alt="" src="../../../docs_assets/images/Yh7TO4YhyxmgT24Bs7bV3c7ZKSBUQj1g4w.png" /></p>
+<p>En origen de datos debemos crear uno nuevo, por lo que le daremos al botón "nuevo " y lo configuraremos de la siguiente forma:</p>
+<ul>
+<li>Tipo de origen de datos : Vista</li>
+<li>Área : Compras</li>
+<li>Descripción : Clientes efectos pendientes</li>
+<li>Etiqueta : Efectos pendientes</li>
+<li>Origen de datos : vpers_Clientes_Efectos_Pdtes</li>
+<li>Filtro : IdCliente = '{{IdCliente}'</li>
+</ul>
+<p><img alt="" src="../../../docs_assets/images/Qn798X3R8gDRYOYBkkp9YZvfDP8Ut4VvpA.png" /></p>
+<p>Ahora, vamos a diseñar el formulario. No nos vamos a detener demasiado en este punto, ya que depende mucho del gusto y necesidades personales. En nuestro caso, tenemos el siguiente esquema:</p>
+<p><img alt="" src="../../../docs_assets/images/qqIpYHywCTt-NYBw4tuaEKhDgKzdMjdtGQ.png" /></p>
+<p>En cuanto al tamaño de los componentes del modelo, casi todos los componentes tienen unos tamaños de 0px o 100%, esto quiere decir que el componente se adaptará a la sección que lo contiene</p>
+<ul>
+<li>Frame flotante: Ancho = 500 px</li>
+<li>Sección Pie de página: Alto = 100 px</li>
+</ul>
+<p>Como queremos que nuestro formulario muestre el cliente al que refiere el saldo, debemos indicarlo en los parámetros del input correspondiente. Para ello, en el campo Valor, pondremos @Cliente. Este valor, al igual que el @IdCliente del modelo, se obtiene directamente del proceso de cambio de cliente. A partir de la versión 4.4.2400.52 , los valores serán "{{Cliente}} " e "{{IdCliente}} "</p>
+<p><img alt="" src="../../../docs_assets/images/xJfCoO-8ieg06gGQ9VH_0SP1-IlDoqN5Jw.png" /></p>
+<p>Ahora tenemos que configurar el campo Saldo. En valor, indicamos el nombre del campo que devuelve la vista. Es importante recordar que debe respetar mayúsculas y minúsculas. Además, para que muestre la información con decimales y el símbolo de la moneda, hemos indicado que es de tipo Precio.</p>
+<p><img alt="" src="../../../docs_assets/images/gwzdqTiow6pHMF9fjQ1pHafsCmTvqHQxmg.png" /></p>
+<p>Por último, en el componente tipo menú que hemos añadido en el pie del formulario, tenemos que indicar que queremos mostrar el menú que hemos personalizado al principio. </p>
+<p><img alt="" src="../../../docs_assets/images/MshkgFx-M5sXcLlgbMbrHjq3hx4Arqv67Q.png" /></p>
+<p>Una vez tenemos el modelo creado, tenemos que personalizar el proceso que queremos que lo llame. En nuestro caso, lo llamaremos en el proceso de Cambio de cliente. Para ello, necesitamos crear un subproceso que muestre el modelo anterior si el cliente tiene saldo pendiente y un proceso que lo llame.</p>
+<p>Antes de continuar con el personalizador, vamos a volver a la base de datos para crear la función que determinará si se va a mostrar o no el modelo que hemos creado.</p>
+<pre><code class="language-sql">-- Crea la función que determinará si se muestra o no la ventana de saldo pendiente
+
+CREATE FUNCTION [dbo].[persfunTPV_DameSaldo] (@IdCliente varchar(15))
+    RETURNS @Resultado TABLE (Resultado varchar(50))
+    AS BEGIN
+      IF EXISTS (SELECT saldo FROM vpers_Clientes_Efectos_Pdtes WHERE idcliente = @IdCliente) 
+      BEGIN
+        INSERT INTO @Resultado VALUES (1) -- Devuelve 1 si el cliente tiene saldo pendiente
+      END
+      ELSE
+      BEGIN
+        INSERT INTO @Resultado VALUES (0) -- Devuelve 0 si el cliente no tiene saldo pendiente
+      END
+
+    RETURN 
+    END
+    GO
+
+
+    -- Asigna permisos a la función que acabas de crear
+    zpermisos 'persfunTPV_DameSaldo'
+    GO
+
+
+    -- Inserta un registro en la tabla API_EXEC con la función  que acabas de crear para que se pueda ejecutar desde el TPV
+    If Exists (select * from API_EXEC where ProcName = 'persfunTPV_DameSaldo')
+    DELETE FROM API_EXEC WHERE ProcName = 'persfunTPV_DameSaldo'
+    GO
+    INSERT INTO API_EXEC (ProcName)
+      SELECT 'persfunTPV_DameSaldo'
+    GO
+</code></pre>
+<p>El siguiente paso es modificar el proceso de cambio de cliente para añadirle el subproceso que mostrará el saldo pendiente en función del resultado de la función anterior.</p>
+<p>Para ello, crearemos un subproceso de tipo Modelo que muestre el modelo anterior. Como vamos a ponerle una condición para que muestre (o no) el modelo, hay que marcar el campo Salta siguiente. En caso contrario, si no cumpliera las condiciones, no continuaría con el proceso.</p>
+<p><img alt="" src="../../../docs_assets/images/ZKu7YEDQSZ2Puv4xZyLLDH9B8QHpANRiXA.png" /></p>
+<p>Además, tenemos que añadir la condición:</p>
+<p><img alt="" src="../../../docs_assets/images/HhS5NNWnaSgkW6NbhDq9LVn_cIdYGaSnUA.png" /></p>
+<p>Una vez guardado, buscaremos el proceso <em>Cambiar cliente</em> y le añadimos el subproceso anterior. Además, si queremos, podemos añadirle una atajo de teclado para poder ejecutar este proceso sin necesidad de pulsar el icono correspondiente.</p>
+<p><img alt="" src="../../../docs_assets/images/FToxbjx9F2NZOH9WaEdHif5HhjL1AtuO_A.png" /></p>
+<p>Una vez realizados todos estos pasos, al pulsar en el icono de cambiar cliente, se mostrará el saldo pendiente del cliente seleccionado, si lo tuviera:</p>
+<p><img alt="" src="../../../docs_assets/images/3YlK05oVaufktvensyJIAC8sRRTCxQSdVQ.png" /></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

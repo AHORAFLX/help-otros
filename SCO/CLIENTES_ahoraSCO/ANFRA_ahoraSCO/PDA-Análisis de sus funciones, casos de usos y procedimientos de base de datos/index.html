@@ -1,0 +1,468 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="http://cc.ahora.es/docs/products/otros/SCO/CLIENTES_ahoraSCO/ANFRA_ahoraSCO/PDA-An%C3%A1lisis%20de%20sus%20funciones%2C%20casos%20de%20usos%20y%20procedimientos%20de%20base%20de%20datos/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>PDA-Análisis de sus funciones, casos de usos y procedimientos de base de datos - Otros</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#pda-analisis-de-sus-funciones-casos-de-usos-y-procedimientos-de-base-de-datos" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="Otros" class="md-header__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Otros
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              PDA-Análisis de sus funciones, casos de usos y procedimientos de base de datos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Otros" class="md-nav__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Otros
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="pda-analisis-de-sus-funciones-casos-de-usos-y-procedimientos-de-base-de-datos">PDA-Análisis de sus funciones, casos de usos y procedimientos de base de datos</h1>
+<p>DOCUMENTACIÓN</p>
+<p>Ticket 39471PDA Anfra: Casos de usos y proceduresVersión 1.0</p>
+<p>08/01/2020</p>
+<p><img alt="" src="../../../../docs_assets/images/iedy3BQ7jyVnO7fjOKvvunTsKvRWFyOJJA.png" /></p>
+<p>Acceso:</p>
+<p>Acceso: <a href="http://soporte.ahora.es/Anfra/account/login">http://soporte.ahora.es/Anfra/account/login</a></p>
+<p>XXXX</p>
+<p>XXXX</p>
+<p>Base de datos de datos: anfra_buena, de PC_103</p>
+<p>Base de datos de flexy: ¿¿anfra_lc, de implantacion02??</p>
+<p>Webconfig de anfra: \\iis02\Webs\DesarrollosClientes\mverdejo\Anfra</p>
+<p>Índice PDA:</p>
+<p>A.-Informar lotes
+B.-Iniciar Bono
+C.-Pausar Bono
+D.Fichar Bono
+E.-Cerrar Bono/Orden.</p>
+<p><img alt="" src="../../../../docs_assets/images/BsMPSHSy8wv3lXsf6uYFsTA7zNkLKzzGJQ.png" /></p>
+<p>Figura 1: Pantalla inicial</p>
+<p>A.-Informar lotes</p>
+<p><img alt="" src="../../../../docs_assets/images/zw8haPLuHuDF52xI8EBpakjGgkn4HhiG-Q.png" /></p>
+<p>Figura 2: Pantalla Informar lotes</p>
+<p><em>A.1.-Prueba ejecución en Flexy:</em></p>
+<p><em>Situación:</em></p>
+<p>→Caso de uso 1 de Éxito: Informamos de 2 lotes en un bono.</p>
+<p>Campo lote: 011843097600162910LOT000081-01</p>
+<p>Campo Máquina: elegimos ‘Protecnos PTX – 310- Tapacubo bebedero verde P3425-C anonimo’</p>
+<p>Botón Informar lote</p>
+<p>Campo lote: 011843097600162910LOT005333-01</p>
+<p>Campo Máquina: elegimos ‘Protecnos PTX – 310- Tapacubo bebedero verde P3425-C anonimo’</p>
+<p>Botón Informar lote</p>
+<p>→Caso de uso 2 de Mensaje de validación: </p>
+<p>Campo lote: 0118430976001629LOT005333-0101</p>
+<p>Obtenemos mensaje de validación</p>
+<p><em>A.2.-Código lote para “pistolar”(sin relación con nuestros ejemplos):</em></p>
+<p><img alt="" src="../../../../docs_assets/images/tRnW2Xh0SfV5bGTcYzh-1g7CbvdHZNkO2w.png" /></p>
+<p>Figura 3: Código barra del Lote</p>
+<p><em>A.3.-Codificación a nivel interno SQL Server</em></p>
+<p>→Campo lote:</p>
+<p>Store: pPersPDA_Produccion_AltaPaletizado_CodigoBarraLote: </p>
+<p>Devuelve: artículo, su descrip y lote si es correcto o mensaje de validación en caso de error.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>BEGIN</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>Varchar</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>50</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>Varchar</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:black;'> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:red;'>'011843097600162910LOT000081-01 '</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:red;'>'1'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>EXEC</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> dbo</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>.</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>pPersPDA_Produccion_AltaPaletizado_CodigoBarraLote</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>@VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SELECT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>COMMIT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p></td></tr></tbody></table>
+<p>→Campo maquina: </p>
+<p>Vista: vPersPDA_ProduccionCliente_VerificarBonoEnLote</p>
+<p>Devuelve : idorden, idbono, máquina de los artículos de entrada de ese lote y en curso</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">select</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: gray;">*</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">from</span><span style="font-size:13px;font-family:Consolas;color:blue;"> </span><span style="font-size: 13px; font-family: Consolas; color: black;">vPersPDA_ProduccionCliente_VerificarBonoEnLote</span><span style="font-size:13px;font-family:Consolas;color:black;"> where IdArticulo=’</span><span style="font-size: 13px; font-family: Consolas; color: red;"> COL00292</span><span style="font-size:13px;font-family:Consolas;color:black;">’</span></p></td></tr></tbody></table>
+
+<p>→Botón informar lote:</p>
+<p>Store : pPers_Produccion_EnvasadoCambioLote_registrarCambio( idDocBonoPasoEntrada Int, numLote nvarchar(50), fecha datetime, cantidad decimal (38,10))</p>
+<p>Devuelve : Registra el lote en base de datos.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>BEGIN</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>int</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>Varchar</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>50</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR3 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>datetime</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR4 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>decimal </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>38</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>10</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:black;'> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:black;'> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:green;'>--SET @VAR1= 3847  --FALLA PQ ES LOTE ACTUAL</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> LOT005333-01</span><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:green;'>-- LO INSERTA</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-family:"Calibri",sans-serif;'> </span><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:red;'>LOT005333-01 '</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR3</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:fuchsia;'>GETDATE</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>()</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR4</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>14</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:black;'> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>EXEC</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> dbo</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>.</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>pPers_Produccion_EnvasadoCambioLote_registrarCambio</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>@VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR3</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR4</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SELECT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR3</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR4</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>COMMIT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><u><span style='font-family:"Calibri",sans-serif;'><span> </span></span></u></p></td></tr></tbody></table>
+<p>B-Iniciar Orden</p>
+<p><img alt="" src="../../../../docs_assets/images/zO3w5XK95luAkvUoBsHapKjd86rDC6njLw.png" /></p>
+<p>Figura 4: Pantalla Iniciar Orden</p>
+<p><em>B.1.-Prueba ejecución en Flexy:</em></p>
+<p>→Caso de uso 3:</p>
+<p>Campo Matrícula: 1000115/010</p>
+<p>Presionar botón</p>
+<p>→Caso de uso 4:</p>
+<p>Campo Matrícula: 1000116/010</p>
+<p>Presionar botón</p>
+<p><em>B.2.-Código lote para “pistolar”(sin relación con nuestros ejemplos):</em></p>
+<p><img alt="" src="../../../../docs_assets/images/DirVFPCID863Lr5WOFkR_ZA0rzgzff6Z9g.png" /><img alt="" src="../../../../docs_assets/images/9t1Q4g5qU29NxAoB98D4wyqjDL0OK5tNSQ.png" /></p>
+<p>Figura 5: Código de barras de Orden y Bono</p>
+<p><em>B.3.-Codificación a nivel interno SQL Server</em></p>
+<p>→Campo Matrícula: </p>
+<p>Store : pPersPDA_Produccion_AltaPaletizado_CodigoBarraOrdenBono (@codigoBarra, @PDA)</p>
+<p>Devuelve: Número de IdDocBono si es correcto o mensaje de validación en caso de error.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>BEGIN</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>Varchar</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>50</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>Varchar</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:black;'> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:green;">--00015/010 es correcto. 00014/10 salta validación</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:red;'>'1000015/010'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:red;'>'1'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>EXEC</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> dbo</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>.</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>pPersPDA_Produccion_AltaPaletizado_CodigoBarraOrdenBono</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>@VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SELECT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:green;">--SELECT * from ordenes_bonos where IdDOC=LO QUE DEVUELVA</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>COMMIT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p></td></tr></tbody></table>
+
+<p>→Botón poner en curso:</p>
+<p>Store: pPersPDA_Produccion_AltaPaletizado_SetEstadoEnCurso (@idDocBono, @PDA):</p>
+<p>Nota:enCurso=1(bandera verde), sino enCurso=2(bandera amarilla) </p>
+<p>Devuelve: Pone en curso el/los bonos o devuelve mensaje de error. Si el bono no fuera el último de su agrupación (Si idAgrupacion&lt;&gt;0) la validación nos avisaría de que no es posible ponelo en curso.</p>
+<p>A nivel interno debe hacer:</p>
+<p>Store: pPersPDA_Produccion_AltaPaletizado_SetLotesDeEnvaseAutomaticamente (@idDocBono, @PDA):</p>
+<p>Devuelve: Realiza la acción o devuelve mensaje de error</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">BEGIN</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">Varchar</span><span style="font-size: 13px; font-family: Consolas; color: gray;">(</span><span style="font-size: 13px; font-family: Consolas; color: black;">50</span><span style="font-size: 13px; font-family: Consolas; color: gray;">)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">Int</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: red;">'161'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;">1</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">EXEC</span><span style="font-size: 13px; font-family: Consolas; color: black;"> dbo</span><span style="font-size: 13px; font-family: Consolas; color: gray;">.</span><span style="font-size: 13px; font-family: Consolas; color: black;">pPersPDA_Produccion_AltaPaletizado_SetLotesDeEnvaseAutomaticamente</span><span style="font-size: 13px; font-family: Consolas; color: blue;"> </span><span style="font-size: 13px; font-family: Consolas; color: black;">@VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2 </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SELECT</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">commit</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">select</span><span style="font-size: 13px; font-family: Consolas; color: black;"> IdDoc </span><span style="font-size: 13px; font-family: Consolas; color: blue;">from</span><span style="font-size: 13px; font-family: Consolas; color: black;"> ordenes_bonos </span><span style="font-size: 13px; font-family: Consolas; color: blue;">where</span><span style="font-size: 13px; font-family: Consolas; color: black;"> idorden</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;">63 </span><span style="font-size: 13px; font-family: Consolas; color: gray;">and</span><span style="font-size: 13px; font-family: Consolas; color: black;"> idbono</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;">50</span></p></td></tr></tbody></table>
+
+<p>_____C-Pausar Orden_</p>
+<p><img alt="" src="../../../../docs_assets/images/hJtj8AzbADJObKRqxnRcrh9MKFMAvsOFJw.png" /></p>
+<p>Figura 6: Pantalla Iniciar Orden</p>
+<p><em>C.1.-Prueba ejecución en Flexy:</em></p>
+<p>→Caso de uso 5:</p>
+<p>Campo Matrícula: 1000115/010</p>
+<p>Presionar botón</p>
+<p>→Caso de uso 6:</p>
+<p>Campo Matrícula: 1000116/010</p>
+<p>Presionar botón</p>
+<p><em>C.2.-Código lote para “pistolar”(sin relación con nuestros ejemplos):</em></p>
+<p><img alt="" src="../../../../docs_assets/images/4eKRp1cfFnFStDI-VyQZIqTkAg6cmP1C0Q.png" /><img alt="" src="../../../../docs_assets/images/3BcuIIVh4eG8HKYeeGvjn_GWjQkofNk47w.png" /></p>
+<p>Figura 5: Código de barras de Orden y Bono</p>
+<p><em>C.3.-Codificación a nivel interno SQL Server</em></p>
+<p>→Campo Matrícula (Igual que matricula en B.3): </p>
+<p>Store : pPersPDA_Produccion_AltaPaletizado_CodigoBarraOrdenBono (@codigoBarra, @PDA)</p>
+<p>Devuelve: Número de IdDocBono si es correcto o mensaje de validación en caso de error.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>BEGIN</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>Varchar</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>50</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>declare</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2 </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>Varchar</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>(</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:black;'> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:red;'>'1000015/010'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SET</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>=</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:red;'>'1'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>EXEC</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> dbo</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>.</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>pPersPDA_Produccion_AltaPaletizado_CodigoBarraOrdenBono</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'>@VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>SELECT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR1</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:gray;'>,</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> @VAR2</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:green;">--SELECT * from ordenes_bonos where IdDOC=LO QUE DEVUELVA</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-size:13px;font-family:  "Calibri",sans-serif;color:blue;'>COMMIT</span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:black;'> </span><span style='font-size:13px;font-family:"Calibri",sans-serif;color:blue;'>TRAN</span></p></td></tr></tbody></table>
+
+<p>→Campo Motivo:</p>
+<p>Tabla: incidencia_Tipos</p>
+<p>Devuelve: Tipos de incidencias de pausa</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">select</span><span style="font-size: 13px; font-family: Consolas; color: black;"> tipoincidencia</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> descrip </span><span style="font-size: 13px; font-family: Consolas; color: blue;">from</span><span style="font-size: 13px; font-family: Consolas; color: black;"> incidencias_tipos</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style='font-family:"Calibri",sans-serif;'>                              <span style="color: black;"><img class="fr-fic fr-dii" data-attachment="[object Object]" data-id="2043078662184" src="../../../docs_assets/images/2DKaRNf8uH3VgVp7lE9C0V52c3-phjLXpA.png" style="width: 211.5pt; height: 134.25pt;"/></span></span></p></td></tr></tbody></table>
+
+<p>→Botón pausar:</p>
+<p>Store: pPersPDA_Produccion_AltaPaletizado_SetPausaMaquina(@idDocBono, </p>
+<p>@TipoIncidencia, @duracion, @PDA)</p>
+<p>Devuelve: Pausa el bono.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">BEGIN</span><span style="font-size:13px;font-family:Consolas;color:black;"> </span><span style="font-size:13px;font-family:Consolas;color:blue;">TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">declare</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR1 </span><span style="font-size:13px;font-family:Consolas;color:blue;">int</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">declare</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR2 </span><span style="font-size:13px;font-family:Consolas;color:blue;">Varchar</span><span style="font-size:13px;font-family:Consolas;color:gray;">(</span><span style="font-size:13px;font-family:Consolas;color:black;">3</span><span style="font-size:13px;font-family:Consolas;color:gray;">)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">declare</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR3 </span><span style="font-size:13px;font-family:Consolas;color:blue;">float</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">declare</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR4 </span><span style="font-size:13px;font-family:Consolas;color:blue;">Varchar</span><span style="font-size:13px;font-family:Consolas;color:gray;">(</span><span style="font-size:13px;font-family:Consolas;color:black;">1</span><span style="font-size:13px;font-family:Consolas;color:gray;">)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">SET</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR1</span><span style="font-size:13px;font-family:Consolas;color:gray;">=</span><span style="font-size:13px;font-family:Consolas;color:black;"> 3306</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">SET</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR2</span><span style="font-size:13px;font-family:Consolas;color:gray;">=</span><span style="font-size:13px;font-family:Consolas;color:red;">'ALM'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">SET</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR3</span><span style="font-size:13px;font-family:Consolas;color:gray;">=</span><span style="font-size:13px;font-family:Consolas;color:black;">10</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">SET</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR4</span><span style="font-size:13px;font-family:Consolas;color:gray;">=</span><span style="font-size:13px;font-family:Consolas;color:red;">'1'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">EXEC</span><span style="font-size:13px;font-family:Consolas;color:black;"> dbo</span><span style="font-size:13px;font-family:Consolas;color:gray;">.</span><span style="font-size:13px;font-family:Consolas;color:black;">pPersPDA_Produccion_AltaPaletizado_SetPausaMaquina</span><span style="font-size:13px;font-family:Consolas;color:blue;"> </span><span style="font-size:13px;font-family:Consolas;color:black;">@VAR1</span><span style="font-size:13px;font-family:Consolas;color:gray;">,</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR2</span><span style="font-size:13px;font-family:Consolas;color:gray;">,</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR3</span><span style="font-size:13px;font-family:Consolas;color:gray;">,</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR4</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">SELECT</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR1</span><span style="font-size:13px;font-family:Consolas;color:gray;">,</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR2</span><span style="font-size:13px;font-family:Consolas;color:gray;">,</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR3</span><span style="font-size:13px;font-family:Consolas;color:gray;">,</span><span style="font-size:13px;font-family:Consolas;color:black;"> @VAR4</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;">COMMIT</span><span style="font-size:13px;font-family:Consolas;color:black;"> </span><span style="font-size:13px;font-family:Consolas;color:blue;">TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size:13px;font-family:  Consolas;color:blue;"> </span></p></td></tr></tbody></table>
+
+<p><em>D.-Fichar Bono</em></p>
+<p><img alt="" src="../../../../docs_assets/images/vpcFSmNNB1R_TF_rIA6fNdQMkNgEyeS5uQ.png" /></p>
+<p><em>C.1.-Prueba ejecución en Flexy:</em></p>
+<p>→Caso de uso 7:</p>
+<p>Campo Matrícula: 01184309760412471000115/01099C0</p>
+<p>Campo cantidad: 200</p>
+<p>Botón verde</p>
+<p>→Caso de uso 8:</p>
+<p>Campo Matrícula: 01184309760412471000115/01099C1</p>
+<p>Campo cantidad: 150</p>
+<p>Botón amarillo</p>
+<p>Seleccionar Motivo</p>
+<p>→Caso de uso 9:</p>
+<p>Campo Matrícula: 01184309760412471000115/01099C2</p>
+<p>Campo cantidad: 50</p>
+<p>Botón rojo</p>
+<p>Seleccionar Motivo</p>
+<p><em>C.2.-Código lote para “pistolar”(sin relación con nuestros ejemplos):</em></p>
+<p><img alt="" src="../../../../docs_assets/images/ipzYPV0xxU2HL07wvtgRC4-IhCFLg0RJ8w.png" /></p>
+<p>Figura 9: Código de barras de Matrícula de bulto</p>
+<p><em>C.3.-Codificación a nivel interno SQL Server</em></p>
+<p>→Campo Matrícula: </p>
+<p>Store : pPers_Produccion_AltaPaletizado_comprobarMatricula (@matricula)</p>
+<p>Devuelve: ‘cantidad e iddoc del bono’ si es correcto o mensaje de validación en caso de error.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">BEGIN</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">varchar</span><span style="font-size: 13px; font-family: Consolas; color: gray;">(</span><span style="font-size: 13px; font-family: Consolas; color: black;">50</span><span style="font-size: 13px; font-family: Consolas; color: gray;">)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: red;">'01184309760412471000115/01099C55'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">EXEC</span><span style="font-size: 13px; font-family: Consolas; color: black;"> dbo</span><span style="font-size: 13px; font-family: Consolas; color: gray;">.</span><span style="font-size: 13px; font-family: Consolas; color: black;"> pPers_Produccion_AltaPaletizado_comprobarMatricula</span><span style="font-size: 13px; font-family: Consolas; color: blue;"> </span><span style="font-size: 13px; font-family: Consolas; color: black;">@VAR1</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SELECT</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">ROLLBACK</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p></td></tr></tbody></table>
+
+<p>→Botón verde/amarillo/rojo(se diferencian en parámetro 4-tipo de fichaje): </p>
+<p>Store : pPers_Produccion_AltaPaletizado_procesarBonoSalida (@idDocBono as T_Id_Doc, @matricula as nvarchar(50), @cantidad as decimal(38,14), @Tipo de fichaje as nvarchar(1), @Motivo as nvarchar(255), @EsAgrupado as nvarchar(1),@IdDocBonoReferencia int</p>
+<p>Devuelve: ‘’ si ha fichado correctamente o mensaje de validación en caso de error.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">BEGIN</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: green;">SET @VAR4='0' --&gt; 0 normal (verde) / 1 reproceso (amarillo) / 2 scrap (rojo)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: green;">--select iddoc, idorden, idbono from ordenes_bonos where idorden=85 and idbono=10</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">int </span><span style="font-size: 13px; font-family: Consolas; color: green;">--iddoc</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">varchar</span><span style="font-size: 13px; font-family: Consolas; color: gray;">(</span><span style="font-size: 13px; font-family: Consolas; color: black;">50</span><span style="font-size: 13px; font-family: Consolas; color: gray;">) </span><span style="font-size: 13px; font-family: Consolas; color: green;">--matricula</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">int </span><span style="font-size: 13px; font-family: Consolas; color: green;">--cantidad</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">varchar</span><span style="font-size: 13px; font-family: Consolas; color: gray;">(</span><span style="font-size: 13px; font-family: Consolas; color: black;">1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">) </span><span style="font-size: 13px; font-family: Consolas; color: green;">–tipo de fichaje</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR5 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">varchar</span><span style="font-size: 13px; font-family: Consolas; color: gray;">(</span><span style="font-size: 13px; font-family: Consolas; color: black;">255</span><span style="font-size: 13px; font-family: Consolas; color: gray;">) </span><span style="font-size: 13px; font-family: Consolas; color: green;">–motivo (caso de fichaje ROJO o AMARILLO)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR6 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">bit </span><span style="font-size: 13px; font-family: Consolas; color: green;">–EsAgrupado? Desde flexy siempre a 0</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR7 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">int </span><span style="font-size: 13px; font-family: Consolas; color: green;">–IdDocReferencia. En flexy siempre = a @VAR1</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;"> 990</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: red;">'01184309760412471000085/01099C0'</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;">100</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: red;">'0'</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: green;">--&gt; 0 normal (verde) / 1 reproceso (amarillo) / 2 scrap (rojo)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR5</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: red;">''</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR6</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;">0</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR7</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">EXEC</span><span style="font-size: 13px; font-family: Consolas; color: black;"> dbo</span><span style="font-size: 13px; font-family: Consolas; color: gray;">.</span><span style="font-size: 13px; font-family: Consolas; color: black;"> pPers_Produccion_AltaPaletizado_procesarBonoSalida</span><span style="font-size: 13px; font-family: Consolas; color: blue;"> </span><span style="font-size: 13px; font-family: Consolas; color: black;">@VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;">@VAR5</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR6</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR7</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SELECT</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;">@VAR5</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR6</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR7</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">COMMIT</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p></td></tr></tbody></table>
+
+<p><em>E.-Cierra orden/Bono</em></p>
+<p><img alt="" src="../../../../docs_assets/images/mX7JFm8ywMymT352xWPj2s9L2qLu8EbMxw.png" /></p>
+<p><em>D.1.-Prueba ejecución en Flexy:</em></p>
+<p>→Campo Matrícula: 1000064/010</p>
+<p>→Botón cerrar</p>
+<p><em>D.2.-Código lote para “pistolar”(sin relación con nuestros ejemplos):</em></p>
+<p><img alt="" src="../../../../docs_assets/images/l5Fmw_qSYmgNc5SEjm2Ck03OHHyFobwt2w.png" /><img alt="" src="../../../../docs_assets/images/SeOwzz-YwCKo_Q4eQsDX2-ndXt8AzmDB9w.png" /></p>
+<p>Figura 5: Código de barras de Orden y Bono</p>
+<p><em>D.3.-Codificación a nivel interno SQL Server</em></p>
+<p>→Campo Matrícula: </p>
+<p>Store : pPers_Produccion_AltaPaletizado_comprobarMatricula (@matricula)</p>
+<p>Devuelve: ‘cantidad e iddoc del bono’ si es correcto o mensaje de validación en caso de error.</p>
+<p>→Botón Cerrar Bono</p>
+<p>Strore : pPersPDA_Produccion_AltaPaletizado_SetOrdenEstadoCerrado (@idDocBono,@PDA, @CantidadNoUtilizada, @OrdenCerrada)</p>
+<p>Devuelve: mensaje de validación o actualización de los estados de orden y bonos. </p>
+<p>-Si no quedan más bonos que cerrar, cierra la orden. </p>
+<p>-Si cierra la orden pausada y falta cantidad por procesar, pregunta si abrimos otra orden, bono con la cantidad pendiente. </p>
+<p>-Si cierra una orden de repasado, antes debe estar cerrada su orden original.</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse;border: medium none;width: 100%;"><tbody><tr><td style="width: 481.4pt; border: 1pt solid windowtext; padding: 0cm 5.4pt;" width="100%"><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">BEGIN</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">int</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">varchar</span><span style="font-size: 13px; font-family: Consolas; color: gray;">(</span><span style="font-size: 13px; font-family: Consolas; color: black;">1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">int</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">declare</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4 </span><span style="font-size: 13px; font-family: Consolas; color: blue;">varchar</span><span style="font-size: 13px; font-family: Consolas; color: gray;">(</span><span style="font-size: 13px; font-family: Consolas; color: black;">1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">)</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;">       </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: black;"> 202 </span><span style="font-size: 13px; font-family: Consolas; color: green;">--IdDocBono:       select iddoc from ordenes_bonos where idorden=72 and idbono=10</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: red;">'1'</span><span style="font-size: 13px; font-family: Consolas; color: black;">  </span><span style="font-size: 13px; font-family: Consolas; color: green;">--Siempre a 1 desde PDA</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=NULL</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: green;">-- CantidadNo Utilizada</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SET</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4</span><span style="font-size: 13px; font-family: Consolas; color: gray;">=</span><span style="font-size: 13px; font-family: Consolas; color: red;">'0'</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: green;">--OrdenCerrada? ouput</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: black;"> </span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">EXEC</span><span style="font-size: 13px; font-family: Consolas; color: black;"> dbo</span><span style="font-size: 13px; font-family: Consolas; color: gray;">.</span><span style="font-size: 13px; font-family: Consolas; color: black;">pPersPDA_Produccion_AltaPaletizado_SetOrdenEstadoCerrado</span><span style="font-size: 13px; font-family: Consolas; color: blue;"> </span><span style="font-size: 13px; font-family: Consolas; color: black;">@VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">SELECT</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR1</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR2</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR3</span><span style="font-size: 13px; font-family: Consolas; color: gray;">,</span><span style="font-size: 13px; font-family: Consolas; color: black;"> @VAR4</span></p><p style='margin-left: 0cm; margin-bottom: 0.0001pt; font-size: 16px; font-family: "Liberation Serif", serif;'><span style="font-size: 13px; font-family: Consolas; color: blue;">ROLLBACK</span><span style="font-size: 13px; font-family: Consolas; color: black;"> </span><span style="font-size: 13px; font-family: Consolas; color: blue;">TRAN</span></p></td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": [], "search": "../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

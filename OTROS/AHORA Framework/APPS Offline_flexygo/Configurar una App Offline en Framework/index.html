@@ -1,0 +1,1412 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="http://cc.ahora.es/docs/products/otros/OTROS/AHORA%20Framework/APPS%20Offline_flexygo/Configurar%20una%20App%20Offline%20en%20Framework/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Configurar una App Offline en Framework - Otros</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#configurar-una-app-offline-en-framework" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="Otros" class="md-header__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Otros
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Configurar una App Offline en Framework
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Otros" class="md-nav__button md-logo" aria-label="Otros" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Otros
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#configurar-una-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar una App
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crear-la-estructura-de-base-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear la estructura de base de datos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funciones-javascript-integradas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funciones JavaScript Integradas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#definicion-de-plantillas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Definición de plantillas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#menus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menús
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="configurar-una-app-offline-en-framework">Configurar una App Offline en Framework</h1>
+<h3 id="configurar-una-app">Configurar una App</h3>
+<p>Desde el apartado de administración accederemos a aplicaciones Off Line y nos saldrá un grid con las aplicaciones que tengamos configuradas. Si no tenemos ninguna pulsamos sobre nuevo para acceder al formulario de datos principales del App.</p>
+<p>Cualquier desarrollo de App Off Line implica una configuración previa del Framework, como la creación de los objetos que vamos a utilizar, sus vistas y su seguridad. Además requiere de unos conocimientos mínimos de HTML5 y de JavaScript.<img alt="" src="../../../../docs_assets/images/use4YYSc_m2IPWPzeqoOsPHL_MEeSttwfw.png" /><img alt="" src="../../../../docs_assets/images/AfJ1436kFYCQUWpvFt3QLw-HtnSTWAvN4A.png" /></p>
+<p>En esta pantalla completaremos:</p>
+<ul>
+<li>El identificativo del App</li>
+<li>El Título</li>
+<li>La dirección de la Web Api.</li>
+<li>Una descripción de lo que realiza la aplicación</li>
+</ul>
+<p>A partir de este momento ya estamos listos para trabajar.</p>
+<p>Ahora deberemos seguir los siguientes pasos.</p>
+<p>1 Crear las estructuras para la base de datos del dispositivo móvil</p>
+<p>2 Crear las tablas o consultas para obtener los datos de vuelta</p>
+<p>3 Definir el código o estilos que queremos incorporar</p>
+<p>4 Definir las diferentes plantillas de la aplicación , diferenciando 7 tipos distintas:</p>
+<ul>
+<li>Editar : Formularios de edición</li>
+<li>Visualizar : Formularios de Visualización</li>
+<li>Grids : Formularios de resultados</li>
+<li>Menús : Menú lateral izquierdo</li>
+<li>Buscadores : Condiciones para buscar resultados</li>
+<li>Panel de Inicio : Panel de inicio</li>
+<li>Impresión : Pantallas especiales para impresión</li>
+</ul>
+<h3 id="crear-la-estructura-de-base-de-datos">Crear la estructura de base de datos</h3>
+<p>El primer concepto que hay que tener claro es que NOcreamos como tal ninguna base de datos en el dispositivo móvil. Está se genera de forma automática basándose en una serie de vistas que le preparamos, es decir si queremos generar una tabla en el dispositivo móvil le indicaremos que vista se emplea para tal efecto, y él solo, comprobará el tipo de datos de los campos y creará una tabla con los mismos campos, longitudes y tipos que en la vista.</p>
+<p><img alt="" src="../../../../docs_assets/images/oTIln1oizG6sw-OLapz1K3nXF3BjgTIrtA.png" /></p>
+<p>Veamos un ejemplo de cómo crear una tabla de clientes o cuentas en la base de datos del dispositivo móvil. Lo primero es tener un objeto ya creado por ejemplo Cuentas y asignarle una vista como la que hay a continuación:</p>
+<pre><code class="language-sql">select clientes_datos.IdCliente,clientes_datos.IdCliente as Codigo, Cliente, NumTelefono AS Telefono, NumFax AS Fax, E_Mail AS Mail, Web, Bloqueado as Bloq,Nivel,Padre,RazonSocial, MiCod, NIF, IdDelegacion, IdLista, FormaPago, Descuento, ProntoPago, NSerie, Direccion, Ciudad, Provincia, CodPostal, Pais, Extension, NumFax, CC.IdEmpleado , clientes_datos.FechaAlta, pers_NumEfectos.NumEfectos,
+
+RecEquivalencia, 0 as regnuevo, 0 as regmodificado, 0 as regborrado
+
+From Clientes_Datos inner join Clientes_Datos_Economicos CE on Clientes_Datos.IdCliente=CE.IdCliente  
+inner join Clientes_Datos_Comerciales CC on Clientes_Datos.IdCliente=CC.IdCliente  
+left join pers_NumEfectos on Clientes_Datos.idcliente=pers_NumEfectos.idcliente  
+where Clientes_Datos.IdTipo In (0,1) And Clientes_Datos.Bloqueado=0
+
+</code></pre>
+<p>Básicamente indicamos que campos queremos de la tabla de clientes, le hemos añadido además el número de efectos de pago que tiene pendientes como un campo de la propia tabla de clientes y tres campos numéricos inexistentes (regnuevo, regmodificado y regborrado) que me permitan controlar si he añadido un nuevo cliente, si lo he modificado o si lo he borrado. Además estoy excluyendo los clientes bloqueados.</p>
+<p>Ya tenemos la vista veamos cómo proceder para crear nuestra primera tabla. Ahora solo tenemos que acceder a nuestra área de base de datos y darla de alta.</p>
+<p><img alt="" src="../../../../docs_assets/images/aIIJD0jPiB-ZlpH3p1pHyvUdMaAQdpdVFg.png" /></p>
+<p>En la pantalla de alta de Base de datos introduciremos</p>
+<ul>
+<li>App: Identificador del App</li>
+<li>Idioma</li>
+<li>Colección: Nombre de la colección que vamos a utilizar</li>
+<li>Vista : Nombre de la vista de esa colección. En este caso la que acabamos de crear</li>
+<li>Criterio de búsqueda: Criterio que se aplicará cuando abramos un buscador sobre la colección seleccionada</li>
+<li>Order by: Como queremos que se ordenen los registros al presentarlos</li>
+<li>Criterio de sincronización parcial: Que registros llevaremos del servidor a la App si realizamos una sincronización parcial. En otras palabras como llevarse solo lo nuevo o lo modificado.</li>
+<li>Índices: Campos índice que queremos crear en el modelo de datos de la App</li>
+<li>Insertable: Indica si se añadirá de forma automática la opción de añadir en el interfaz del objetos</li>
+<li>Función insert: Función JavaScript alternativa para realizar la inserción.</li>
+</ul>
+<p>Si lanzamos nuestra App y pulsamos el botón de sincronizar nos debería aparece una nueva tabla llamada Cuentas en el modelo de datos.</p>
+<p>Para comprobarlo podemos utilizar el navegador Chrome y pulsando F12 acceder al apartado Resources. Ahí dentro de la base de datos de pedidos encontraremos nuestra nueva tabla Cuentas con los registros obtenidos.</p>
+<p><img alt="" src="../../../../docs_assets/images/74wXCE9DB81IBz_FhHDGCY6gPPHEVAXZzw.png" /></p>
+<p>Nota : La forma de Limitar los registros que queremos llevar a la base de datos remota es mediante la seguridad del objeto. Para ello ver apartado de seguridad de objetos por grupo.</p>
+<h3 id="funciones-javascript-integradas">Funciones JavaScript Integradas</h3>
+<p>A partir de este momento empezaremos a diseñar las plantillas de las distintas pantallas. Para ello es conveniente que conozcamos alguna de las funciones JavaScript integradas que podremos utilizar en el diseño de plantillas:</p>
+<p>navigateTo(modo,objeto,filter, templateName, tableName,sql,defFields)</p>
+<p>Indispensable para navegar entre pantallas. Permite cargar un tipo de formulario indicándole los siguientes parámetros</p>
+<ul>
+<li>Modo : edit, grid,view</li>
+<li>Objeto: Nombre del objeto</li>
+<li>Filter: Filtro para acceder al objeto</li>
+<li>TemplateName : Nombre de la plantilla que queremos mostrar. Se puede obviar si ese objeto en ese modo solo tiene una plantilla</li>
+<li>TableName: por si quisiésemos sobrescribir la tabla principal del objeto</li>
+<li>Sql: por si queremos cambiar la SQL de carga del objeto</li>
+<li>defField: Valores por defecto para heredar del padre por ejemplo: <em>Idlinea={IdLinea}|IdCliente={IdCliente}</em>
+transferTo(modo,objeto,filter, templateName, tableName,sql,defFields)</li>
+</ul>
+<p>Es igual que la función anterior pero no deja copia en el historial de navegación. Así podremos evitar que el botón atrás vuelva a esta página.</p>
+<p>saveForm(ev,cllBck)</p>
+<p>guarda el contenido del formulario</p>
+<ul>
+<li>ev: evento que provocó el guardado (variable de sistema event)</li>
+<li>cllBck: función opcional a la que podemos llamar si el saveForm devuelve true insertReturn(lObjeto,lWhere)</li>
+</ul>
+<p>Se utiliza en conjunto con la función saveForm. Si es un registro nuevo va a la página anterior si no irá al view correspondiente a la edición.</p>
+<ul>
+<li>Objeto: Nombre del objeto</li>
+<li>Where: Filtro para acceder al objeto</li>
+</ul>
+<p>deleteForm</p>
+<p>borra el objeto cargado y en consecuencia el registro de la tabla.</p>
+<ul>
+<li>ev: evento que provocó el guardado</li>
+<li>cllBck: función opcional a la que podemos llamar si el deleteForm devuelve true</li>
+</ul>
+<p>setSQLDef (ahofield,maxSql,nullValue)</p>
+<p>establece el valor en el campo indicado buscando un máximo basádose en una SQL que le indiquemos</p>
+<ul>
+<li>ahofield: campo sobre el que actual</li>
+<li>maxSql: <em>Cadena SQL para obtener el máximo</em></li>
+<li>nullValue : Valor opcional en el caso de que la consulta anterior vuelva nulo.</li>
+</ul>
+<p>setDefault(ahofield,valueID, defValue)</p>
+<p>establece el valor en el campo indicado basandose en los defaults que se le hayan pasado a la pantalla en la llamada.</p>
+<ul>
+<li>ahofield: campo sobre el que actual</li>
+<li>valueID: <em>campo pasado como default del que quiero obtener el valor</em></li>
+<li>defValue: <em>valor alternativo en el caso de que el default sea nulo.</em></li>
+</ul>
+<p>setMax (ahofield,valueSQL,filterSQL)</p>
+<p>calcula el maximo id</p>
+<ul>
+<li>ahofield: campo sobre el que actual</li>
+<li>valueSQL: <em>campo sobre el que tiene que leer y obtener el valor +1</em></li>
+<li>filterSQL:<em>permite añadir un where opcional al cálculo del máximo.</em></li>
+</ul>
+<p>setValue(ahofield,value)</p>
+<p>establece el valor indicado en el campo indicado</p>
+<ul>
+<li>ahofield: campo sobre el que actual</li>
+<li>value: <em>valor a establecer</em></li>
+</ul>
+<p>loadF3(objeto,[whereObj],[lTemp])</p>
+<p>Abre una pantalla de busqueda y selección</p>
+<ul>
+<li>Objeto: objeto que queremos abrir</li>
+<li>whereObj: <em>filtro con la condición</em></li>
+<li>lTemp : <em>Nombre de la plantilla a cargar.</em>  </li>
+</ul>
+<p>deleteTouchStart(object,where,el,ev)</p>
+<p>Elimina un elemento manteniendo pulsado el boton o la línea.</p>
+<ul>
+<li>Objeto: objeto que queremos borrar</li>
+<li>where: <em>filtro con la condición</em></li>
+<li>el: <em>elemento sobre el que se realiza la acción (this)</em></li>
+<li>ev: <em>evento que lo dispara (event)</em></li>
+</ul>
+<p>getDate()</p>
+<p>devuelve la fecha actual con formato HTML5 que es yyyy-mm-dd</p>
+<p>guid()</p>
+<p>devuelve un id único</p>
+<p>reloadPage()</p>
+<p>Recarga la página actual.</p>
+<p>LeeTabla(consulta,querySuccess,queryFail)</p>
+<p>Realiza consultas sobre la base de datos.</p>
+<ul>
+<li>Consulta: Sql query a ejecutar.</li>
+<li>querySuccess: Función que recibirá los resultados en caso de éxito.</li>
+<li>queryFail: Función que recibirá el error en caso de fallo.</li>
+</ul>
+<p>Ej:</p>
+<pre><code class="language-javascript">function DameIdClienteProyecto(idproyecto) {
+  var consulta = &quot;select idcliente from Proyectos where idproyecto = &quot; + idproyecto;
+  LeeTabla(consulta, DameIdClienteProyectoRet);
+}
+
+function DameIdClienteProyectoRet(tx, results) {
+  var len = results.rows.length;
+
+  if (len &gt; 0) {
+    var idcliente = results.rows.item(0).idcliente;
+    alert(idcliente);
+  } else {
+    alert('No se ha encontrado el cliente');
+  }
+}
+</code></pre>
+<p>ExecuteSQL(consulta,querySuccess,queryFail)</p>
+<p>Realiza acciones sobre la base de datos.</p>
+<ul>
+<li>Consulta: Sql query a ejecutar.</li>
+<li>querySuccess: Función que se ejecutará en caso de éxito.</li>
+<li>queryFail: Función que recibirá el error en caso de fallo.</li>
+</ul>
+<p>getCoords(cllBack)</p>
+<p>Obtiene las coordenadas del dispositivo y ejecuta la función cllBack. La función de retorno recibirá un parámetro position con las siguientes propiedades:</p>
+<ul>
+<li>position.coords.latitude</li>
+<li>position.coords.longitude</li>
+<li>position.coords.altitude</li>
+<li>position.coords.accuracy</li>
+<li>position.coords.altitudeAccuracy</li>
+<li>position.coords.heading</li>
+<li>position.coords.speed</li>
+<li>position.timestamp  </li>
+</ul>
+<p>Si no se indica función de retorno el dispositivo mostrará una alerta con el valor de dichas propiedades.</p>
+<p>getPicture(myPicId,myWidth,myHeight,myQuality,typeCrop)</p>
+<p>Obtiene una imágen usando la cámara del dispositivo.</p>
+<ul>
+<li>myPicId: Identificador de la imagen</li>
+<li>myWidth: Ancho máximo de la foto (en caso de no existir valor 1000)</li>
+<li>myHeight: Alto máximo de la foto (en caso de no existir valor 1000)</li>
+<li>myQuality: Calidad de la foto (en caso de no existir valor 50) (Rango entre 0 y 100)</li>
+<li>typeCrop: Si se completa este campo, tras realizar la foto aparecerá un asistente para recortar la imágen (Valores: 'circle' o 'square')</li>
+</ul>
+<p>getGalleryPicture(myPicId,myWidth,myHeight,myQuality,typeCrop)</p>
+<p>Obtiene una imágen seleccionandola a través de la galeria del dispositivo.</p>
+<ul>
+<li>myPicId: Identificador de la imagen</li>
+<li>myWidth: Ancho máximo de la foto (en caso de no existir valor 1000)</li>
+<li>myHeight: Alto máximo de la foto (en caso de no existir valor 1000)</li>
+<li>myQuality: Calidad de la foto (en caso de no existir valor 50) (Rango entre 0 y 100)</li>
+<li>typeCrop: Si se completa este campo, tras realizar la foto aparecerá un asistente para recortar la imágen (Valores: 'circle' o 'square')</li>
+</ul>
+<p>getPicMenu(myPicId,myWidth,myHeight,myQuality,typeCrop)</p>
+<p>Abre un menú que permite escoger si la imágen se obtendrá de la camara o del dispositivo.</p>
+<ul>
+<li>myPicId: Identificador de la imagen</li>
+<li>myWidth: Ancho máximo de la foto (en caso de no existir valor 1000)</li>
+<li>myHeight: Alto máximo de la foto (en caso de no existir valor 1000)</li>
+<li>myQuality: Calidad de la foto (en caso de no existir valor 50) (Rango entre 0 y 100)</li>
+<li>typeCrop: Si se completa este campo, tras realizar la foto aparecerá un asistente para recortar la imágen (Valores: 'circle' o 'square')</li>
+</ul>
+<p>scanCode(callback, orientation, formats)</p>
+<p>Permite escanear un código de barras/QR usando la cámara del dispositivo.</p>
+<ul>
+<li>callback: función de retorno. Recibe un único parametro con un objeto con las siguientes propiedades:<br />
+<em>text : texto contenido dentro del código.</em><br />
+<em> format: formato del código escaneado.</em><br />
+Si no se espeficia se mostrará un cuadro de dialogo con el resultado. </li>
+<li>orientation: Orientación de la cámara. Por defecto modo vertical. Valores: (portrait|landscape)</li>
+<li>formats: Si se desea se puede limitar el dispositivo para escanear solo un tipo de código. Si no se especifica será valido para cualquier tipo.  </li>
+</ul>
+<p>Formatos soportados:<br />
+Android<br />
+QR_CODE, DATA_MATRIX, UPC_E, UPC_A, EAN_8, EAN_13, CODE_128, CODE_39, CODE_93, CODABAR, ITF, RSS14, RSS_EXPANDED, PDF417, AZTEC<br />
+iOS<br />
+QR_CODE, DATA_MATRIX, UPC_E, UPC_A, EAN_8, EAN_13, CODE_128, CODE_39, ITF</p>
+<p>syncSube(cllback)</p>
+<p>Realiza un envío de datos. Se puede especificar una función de vuelta que se ejecutará al terminar el envío.</p>
+<p>syncCompleta(cllback)</p>
+<p>Realiza una sincronización completa. Se puede especificar una función de vuelta que se ejecutará al terminar.</p>
+<p>syncParcial(cllback)</p>
+<p>Realiza una sincronización parcial. Se puede especificar una función de vuelta que se ejecutará al terminar.</p>
+<p>sendMail(to,subject,body,ishtml,cc,bcc)</p>
+<p>Envia emails con cuerpo en html. </p>
+<ul>
+<li>to: receptor del email.</li>
+<li>cc: receptor del email en copia.</li>
+<li>bcc: receptor del email en copia oculta.</li>
+<li>subject: Asunto del email.</li>
+<li>body: cuerpo del email</li>
+<li>ishtml: si el cuerpo del email está en html. (Valores: 'true' o 'false')</li>
+</ul>
+<p>Marcadores soportados para el cuerpo del email en html</p>
+<table border='\"0\"' cellpadding='\"0\"' cellspacing='\"0\"' width='\"0\"'><tbody><tr><td><ul><li>&lt;a href=\"...\"&gt;</li><li>&lt;b&gt;</li><li>&lt;big&gt;</li><li>&lt;blockquote&gt;</li><li>&lt;br&gt;</li><li>&lt;cite&gt;</li><li>&lt;dfn&gt;</li><li>&lt;div align=\"...\"&gt;</li><li>&lt;em&gt;</li><li>&lt;font size=\"...\" color=\"...\" face=\"...\"&gt;</li><li>&lt;h1&gt;</li><li>&lt;h2&gt;</li><li>&lt;h3&gt;</li><li>&lt;h4&gt;</li><li>&lt;h5&gt;</li><li>&lt;h6&gt;</li><li>&lt;i&gt;</li><li>&lt;img src=\"...\"&gt;</li><li>&lt;p&gt;</li><li>&lt;small&gt;</li><li>&lt;strike&gt;</li><li>&lt;strong&gt;</li><li>&lt;sub&gt;</li><li>&lt;sup&gt;</li><li>&lt;tt&gt;</li><li>&lt;u&gt;</li></ul></td><td> </td></tr></tbody></table>
+
+<p>createPDF(data,filename,documentsize,landscape,type)</p>
+<p>Genera un pdf desde una plantilla HTML. </p>
+<ul>
+<li>data: plantilla HTML.</li>
+<li>filename: nombre con el que se guardará el pdf.</li>
+<li>documentsize: formato. (Valores: \"A4\" o \"A3\")</li>
+<li>landscape: portrait o landscape.</li>
+<li>type: “share” abre el visor de PDF nativo.</li>
+</ul>
+<h3 id="definicion-de-plantillas">Definición de plantillas</h3>
+<p>En definitiva es un formulario único que nos permite crear plantillas para los ditintos tipos de pantallas:</p>
+<ul>
+<li>Menú</li>
+<li>Panel de inicio</li>
+<li>Grid</li>
+<li>Buscador</li>
+<li>Visualización</li>
+<li>Edición</li>
+<li>Impresión</li>
+</ul>
+<p>Los campos a completar a la hora de rellenar una plantilla son:</p>
+<ul>
+<li>App: Identificador del App</li>
+<li>Idioma</li>
+<li>Objeto: Nombre de objeto</li>
+<li>Nombre : Nombre de la plantilla</li>
+<li>Modo: En cuál de los siete modos vamos a utilizar la plantilla (edit, grid, view, menú, inicio,buscador, print)</li>
+<li>Título pantalla: Título que aparecerá en la pantalla en cuestión. Es parseable cuando proceda utilizando {}</li>
+<li>Cabecera HTML: opción de introducir HTML5 como marcado en la cabecera.</li>
+<li>Template HTML: opción de introducir HTML5 como cuerpo.</li>
+<li>Pie HTML: opción de introducir HTML5 como marcado en el pie.</li>
+<li>Botonera: podemos pegar un marcado que represente botones que aparecerán en la parte superior de la plantilla</li>
+<li>SplitView: Indica si nuestro diseño utiliza splitview o pantalla dividida, solo aconsejable si trabajamos con tablets</li>
+<li>Posición: Posición dentro del splitview (izquierda o derecha) en el que visualizaremos la plantilla</li>
+</ul>
+<h3 id="menus">Menús</h3>
+<p>Toda aplicación necesita un menú por lo que crearemos una plantilla de tipo menú con las opciones que queremos en el menú:</p>
+<p>Seleccionaremos el objeto Inicio y el modo menú. Agregaremos un título y completaremos la plantilla HTML con un contenido.</p>
+<p>Este contenido donde básicamente utilizamos la función NavigateTo</p>
+<li onclick=\"navigateTo('grid','Pers_Pedido')\"><span class=\"km-icon km-cart\"></span>Pedidos</li>
+
+<li onclick=\"navigateTo('grid','Cuenta','nivel=\\'0\\'','gridClientes',null,null,'nivel=0')\"><span class=\"km-icon km-contacts\"></span>Clientes</li>
+
+<li onclick=\"navigateTo('grid','Cuenta','numEfectos>0','gridClientesEfectos')\"><span class=\"km-icon km-organize\"></span>Efectos</li>
+
+<li onclick=\"navigateTo('grid','Pers_Articulo')\"><span class=\"km-icon km-play\"></span>Stock (on line)</li>
+
+<li onclick=\"navigateTo('grid','Pers_Stock')\"><span class=\"km-icon km-play\"></span>Stock</li>
+
+<p>Produce el siguiente resultado:</p>
+<p><img alt="" src="../../../../docs_assets/images/hlxVIhF1I94K_HMOE13R_PHeqPF3eTJ4YA.png" /></p>
+<p>Panel de inicio.</p>
+<p>Podemos diseñar un panel de inicio para cuando arranque nuestro App. Para ello seleccionaremos el objeto Inicio y el modo panel Inicio. Agregaremos un título y completaremos la plantilla HTML con un contenido.</p>
+<p>Este contenido donde básicamente utilizamos la función NavigateTo</p>
+<div style=\"width:75%;max-width:400px;margin:0 auto;margin-top:5em;text-align:center;\">
+
+<img onclick=\"navigateTo('grid','Pers_Pedido')\" style=\"text-align:center;height:75px;\" src=\"data:image/png;base64,
+
+Marcadoimagenbase64\"/>
+
+<br/><br/>
+
+<img onclick=\"navigateTo('grid','Cuenta','nivel=\\'0\\'','gridClientes',null,null,'nivel=0')\" style=\"text-align:center;height:75px;\" src=\"data:image/png;base64, Marcadoimagenbase64\"/>
+
+<br/><br/>
+
+<img onclick=\"navigateTo('grid','Cuenta','numEfectos>0','gridClientesEfectos')\" style=\"text-align:center;height:75px;\" src=\"data:image/png;base64,Imagenbaase64\"/>
+
+<br/><br/>
+
+<img onclick=\"navigateTo('grid','Pers_Articulo')\" style=\"text-align:center;height:75px;\" src=\"data:image/png;base64,ImagenBase64\"/>
+
+<br/><br/>
+
+<div>
+
+
+Para las imágenes utilizamos su definición en base64, para ello podemos utilizar webs como <http://www.base64-image.de/> donde subimos la imagen y nos dan la definición base64 de esta.
+
+El resultado sería el que se muestra a continuación:
+
+
+
+![](../../../docs_assets/images/ZbWpwk3jEGcLC-f01Lh56t03KP1zVz4OeA.png)
+
+### Grids
+
+Podemos diseñar grids para los objetos que queramos seleccionaremos el objeto en cuestión y el modo grid, agregaremos un título y completaremos la plantilla HTML con un contenido.
+
+Este contenido donde básicamente utilizamos la función NavigateTo
+
+
+<pre><code class="language-html">&lt;li onclick=\&quot;navigateTo('view','Cuenta','IdCliente=\\\'{idcliente}\\\'','viewClientes')\&quot;&gt;{cliente} ({idcliente})&lt;/li&gt;
+</code></pre>
+
+
+En este caso estamos indicando que cuando se haga click navegue a la plantilla viewClientes. ya que podríamos tener varias plantillas de visualización distintas.
+
+Recordar que los filtro si son alfanumericos deben ir entre comitas (‘) y escapados con una barra (\\\’).
+
+El resultado sería el que se muestra a continuación:
+
+
+![](../../../docs_assets/images/zPN72Sj-tlmlYGkMOopZdI5GGX9Oc9sLOw.png)
+
+El buscador va condicionado a la cadena de busqueda que se haya puesto al definir la tabla del objeto.
+
+### Grids Online
+
+Existe la posibilidad de que la consulta de un objeto sea Online, en este caso no hace falta traerse ninguna tabla al dispositivo. Para definir un grid Online deberemos crear un objeto distinto con su correspondiente vista, e indicar que se va a tratar online, como es el caso siguiente donde podemos consultar los Stocks online. Obviamente esta opción solo funcionará cuando tengamos conexión de datos.
+
+
+![](../../../docs_assets/images/8DaNEksSsWOfUDmg10ucD-dOb6Sbs7-X5w.png)
+
+### Plantillas de visualización
+
+Podemos diseñar pantallas de visualización para los objetos que queramos, para ello seleccionaremos el objeto y el modo view, agregaremos un título y completaremos la plantilla HTML con un contenido.
+
+Este contenido donde básicamente utilizamos la función navigateTo y los marcadores entre llaves para posicionar los valores de las propiedades del objeto. Alguno de esto marcadores permiten el formateado como por ejemplo:
+
+  * Los de tipo Booleano:{RecEquivalencia|bool:Sí,No}
+  * Los de tipo Fecha:{FechaAlta|date:formato}
+  * Los de tipo Decimal:{Importe|decimal:Numero de decimales}
+
+
+<pre><code class="language-html">&lt;ul data-role=\&quot;listview\&quot; data-style=\&quot;inset\&quot; class=\&quot;km-widget km-listview km-list km-listinset\&quot;&gt;
+  &lt;li style=\&quot;text-align:right;\&quot;&gt;
+    &lt;img style=\&quot;float:left\&quot; src=\&quot;data:image/png;base64,Imagen en base64\&quot;/&gt;
+    &lt;span style=\&quot;font-size:1.5em;float:none;\&quot;&gt; {IdCliente} {Cliente}&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;label&gt;{RazonSocial}&lt;/label&gt;&lt;span&gt;{NIF}&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;label&gt;Teléfono&lt;/label&gt;&lt;span&gt;&lt;a href=\&quot;tel:{Telefono}\&quot;&gt;{Telefono}&lt;/a&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;label&gt;E-Mail&lt;/label&gt;&lt;span&gt;&lt;a href=\&quot;mailto:{Mail}\&quot;&gt;{Mail}&lt;/a&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;label&gt;Dirección&lt;/label&gt;&lt;span&gt;&lt;a href=\&quot;http://maps.google.es/maps?q={Direccion}\&quot;&gt;{Direccion}&lt;/a&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;label&gt;Población&lt;/label&gt;&lt;span&gt;{Ciudad}&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;label&gt;C.P.&lt;/label&gt;&lt;span&gt;{CodPostal}&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;label&gt;Recargo Equivalencia&lt;/label&gt;&lt;span&gt;{RecEquivalencia|bool:Sí,No}&lt;/span&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ul data-role=\&quot;listview\&quot; data-style=\&quot;inset\&quot; class=\&quot;km-widget km-listview km-list km-listinset\&quot;&gt;
+  &lt;li onclick=\&quot;navigateTo('grid','Cuenta','padre=\\'{idcliente}\\'','gridPlantas',null,null,'Padre={IdCliente}|nivel=1')\&quot;&gt;Plantas&lt;span class=\&quot;km-icon km-globe\&quot;&gt;&lt;/span&gt;&lt;/li&gt;
+  &lt;li onclick=\&quot;navigateTo('grid','Contacto','idcliente=\\'{idcliente}\\'',null,null,null,'IdCliente={IdCliente}')\&quot;&gt;Contactos&lt;span class=\&quot;km-icon km-contacts\&quot;&gt;&lt;/span&gt;&lt;/li&gt;
+  &lt;li onclick=\&quot;navigateTo('grid','Pers_Efecto','idcliente=\\'{idcliente}\\' and sustituido=0','gridEfectos',null,null,'IdCliente={IdCliente}')\&quot;&gt;Efectos&lt;span class=\&quot;km-icon km-organize\&quot;&gt;&lt;/span&gt;&lt;/li&gt;
+  &lt;li onclick=\&quot;navigateTo('grid','Pers_Pedido','idcliente=\\'{idcliente}\\'','gridPedidos',null,null,'IdCliente={IdCliente}')\&quot;&gt;Pedidos&lt;span class=\&quot;km-icon km-cart\&quot;&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</code></pre>
+
+
+Recordar que los filtro si son alfanumericos deben ir entre comitas (‘) y escapados con una barra (\\\’).
+
+El resultado sería el que se muestra a continuación:
+
+
+![](../../../docs_assets/images/zPpbicaHa5-PyhBh5oL9lZ9ibp1VP7Yhkg.png)
+
+En este caso ademas hemos añadido un botón para ir a la pantalla de edición rellenando el campo botonera con el sigueinte valor:
+
+
+<pre><code class="language-html">&lt;a href=\&quot;#\&quot; class=\&quot;km-button\&quot; onclick=\&quot;event.preventDefault();navigateTo('edit','Cuenta','Idcliente=\\'{IdCliente}\\'','editCuenta')\&quot;&gt;&lt;span class=\&quot;km-icon km-edit\&quot;&gt;&lt;/span&gt;&lt;/a&gt;
+</code></pre>
+
+
+Nota : Event.preventDefault evita que se dispare la opción href tras la ejecución del onclick
+
+### Plantillas de edición
+
+Podemos diseñar pantallas de edición para los objetos que queramos, para ello seleccionaremos el objeto y el modo edit, agregaremos un título y completaremos la plantilla HTML con un contenido.
+
+Este contenido es el más rico y complejo ya que utilizaremos gran parte de las funciones JavaScript estándar para formatear e inicializar los valores. Lo primero que debemos tener en cuenta es que se trata de un formulario por lo que todo deberá ir encerrado dentro de la etiqueta < form>
+
+Utilizaremos los distinstos tipos de inputs de HTML5 para diseñar el formulario con una serie de metadatos especificos nuestros y los tipicos del input:
+
+  * data-ahofield: para definir a que campo de la tabla va ligado
+  * data-ahodef: para definir el valor por defecto en el caso de que sea un registro nuevo
+  * data-ahosql : para definir el contenido de un desplegable para un campo
+  * value: Para asignar el valor
+  * Required: Para indicar que es requerido
+  * Step: En caso decimal indicar el paso (0.001) tres decimales
+  * ReadOnly: si es un campo de solo lectura
+  * Class: Indicar la clase del fichero de estilos css
+  * Style: Para indicar un estilo fijo
+
+
+<pre><code class="language-html">&lt;form&gt;
+  &lt;ul data-role=\&quot;listview\&quot; data-style=\&quot;inset\&quot; class=\&quot;km-widget km-listview km-list km-listinset\&quot;&gt;
+    &lt;li&gt;
+      &lt;label&gt;Nombre
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;Cliente\&quot; value=\&quot;{Cliente}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Razón Social
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;RazonSocial\&quot; value=\&quot;{RazonSocial}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Dirección
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;Direccion\&quot; value=\&quot;{Direccion}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Población
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;Ciudad\&quot; value=\&quot;{Ciudad}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;CP
+        &lt;input type=\&quot;number\&quot; data-ahofield=\&quot;CodPostal\&quot; value=\&quot;{CodPostal}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;NIF
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;NIF\&quot; value=\&quot;{NIF}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Teléfono
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;Telefono\&quot; value=\&quot;{Telefono}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;E-Mail
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;Mail\&quot; value=\&quot;{Mail}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Recargo de equivalencia
+        &lt;input type=\&quot;checkbox\&quot; data-ahofield=\&quot;RecEquivalencia\&quot; {RecEquivalencia|bool:checked} class=\&quot;km-icon km-check\&quot; /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;ul data-role=\&quot;listview\&quot; data-style=\&quot;inset\&quot; class=\&quot;km-widget km-listview km-list km-listinset\&quot;&gt;
+    &lt;li style=\&quot;text-align:center\&quot;&gt;
+      &lt;button onclick=\&quot;saveForm(event,function(){keyopen}insertReturn('Cuenta','IdCliente=\\'' + $('[data-ahofield=\\'IdCliente\\']').val()+'\\''){keyclose})\&quot; class=\&quot;km-button\&quot; title=\&quot;Guardar\&quot;&gt;&lt;span class=\&quot;km-icon icon-save km-notext\&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+      &lt;button onclick=\&quot;deleteForm(event)\&quot; class=\&quot;km-button\&quot; title=\&quot;Delete\&quot;&gt;&lt;span class=\&quot;km-icon km-delete km-notext\&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;div style=\&quot;display:none\&quot;&gt;
+    &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;Padre\&quot; data-ahodef=\&quot;setDefault('Padre','Padre')\&quot; value=\&quot;{Padre}\&quot; readonly /&gt;
+    &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;IdCliente\&quot; data-ahodef=\&quot;setMax('IdCliente','IdCliente')\&quot; value=\&quot;{IdCliente}\&quot; readonly /&gt;
+    &lt;input type=\&quot;number\&quot; data-ahofield=\&quot;regnuevo\&quot; data-ahodef=\&quot;setValue('regnuevo',1)\&quot; value=\&quot;{regnuevo}\&quot; /&gt;
+    &lt;input type=\&quot;number\&quot; data-ahofield=\&quot;regmodificado\&quot; data-ahodef=\&quot;setValue('regmodificado',1)\&quot; value=\&quot;1\&quot; /&gt;
+    &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;nivel\&quot; data-ahodef=\&quot;setDefault('nivel','nivel',0)\&quot; value=\&quot;{nivel}\&quot; /&gt;
+    &lt;input type=\&quot;date\&quot; data-ahofield=\&quot;fechaalta\&quot; data-ahodef=\&quot;setValue('fechaalta',dameFecha())\&quot; value=\&quot;{fechaalta}\&quot; /&gt;
+  &lt;/div&gt;
+&lt;/form&gt;
+</code></pre>
+
+
+Nota : Recordar que los filtro si son alfanumericos deben ir entre comitas (‘) y escapados con una barra (\\\’).
+
+Nota : Cuando tengamos que poner llaves de Javascript dentro de un marcado deberemos sustituirlos por {keyopen} y {keyclose}.Nota : Event.preventDefault evita que se dispare la opción href tras la ejecución del onclick.
+
+El resultado sería el que se muestra a continuación:
+
+
+![](../../../docs_assets/images/Q9LgMvSkWt7CaIRDlNxuQzEOoZp9XQuK2Q.png)
+
+Veamos otro ejemplo:
+
+
+<pre><code class="language-html">&lt;form&gt;
+  &lt;ul data-role=\&quot;listview\&quot; data-style=\&quot;inset\&quot; class=\&quot;km-widget km-listview km-list km-listinset\&quot;&gt;
+    &lt;li&gt;
+      &lt;label&gt;Cliente
+        &lt;input type=\&quot;text\&quot; id=\&quot;Cliente\&quot; onclick=\&quot;loadF3('Cuenta','nivel=0')\&quot; data-ahofield=\&quot;Cliente\&quot; value=\&quot;{Cliente}\&quot; required onkeydown=\&quot;event.preventDefault();\&quot; /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Planta
+        &lt;input type=\&quot;text\&quot; id=\&quot;Planta\&quot; onclick=\&quot;loadF3('Cuenta','padre=\\''+$('#IdCliente').val()+'\\'')\&quot; data-ahofield=\&quot;Planta\&quot; value=\&quot;{Planta}\&quot; onkeydown=\&quot;event.preventDefault();\&quot; /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Observaciones
+        &lt;input type=\&quot;text\&quot; data-ahofield=\&quot;Observaciones\&quot; value=\&quot;{Observaciones}\&quot; /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Descuento
+        &lt;input type=\&quot;number\&quot; id=\&quot;Descuento\&quot; data-ahofield=\&quot;Descuento\&quot; value=\&quot;{Descuento}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+
+&lt;/li&gt;
+
+    &lt;li&gt;
+      &lt;label&gt;Pronto Pago
+        &lt;input type=\&quot;number\&quot; Id=\&quot;ProntoPago\&quot; data-ahofield=\&quot;ProntoPago\&quot; value=\&quot;{ProntoPago}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Fecha
+        &lt;input type=\&quot;date\&quot; data-ahofield=\&quot;Fecha\&quot; value=\&quot;{Fecha|date:YYYY-MM-DD}\&quot; data-ahodef=\&quot;setValue('Fecha',dameFecha())\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Nº Pedido Cli
+        &lt;input type=\&quot;number\&quot; data-ahofield=\&quot;IdPedidoCli\&quot; value=\&quot;{IdPedidoCli}\&quot; /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Serie
+        &lt;select id=\&quot;SeriePedido\&quot; data-ahofield=\&quot;SeriePedido\&quot; data-ahosql=\&quot;select Descrip, SerieFactura from series order by descrip\&quot; value=\&quot;{SeriePedido}\&quot; data-ahodef=\&quot;setValue('SeriePedido','0')\&quot;\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;label&gt;Forma de Pago
+        &lt;select id=\&quot;FormaPago\&quot; data-ahofield=\&quot;FormaPago\&quot; data-ahosql=\&quot;select descrip,idFormaPago from formas_Pago order by descrip\&quot; value=\&quot;{FormaPago}\&quot; required /&gt;
+      &lt;/label&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;ul data-role=\&quot;listview\&quot; data-style=\&quot;inset\&quot; class=\&quot;km-widget km-listview km-list km-listinset\&quot;&gt;
+    &lt;li&gt;
+      &lt;button onclick=\&quot;saveForm(event,function(){keyopen}insertReturn('Pers_Pedido','IdPedido=' + $('[data-ahofield=\\'IdPedido\\']').val()){keyclose})\&quot; class=\&quot;km-button\&quot; title=\&quot;Guardar\&quot; style=\&quot;float:right;\&quot;&gt;&lt;span class=\&quot;km-icon icon-save km-notext\&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+      &lt;button onclick=\&quot;saveForm(event)\&quot; class=\&quot;km-button\&quot; title=\&quot;Delete\&quot; style=\&quot;float:left;\&quot;&gt;&lt;span class=\&quot;km-icon km-delete km-notext\&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/form&gt;
+
+&lt;input id=\&quot;IdPedido\&quot; style=\&quot;display:none;\&quot; type=\&quot;text\&quot; data-ahofield=\&quot;IdPedido\&quot; data-ahodef=\&quot;setMax('IdPedido','IdPedido')\&quot; value=\&quot;{IdPedido}\&quot; readonly required /&gt;
+&lt;input id=\&quot;IdCliente\&quot; style=\&quot;display:none;\&quot; type=\&quot;text\&quot; data-ahofield=\&quot;IdCliente\&quot; value=\&quot;{IdCliente}\&quot; required /&gt;
+&lt;input id=\&quot;IdPlanta\&quot; style=\&quot;display:none;\&quot; type=\&quot;text\&quot; data-ahofield=\&quot;IdPlanta\&quot; value=\&quot;{IdPlanta}\&quot; /&gt;
+&lt;input id=\&quot;IdPlanta\&quot; style=\&quot;display:none;\&quot; type=\&quot;text\&quot; data-ahofield=\&quot;IdLista\&quot; value=\&quot;{IdLista}\&quot; data-ahodef=\&quot;setValue('IdLista','100')\&quot; /&gt;
+</code></pre>
+
+
+Su resultado sería:
+
+
+![](../../../docs_assets/images/j9isNQbceI9VQ-gIaKHmYVT3nXgVolDZAA.png)
+
+Vemos que en este ejemplo además se ha implementado la opción del buscador F3 para el cliente. O la de la planta que además le pasa como filtro el cliente seleccionado previamente. Este loadF3 se basa en un buscador que veremos a continuación.
+
+### Buscadores
+
+Como hemos visto en el punto anterior, es interesante poder diseñar pantallas emergentes que sirvan para buscar y seleccionar partiendo de un campo. Para ello crearemos una plantilla de tipo buscador.
+
+Al crearlo indicaremos el objeto que queramos, el modo buscador, agregaremos un título y completaremos la plantilla HTML con un contenido.
+
+
+<pre><code class="language-html">&lt;li onclick=\&quot;funSetClientePlanta('{IdCliente}','{Cliente}','{nivel}','{FormaPago}','{Descuento}','{ProntoPago}')\&quot;&gt;{Cliente} ({IdCliente})&lt;/li&gt;
+</code></pre>
+
+
+Este contenido tiene una función personalizada que me permite hacer cosas a la hora de seleccionar un cliente. En este caso quiero pasarle a mi función distintos campos del cliente para que pueda pegarlos en el formulario. En el siguiente punto veremos donde podemos definir nuestra función personalizada.
+
+### Definir código y estilos adicionales
+
+Otro de los apartados a la hora de diseñar APP es la parte de programación. Obviamente se trata de programación JavaScript y JQuery, y hay un apartado específico para ello que además permite incluir otros elementos HTML 5 como clases para estilos etc.
+
+Para ello en el apartado de cabeceras y código crearemos una entrada nueva indicando el contenido y el nombre de la página. En este caso deberá llamarse Index.html
+
+EL contenido de la función funSetClientePlanta pega los campos que se le pasan en el formulario que está activo y luego cierrra la ventana modal.
+
+
+<pre><code class="language-javascript">&lt;script&gt;
+// PEDIDOS
+function funSetClientePlanta(IdCliente,Cliente,nivel,FormaPago,Descuento,ProntoPago){
+  if (nivel != 1){
+    $('#IdCliente').val(IdCliente);
+    $('#Cliente').val(Cliente);
+  } else {
+    $('#IdPlanta').val(IdCliente);
+    $('#Planta').val(Cliente);
+  }
+
+  $('#FormaPago').val(FormaPago);
+  $('#Descuento').val(Descuento);
+  $('#ProntoPago').val(ProntoPago);
+
+  // cerramos la ventana modal que se llama popover-people
+  $(\&quot;#popover-people\&quot;).data(\&quot;kendoMobilePopOver\&quot;).close();
+}
+&lt;/script&gt;
+</code></pre>
+
+
+Existe también la opción de personalizar el final de la sincronización. Para ello deberemos indicar como nombre de la página sincronizar.html y la función debe llamarse persAfterSync , que se ejecutará si la sincronización ha finalizado con éxito.
+
+Existe también un persBeforeSync que se ejecutará antes de realizar la sincronización.
+
+Existe también persBeforeSend que se ejecuta antes de enviar los datos
+
+Existe también persAfterSend que se ejecuta después de enviar los datos. En el ejemplo a continuación borramos una serie de tablas una vez completado el envío.
+
+
+<pre><code class="language-javascript">&lt;script&gt;
+function persAfterSync(completa)
+{
+  // despues de cada sincronización
+}
+
+// cuando termina de enviar datos si ha funcionado se ejecuta persAfterSend()
+function persAfterSend()
+{
+  EjecutaSQL('delete from pedidos_lineas');
+  EjecutaSQL('delete from pedidos');
+  EjecutaSQL('delete from efectos where regnuevo&lt;&gt;0 and regmodificado&lt;&gt;0');
+  EjecutaSQL('delete from cuentas where regnuevo&lt;&gt;0');
+}
+&lt;/script&gt;
+</code></pre>
+
+
+### Plantillas de impresión
+
+Esta opción se implementará en futuras versiones
+
+### Crear las consultas de vuelta
+
+Otro proceso fundamental es como crear el proceso de vuelta de los datos nuevos o manipulados. Para ello accedemos al apartado de datos de vuelta e indicaremos que datos queremos traer y que Stored Procedure de nuestro servidor se va a encargar de procesarlos.
+
+Esta parte es la más complicada y crítica de todo el proceso de generación de App, ya que hay que tener un conocimiento exhaustivo de donde queremos introducir la información que recibamos del App.
+
+Básicamente deberemos indicar que información de que tablas queremos devolver, con qué condiciones, en qué orden y que proceso ejecutaremos una vez finalizada la sincronización.
+
+Para ello indicaremos:
+
+- App: Identificador de la aplicación
+- Orden: Orden en que se realiza la sincronización
+- SQL: Instrucción SQL sobre la base de datos del App
+- Tabla: Nombre de la tabla temporal resultante
+- Stored Fin: Nombre de la Stored procedure que se ejecutará una vez finalizado todo el proceso de sincronización.
+
+![](../../../docs_assets/images/zcrxlp23fxbe9YPBmRhtljHZRt9NBdG8Fw.png)
+
+![](../../../docs_assets/images/pIpLeInOecm-t4P-ejxlHviPU4y_E98xOg.png)
+
+Para que la sincronización de vuelta se pueda llevar acabo deberemos tener en nuestro modelo de datos la sigueinte Stored Procedure pNet_offline_Sync
+
+
+<pre><code class="language-sql">Crete Procedure [dbo].[pNet_offline_sync]
+
+@SyncGUID nvarchar(max),
+@StoredRet nvarchar(150)
+
+as
+
+BEGIN
+
+declare @Json nvarchar(max)
+
+select @Json='{'+jsonvalue+'}' from net_offline_sync where convert(nvarchar(max),syncGUID)=@SyncGUID
+
+DECLARE @TabPropiedades JSONHierarchy
+
+insert into @TabPropiedades
+
+select * from dbo.funParseJson(@Json)
+
+declare @Fields as nvarchar(max)
+
+declare @Ids as nvarchar(max)
+
+declare @name as nvarchar(max)
+
+declare CursorPivot CURSOR for
+
+SELECT
+
+name,
+
+Select top 1 @FieldsRET=left(S,len(s)-1) from (SELECT parent_id,replace(replace(convert(varchar(max),(SELECT convert(varchar(max),name)
+
+FROM @TabPropiedades A WHERE A.parent_id = B.parent_id FOR XML PATH(''name''), TYPE)),''&lt;name&gt;'',''''),''&lt;/name&gt;'','','') S
+
+FROM @TabPropiedades B where parent_id in (select object_id from @TabPropiedades where parent_id ='+convert(varchar,object_id)+')) Oper' as Fields,
+
+Select distinct @IdsRET=left(S,len(s)-1) from(
+
+SELECT replace(replace(convert(varchar(max),(SELECT convert(varchar(max),parent_id)
+
+FROM (select distinct parent_id from @TabPropiedades A where parent_id in (select object_id from @TabPropiedades where parent_id ='+convert(varchar,object_id)+') ) X
+
+FOR XML PATH(''parent_id''), TYPE)),''&lt;parent_id&gt;'',''''),''&lt;/parent_id&gt;'','','') S
+
+) Oper' as Ids
+
+FROM @TabPropiedades where parent_id =(select object_id FROM @TabPropiedades where parent_id is null)
+
+OPEN CursorPivot
+
+FETCH NEXT FROM CursorPivot INTO @name,@Fields, @Ids
+
+declare @SqlPivot as nvarchar(max)
+
+set @sqlpivot=''
+
+DECLARE @ParmDefinition nvarchar(500);
+
+WHILE @@FETCH_STATUS = 0 BEGIN
+
+declare @FieldsRet as nvarchar(max)
+
+declare @IdsRET as nvarchar(max)
+
+SET @ParmDefinition = N'@TabPropiedades JSONHierarchy readonly, @FieldsRet varchar(max) OUTPUT';
+
+EXECUTE sp_executesql @fields, @ParmDefinition, @tabpropiedades = @tabpropiedades, @FieldsRet=@FieldsRet OUTPUT;
+
+SET @ParmDefinition = N'@TabPropiedades JSONHierarchy readonly, @IdsRET varchar(max) OUTPUT';
+
+EXECUTE sp_executesql @Ids, @ParmDefinition, @tabpropiedades = @tabpropiedades, @IdsRET=@IdsRET OUTPUT;
+
+set @SqlPivot=@SqlPivot+'
+
+SELECT parent_ID,'+@FieldsRET+'
+
+INTO #'+@name+'
+
+FROM
+
+(SELECT parent_ID,name,stringValue
+
+FROM @TabPropiedades where parent_ID in ('+@IdsRET+') ) p
+
+PIVOT
+
+(
+
+MAX (stringValue)
+
+FOR NAME IN ('+@FieldsRET+')
+
+) AS pvt
+
+ORDER BY parent_ID;'
+
+FETCH NEXT FROM CursorPivot INTO @name,@Fields, @Ids
+
+END
+
+CLOSE CursorPivot
+
+DEALLOCATE CursorPivot
+
+declare @partes int
+
+set @SqlPivot = @SqlPivot +';exec '+@StoredRet+''''+@SyncGUID+''''
+
+SET @ParmDefinition = N'@TabPropiedades JSONHierarchy readonly';
+
+EXECUTE sp_executesql @SqlPivot, @ParmDefinition, @tabpropiedades = @tabpropiedades;
+
+return -1
+
+END
+
+
+</code></pre>
+
+
+Y la siguiente tabla encargada de almacenar la información que le llega de cada App y de hacer las funciones de Log Net_Offline_Sync :
+
+
+
+
+<pre><code class="language-sql">
+CREATE TABLE [dbo].[Net_Offline_Sync](Configurar una App Offline en Framework.md) NOT NULL,
+
+[IdApp] [nvarchar](../../Explotación de información/Panel de Inicio/Error HTTP 500.19 - Internal Server Error.md) NOT NULL,
+
+[FechaSync] [smalldatetime] NOT NULL CONSTRAINT [DF_Net_Offline_Sync_FechaSync] DEFAULT (getdate()),
+
+[Usuario] [nvarchar](150) NOT NULL,
+
+[JsonValue] [nvarchar](max) NOT NULL,
+
+[Finalizado] [bit] NOT NULL CONSTRAINT [DF_Net_Offline_Sync_Finalizado] DEFAULT ((0)),
+
+[Error] [bit] NOT NULL CONSTRAINT [DF_Net_Offline_Sync_Error] DEFAULT ((0)),
+
+[ErrorDesc] [nvarchar](max) NULL,
+
+[SyncGUID] [uniqueidentifier] NOT NULL,
+
+[IdEmpleado] [int] NOT NULL,
+
+CONSTRAINT [PK_Net_Offline_Sync] PRIMARY KEY CLUSTERED
+
+(
+
+[IdSync] ASC
+
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+
+</code></pre>
+
+
+A partir de aquí ya solo nos quedaría crea nuestra stored procedure de procesado de la vuelta y que tendrá el nombre que hayamos puesto en la lista de sincronizaciones:
+
+
+![](../../../docs_assets/images/xPokw6rX81uj-eT9UBHKr9q_SBITYvnRCw.png)
+
+Aquí tenemos un ejemplo de cómo podría ser esta Stored para una funcionalidad concreta:
+
+
+
+<pre><code class="language-sql">Create PrOCEDURE [dbo].[pPersNet_offline_Pedidos_Efectos]
+
+@SyncGUID nvarchar(max)
+
+as
+
+BEGIN
+
+-- Ojo en todos los updates cambiar la fecha de insertupdate
+
+DECLARE @IdLinea int ,@Fecha smalldatetime
+
+DECLARE @vRet int,@ERRORMSG nvarchar(max)=''
+
+DECLARE @IdLista T_id_lista ,@IdEmpleado T_id_empleado
+
+-- Las tablas tienen un campo de regnuevo y regmodiifcado si los dos están a 0 no hay que hacer nada con los regisros
+
+BEGIN TRAN
+
+BEGIN TRY
+
+--Net_offline_sync
+
+--Obtengo empleado que realiza la sincronización
+
+select @IdEmpleado=IdEmpleado from Net_Offline_Sync where SyncGUID=@SyncGUID
+
+--CUENTAS
+
+IF (SELECT object_id('tempdb..#cuentas')) IS NOT NULL BEGIN
+
+delete from PersWP8_Clientes where idEmpleado=@IdEmpleado
+
+IF EXISTS (select * from #cuentas where regnuevo&lt;&gt;0) BEGIN
+
+INSERT INTO PersWP8_Clientes ([IdEmpleado] ,[IdCliente] ,[Cliente] ,[RazonSocial] ,[Direccion] ,[Ciudad] ,[CodPostal],[Nif] ,[NumTelefono] ,[E_Mail] ,[FechaAlta] ,[RecEquivalencia] ,[Padre] ,[Nuevo])
+
+select @IdEmpleado,Idcliente, cliente,Razonsocial,Direccion,Ciudad,CodPostal,NIf,telefono,Mail,REPLACE (FechaAlta,'-',''), RecEquivalencia,case when Padre='' then Null else Padre end , 1 
+
+from #cuentas where regnuevo&lt;&gt;0
+
+END
+
+IF EXISTS (select * from #cuentas where regnuevo=0 and regmodificado &lt;&gt;0) BEGIN
+
+INSERT INTO PersWP8_Clientes ([IdEmpleado] ,[IdCliente] ,[Cliente] ,[RazonSocial] ,[Direccion] ,[Ciudad] ,[CodPostal],[Nif] ,[NumTelefono] ,[E_Mail] ,[FechaAlta] ,[RecEquivalencia] ,[Padre] ,[Nuevo])
+
+select @IdEmpleado,Idcliente, Cliente,Razonsocial,Direccion,Ciudad,CodPostal,NIf,telefono,Mail,REPLACE (FechaAlta,'-',''), RecEquivalencia,case when Padre='' then Null else Padre end, 0 from #cuentas where regnuevo=0 and regmodificado &lt;&gt;0
+
+END
+
+END
+
+--PEDIDOS
+
+IF (SELECT object_id('tempdb..#pedidos')) IS NOT NULL BEGIN
+
+delete from PersWP8_Pedidos where idEmpleado=@IdEmpleado
+
+IF EXISTS (select * from #pedidos ) BEGIN
+
+--PRINT 'PEDIDOS'
+
+INSERT INTO PersWP8_Pedidos ([IdEmpleado],[IdPedido],[IdCliente],[DescripcionPed],[IdPedidoCli],[Fecha],[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],[FechaInsertUpdate])
+
+select @IdEmpleado,[IdPedido],[IdCliente],[DescripcionPed],[IdPedidoCli],REPLACE (Fecha,'-',''),[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],GETDATE() from #pedidos where Idplanta =''
+
+INSERT INTO PersWP8_Pedidos ([IdEmpleado],[IdPedido],[IdCliente],[DescripcionPed],[IdPedidoCli],[Fecha],[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],[FechaInsertUpdate])
+
+select @IdEmpleado,[IdPedido],IdPlanta,[DescripcionPed],[IdPedidoCli],REPLACE (Fecha,'-',''),[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],GETDATE() from #pedidos where Idplanta &lt;&gt;''
+
+END
+
+END
+
+--PEDIDOS_LINEAS
+
+IF (SELECT object_id('tempdb..#pedidos_lineas')) IS NOT NULL BEGIN
+
+delete from PersWP8_Pedidos_Lineas where idEmpleado=@IdEmpleado
+
+IF EXISTS (select * from #pedidos_lineas ) BEGIN
+
+--PRINT 'PEDIDOS_LINEAS'
+
+INSERT INTO PersWP8_Pedidos_Lineas ([IdEmpleado],[IdPedido],[IdLinea] ,[IdArticulo],[Descrip],[Cantidad],[Precio],[DtoLP1],[DtoLP2],[Descuento],[Observaciones],[FechaInsertUpdate])
+
+select @IdEmpleado,[IdPedido],[IdLinea] ,[IdArticulo],[Descrip],[Cantidad],[Precio],[DtoLP1],[DtoLP2],isnull([Descuento_linea],0),[Observaciones], convert(smalldatetime,GETDATE()) from #pedidos_lineas
+
+END
+
+END
+
+--LANZAR STORED PARA PROCESAR PEDIDOS
+
+EXEC @vRet=pPersWP8_ProcesarPedidos @IdEmpleado
+
+if @vRet&lt;&gt;-1 raiserror('ERROR PROCESANDO LOS CLIENTES/PEDIDOS.',12,1)
+
+--EFECTOS
+
+IF (SELECT object_id('tempdb..#efectos')) IS NOT NULL BEGIN
+
+IF EXISTS (select * from #efectos where regnuevo&lt;&gt;0 or regmodificado &lt;&gt;0) BEGIN
+
+--PRINT 'EFECTOS'
+
+Insert Into Efectos_Temporal (IdDocEfecto, FormaCobro, ImporteCobrado, FechaCobro,Sustituido,Tipo,Importe,IdDocsPadres)
+
+select [IdDoc],formacobro,ImporteCobrado,REPLACE (FechaCobro,'-',''),sustituido,tipo,importeTotal,IdDocsPadres from #efectos where regnuevo&lt;&gt;0 or regmodificado&lt;&gt;0
+
+END
+
+END
+
+UPDATE Net_offline_sync SET Finalizado=1 where SyncGUID =@SyncGUID
+
+-- se borrar lo sincronizado aqui
+
+delete from PersWP8_Clientes where IdEmpleado=@IdEmpleado
+
+delete from PersWP8_Pedidos where IdEmpleado=@IdEmpleado
+
+delete from PersWP8_Pedidos_Lineas where idEmpleado=@IdEmpleado
+
+COMMIT TRAN
+
+return -1
+
+END TRY
+
+BEGIN CATCH
+
+IF @@TRANCOUNT &gt;0 BEGIN
+
+ROLLBACK TRAN
+
+END
+
+UPDATE Net_offline_sync SET Error=1 , ErrorDesc=ERROR_MESSAGE() , Finalizado=1 where SyncGUID =@SyncGUID
+
+DECLARE @CatchError NVARCHAR(MAX)
+
+SET @CatchError=dbo.funImprimeError(ERROR_MESSAGE(),ERROR_NUMBER(),ERROR_PROCEDURE(),@@PROCID ,ERROR_LINE())
+
+RAISERROR(@CatchError,12,1)
+
+RETURN 0
+
+END CATCH
+
+END
+
+</code></pre>
+
+
+### Modo Debug
+
+
+Desde el dispositivo podemos lanzar el modo Debug manteniendo pulsada la barra administración del menú unos 5 segundos.
+
+Esto hará que aparezca el siguiente menú:
+
+
+![](../../../docs_assets/images/MXf94a9LaW3lZvyW2uIzDUWs-tPPi6YI1w.png)
+
+Este menú nos permitirá:
+
+  * Ver el código HTML de la página
+  * Acceder a la BD del dispositivo y realizar consultas SQL sobre ella
+  * Lanzar un depurador de JavaScript
+  * Recargar solo las plantillas de la aplicación
+
+
+![](../../../docs_assets/images/8g32jF85W4LSdjN6fsiC50I9sDg7MsNtGQ.png)
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": [], "search": "../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
