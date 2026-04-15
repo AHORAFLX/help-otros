@@ -1,0 +1,3 @@
+# Modelos Tributarios: No obtenemos el importe deseado en la casilla
+
+Desde la versión 4.4.1600 los modelos tributarios se calculan a través de la operación fiscal de la linea de factura. Por tanto, en caso de no obtener los importes en las casillas deseadas o existen importes de facturas que no se han incluido en el modelo, hay que revisar las operaciones fiscales que se han calculado en las lineas de la factura. Seguramente el programa no ha podido calcular correctamente a que operación corresponde esa linea y se ha calculado la operación fiscal como "no sujeta" , si le indicamos cual es la operación fiscal correcta el modelo lo acumulará correctamente en su casilla correspondiente.
