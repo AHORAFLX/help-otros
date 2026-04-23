@@ -8,40 +8,40 @@ Los principales aspectos a tener en cuenta y que se deben de conocer serían:
 
   
 
-Estados del stock
+[Estados del stock](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Estados%20del%20Stock/)
 
-Consulta de stock
+[Consulta de stock](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Consulta%20de%20Stocks/)
 
-Histórico de movimientos
+[Histórico de movimientos](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Hist%C3%B3rico%20de%20movimientos/)
 
-Movimientos manuales
+[Movimientos manuales](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Movimientos%20manuales/)
 
-Albaranes de envío
+[Albaranes de envío](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Albaranes%20de%20env%C3%ADo/)
 
-[Tipos de movimientos](../../Explotación de información/QlikView/QlikView - Tipos de licencias QlikView.md)
+[Tipos de movimientos](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Tipos%20de%20movimientos/)
 
 Gestión de Lotes y propiedades de artículos:
 
-  * [TPV - ERP - Configuración Lotes y propiedades de artículos](CERTIFICACIÓN FUNCIONAL GENERAL - Clientes-Ventas ERP CRM TPV.md)
-  * [Logística - Configuración de Lotes ](../../Helpdesk/Reciclar/TPV - Menú de configuración - Temas.md)
-  * [Logística - Trabajar con lotes en AHORA ERP ](../../Explotación de información/QlikView/QlikView - Nuevo nodo en AHORA Decisión en ERP.md)
-  * [Logística - Pantalla de Lotes](../../ERP/Logística%20-%20Gestión%20de%20lotes/Logística%20-%20Pantalla%20de%20Lotes.md)
-  * [Gestión de propiedades](https://ayuda.ahora.es/{{producto}}/44001195105)
+  * [TPV - ERP - Configuración Lotes y propiedades de artículos](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20propiedades/Log%C3%ADstica%20-%20Tallas%20y%20Colores%20-%20Art%C3%ADculos%20por%20propiedades/)
+  * [Logística - Configuración de Lotes ](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20lotes/Log%C3%ADstica%20-%20Configuraci%C3%B3n%20de%20Lotes/)
+  * [Logística - Trabajar con lotes en AHORA ERP ](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20lotes/Log%C3%ADstica%20-%20Trabajar%20con%20lotes%20en%20AHORA%20ERP/)
+  * [Logística - Pantalla de Lotes](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20lotes/Log%C3%ADstica%20-%20Pantalla%20de%20Lotes/)
+  * [Gestión de propiedades](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20lotes/Log%C3%ADstica%20-%20Configuraci%C3%B3n%20de%20Lotes/)
 
-[Logística - Números de Serie - Configuración](../../Helpdesk/Reciclar/TPV - Menú de configuración - Temas.md)
+[Logística - Números de Serie - Configuración](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20N%C3%BAmeros%20de%20Serie/Log%C3%ADstica%20-%20N%C3%BAmeros%20de%20Serie%20-%20Configuraci%C3%B3n/)
 
-Logística - Detalle de números de serie en compras
+[Logística - Detalle de números de serie en compras](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20N%C3%BAmeros%20de%20Serie/Log%C3%ADstica%20-%20Detalle%20de%20n%C3%BAmeros%20de%20serie%20en%20compras/)
 
-[Gestión de presentaciones](../../Helpdesk/Portal de Canal/Portal - Gestión de licencias versión 4.4.2100 o anterior.md)
+[Gestión de presentaciones](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Definici%C3%B3n%20y%20uso%20de%20las%20Presentaciones/)
 
-Inventarios
+[Inventarios](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Inventarios)
 
-[ERP - Almacén - Gestión de inventarios](../../Helpdesk/Portal de Canal/Portal - Gestión de licencias versión 4.4.2100 o anterior.md)
+[ERP - Almacén - Gestión de inventarios](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Gesti%C3%B3n%20de%20inventarios/)
 
-Cierres de inventario
+[Cierres de inventario](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Cierres%20de%20Inventario/)
 
-[Depósitos](../../Explotación de información/QlikView/QlikView - CM Compra - Venta - Artículos-Familia.md)
+Depósitos
 
-[Almacén - Gestión de stocks mínimos y aprovisionamiento](../../Helpdesk/Portal de Canal/Portal - Gestión de licencias versión 4.4.2100 o anterior.md)
+[Almacén - Gestión de stocks mínimos y aprovisionamiento](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Gesti%C3%B3n%20de%20stocks%20m%C3%ADnimos%20y%20aprovisionamiento/)
 
-Gestión de ubicaciones
+[Gestión de ubicaciones](https://ayuda.ahora.es/erp/2026.03/ERP/Almac%C3%A9n/ERP%20-%20Almac%C3%A9n%20-%20Ubicaciones/)

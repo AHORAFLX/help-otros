@@ -159,11 +159,10 @@ Antes de continuar con el proceso de amortización, se podrá modificar el cuadr
 
 las cuotas por ejemplo cuando tratamos de hacer coincidir el cuadro de amortización que se migra desde otra aplicación. Podemos modificar aquellas cuotas que aún no han sido amortizadas.
 
-  
 
-<table class="fr-no-borders" data-identifyelement="855" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px; margin-right: 0px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-dib" data-id="2043058856952" src="../../../docs_assets/images/VvEPICL9dglhW_b0dsOsdMD8Qyn6-7Dt1g.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto; display: block; float: none; width: 349px;"/></span></span></span></td><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-dib" data-id="2043058857026" src="../../../docs_assets/images/6-NcfK37Cz0wWYGHdg1xKN7wTzQALBvffg.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto; display: block; float: none; width: 251px;"/></span></span></span></td></tr></tbody></table>
+![](../../../docs_assets/images/VvEPICL9dglhW_b0dsOsdMD8Qyn6-7Dt1g.png)
 
- 
+![](../../../docs_assets/images/6-NcfK37Cz0wWYGHdg1xKN7wTzQALBvffg.png)
 
 _Modificar Cuadro contable_
 
@@ -199,11 +198,10 @@ Amortizar desde Menú utilidades
 
 Desde esta opción de menú, activaremos la pantalla de amortizaciones, donde si filtramos por mes, nos aparecerán las cuotas de la amortización, podremos marcarlas y escoger amortizar por naturaleza o de forma individual.
 
-  
+![](../../../docs_assets/images/mrd-Dnu-AKe7ws5M_EnwWUZcseQ3EvpSWg.png)
 
-<table class="fr-no-borders" data-identifyelement="899" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-fil fr-dib" data-id="2043059103626" src="../../../docs_assets/images/mrd-Dnu-AKe7ws5M_EnwWUZcseQ3EvpSWg.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; width: auto;"/></span></span></span></td><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-fil fr-dib" data-id="2043059103680" src="../../../docs_assets/images/HVAn0CSt-P6vhcXD-IjpyzC9gnbqTQ0DRA.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; width: auto;"/></span></span></span></td></tr></tbody></table>
+![](../../../docs_assets/images/HVAn0CSt-P6vhcXD-IjpyzC9gnbqTQ0DRA.png)
 
- 
 
 _Amortización menú utilidades_
 
@@ -243,9 +241,10 @@ Mediante la opción de menú -> Utilidades -> Marcar líneas como amortizadas, s
 
 También podemos marcar cuotas como amortizadas de forma masiva sin contabilizar desde la grid de cuotas mensual o anual. Para ello nos posicionaremos en la cuota hasta la cual queremos marcar como amortizada, usaremos click derecho - “Amortizar” y nos aparece el asistente contable donde debemos desmarcar el check GENERAR ASIENTOS para que no genere apuntes contables. Indicaremos la Fecha Actualización que quedará como fecha de Amortización de todas las cuotas amortizadas.
 
-<table class="fr-no-borders" data-identifyelement="953" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-fil fr-dib" data-id="2043058864823" src="../../../docs_assets/images/yt--nEIfBt9C-r4hSYrka20uagFBWzXBlg.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; width: 349px;"/></span></span></span></td><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-fil fr-dib" data-id="2043058864858" src="../../../docs_assets/images/6_kk8SeTZ3IkXo0_gZJ-RiuxuaMlKOq4jg.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; width: 348px;"/></span></span></span></td></tr></tbody></table>
 
- 
+![](../../../docs_assets/images/yt--nEIfBt9C-r4hSYrka20uagFBWzXBlg.png)
+
+![](../../../docs_assets/images/6_kk8SeTZ3IkXo0_gZJ-RiuxuaMlKOq4jg.png)
 
 _Marcar cuotas como amortizadas_
 
@@ -253,13 +252,16 @@ Desamortizar línea por línea
 
 Para amortizar línea por línea, utilizaremos el menú contextual (botón derecho del ratón) -> Amortizar sobre la línea.
 
-![](../../../docs_assets/images/M9nY3U-Y4yIXXW4fXjWqPXMV5jCdRXaAlw.png)_Desamortizar desde la Grid_
+![](../../../docs_assets/images/M9nY3U-Y4yIXXW4fXjWqPXMV5jCdRXaAlw.png)
+
+_Desamortizar desde la Grid_
 
 Dependiendo del criterio contable de las amortizaciones, en unos casos necesitamos tener un asiento contable por cada cuota que se está desamortizando o un asiento contable de todas las cuotas que estamos desamortizando. En función del criterio anteriormente detallado, si por ejemplo estamos a mes de junio 2019, desamortizamos las primeras seis cuotas del año y nuestro objetivo es tener un asiento contable por el total de las cuotas desamortizadas, nos posicionaremos en el mes de junio y amortizaremos dejando marcado el check de “Generar asientos”. Si nuestro objetivo es tener un asiento contable por cada cuota desamortizada, iremos desamortizando mes a mes dejando marcado el check de “Generar asientos” para tener un registro contable de la amortización de forma mensual.
 
-<table class="fr-no-borders" data-identifyelement="984" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-fil fr-dib" data-id="2043058865749" src="../../../docs_assets/images/pFQXcK26tm0OoaEkRxHekTFP__H1WB9Whg.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; width: 333px;"/></span></span></span></td><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; color: rgb(0, 0, 0);"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-fil fr-dib" data-id="2043058865792" src="../../../docs_assets/images/i6JXaT57n8jqYCtsNwbL8FlOYQCp7R95lA.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; width: 320px;"/></span></span></span></td></tr></tbody></table>
+![](../../../docs_assets/images/pFQXcK26tm0OoaEkRxHekTFP__H1WB9Whg.png)
 
- 
+![](../../../docs_assets/images/i6JXaT57n8jqYCtsNwbL8FlOYQCp7R95lA.png) 
+
 
 _Generar asientos al Desamortizar_
 
@@ -277,7 +279,9 @@ Desde esta opción de menú, activaremos la pantalla de desamortizar, donde si f
 
  
 
-![](../../../docs_assets/images/b7vubUwS1MOR987cg_pyemd_mv3mxT8lRA.png)_Desamortizar desde Menú utilidades_
+![](../../../docs_assets/images/b7vubUwS1MOR987cg_pyemd_mv3mxT8lRA.png)
+
+_Desamortizar desde Menú utilidades_
 
   
 
@@ -380,9 +384,11 @@ Funcionalidades
 
 Baja de Activos por venta
 
-<table class="fr-no-borders" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-dib" data-attachment="[object Object]" data-id="2043058877244" src="../../../docs_assets/images/r3ICdyUIsXcc2uBT0zDHe1mxdHSJwkpAcg.png" style='box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto; display: block; float: none; cursor: pointer; text-align: left; color: rgb(2, 1, 53); font-family: "Segoe UI Light", sans-serif; font-size: 21px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 230px;'/></span></span></td><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-dib" data-attachment="[object Object]" data-id="2043058877214" src="../../../docs_assets/images/LanRk3WyT5kTfvmE4Tf1GjnCQflqKfpe2w.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto; display: block; float: none; width: auto;"/></span></span></td></tr></tbody></table>
 
- 
+![](../../../docs_assets/images/r3ICdyUIsXcc2uBT0zDHe1mxdHSJwkpAcg.png)
+
+![](../../../docs_assets/images/LanRk3WyT5kTfvmE4Tf1GjnCQflqKfpe2w.png)
+
 
 _Baja de activos por venta_
 
@@ -472,15 +478,15 @@ Una vez indicados los datos del asiento de baja del activo, en el formulario de 
 
 Dar de baja un activo sin venta es un proceso reversible y de forma opcional podemos dejar constancia contable del paso a través de un asiento contable. Una vez que se ha deshecho la baja podemos seguir gestionando la amortización del activo.
 
-<table border="0" cellpadding="0" cellspacing="0" class="fr-no-borders" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 0cm 5.4pt; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 453.05pt;" width="100%"><p style='box-sizing: border-box; margin: 0px 0px 0.0001pt 0cm; font-size: 15px; line-height: 22.5px; word-break: normal; overflow-wrap: break-word; text-align: center; font-family: "Segoe UI", sans-serif; color: rgb(38, 38, 38);'><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"> <img class="fr-fic fr-dii" data-attachment="[object Object]" data-id="2043058884762" src="../../../docs_assets/images/Po1tvDkZM6dZ3Na581Y2sd1ftslDxEKBAg.png" style="box-sizing: border-box; border: 0px; vertical-align: bottom; max-width: calc(100% - 10px); position: relative; display: inline-block; float: none; margin-left: 5px; margin-right: 5px; width: 398.25pt; height: 178.5pt;"/></span></span></p><p style='box-sizing: border-box; margin: 0px 0px 0.0001pt 0cm; font-size: 15px; line-height: 22.5px; word-break: normal; overflow-wrap: break-word; text-align: center; font-family: "Segoe UI", sans-serif; color: rgb(38, 38, 38);'><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><em style="box-sizing: border-box; font-style: italic;"><span style="box-sizing: border-box; line-height: 19.5px;">Deshacer Baja del activo</span></em></span></span></p><p style='box-sizing: border-box; margin: 0px 0px 0.0001pt 0cm; font-size: 15px; line-height: 22.5px; word-break: normal; overflow-wrap: break-word; text-align: center; font-family: "Segoe UI", sans-serif; color: rgb(38, 38, 38);'><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"> </span></span></p></td></tr></tbody></table>
+![](../../../docs_assets/images/Po1tvDkZM6dZ3Na581Y2sd1ftslDxEKBAg.png)
 
- 
+- Deshacer Baja del activo
 
-  
 
-<table class="fr-no-borders" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px; margin-right: 0px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-dib" data-attachment="[object Object]" data-id="2043058885099" src="../../../docs_assets/images/qDs-zpRyZWrnVhjv6Pp-l_P9HBiO2oFo1Q.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto; display: block; float: none; width: 347px;"/></span></span></td><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fic fr-dib" data-attachment="[object Object]" data-id="2043058885116" src="../../../docs_assets/images/NRHlWR1Dqen9rd__xwGuwjzPUX6ZTVgYNA.png" style="box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto; display: block; float: none; width: 330px;"/></span></span></td></tr></tbody></table>
+![](../../../docs_assets/images/qDs-zpRyZWrnVhjv6Pp-l_P9HBiO2oFo1Q.png)
 
- 
+![](../../../docs_assets/images/NRHlWR1Dqen9rd__xwGuwjzPUX6ZTVgYNA.png)
+
 
 _Datos del asiento para deshacer baja_
 
@@ -530,11 +536,11 @@ La aplicación AHORA ERP, de forma estándar no tiene activado el proceso de gen
 
 _Apuntes contables sin automatización asiento de alta amortización_
 
-  
 
-<table class="fr-no-borders" style='box-sizing: border-box; border-collapse: collapse; border-spacing: 0px; background-color: rgb(255, 255, 255); max-width: 100%; border: none; empty-cells: show; cursor: default; color: rgb(24, 50, 71); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 750px;'><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fil fr-dib" data-attachment="[object Object]" data-id="2043058887787" src="../../../docs_assets/images/b5dbYVUPAPNBkT-c5qHDULYX6wXZTEE4xA.png" style='box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; cursor: pointer; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 349px;'/></span></span></td><td style="box-sizing: border-box; padding: 4px; min-width: 5px; cursor: text; font-size: 13px; border: 1px none rgb(175, 175, 175); width: 375px;"><span style="box-sizing: border-box; font-size: 13px;"><span style="box-sizing: border-box; font-family: Tahoma, Geneva, sans-serif;"><img class="fr-fil fr-dib" data-attachment="[object Object]" data-id="2043058887816" src="../../../docs_assets/images/h8L9Uj6UAQw2g-sRtYG1shU3E-c7ATkPEg.png" style='box-sizing: border-box; border: 0px; vertical-align: top; max-width: 100%; position: relative; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; cursor: pointer; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 325px;'/></span></span></td></tr></tbody></table>
+![](../../../docs_assets/images/b5dbYVUPAPNBkT-c5qHDULYX6wXZTEE4xA.png)
 
- 
+![](../../../docs_assets/images/h8L9Uj6UAQw2g-sRtYG1shU3E-c7ATkPEg.png)
+
 
   
 

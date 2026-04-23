@@ -12,7 +12,7 @@ En caso de que querer trabajar con artículos con propiedades, se deberán habil
 
   
 
-Para ampliar información consulte el [siguiente Manual.](TPV - ERP - Configuración Lotes y propiedades de artículos.md)
+Para ampliar información consulte el [siguiente Manual.](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20propiedades/Log%C3%ADstica%20-%20Tallas%20y%20Colores%20-%20Alta%20de%20art%C3%ADculos%20con%20propiedades/)
 
   
 

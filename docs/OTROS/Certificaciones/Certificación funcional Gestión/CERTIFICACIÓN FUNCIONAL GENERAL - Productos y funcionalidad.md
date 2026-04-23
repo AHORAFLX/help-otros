@@ -29,17 +29,17 @@ Experiencias sector alimentario (Trazas) *
 
 Ahora One
 
-Flexygo
+[Flexygo](https://www.flexygo.com/)
 
-Qlik
+[Qlik](https://www.qlik.com/es-es)
 
-Ahora SAT
+[Ahora SAT](https://www.ahora.es/ahora-sat/)
 
-CRM
+[CRM](https://www.ahora.es/ahora-crm/)
 
 Control Presencia
 
-Sebastian
+[Sebastian](https://www.ahora.es/sebastian-recursos-humanos/)
 
 E-COMERCE
 

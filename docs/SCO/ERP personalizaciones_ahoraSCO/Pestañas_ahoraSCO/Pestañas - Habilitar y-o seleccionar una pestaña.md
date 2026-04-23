@@ -14,9 +14,8 @@ Ver código ejemplo
 
   
 
-`tabs.Item(indicePestaña).Enabled = True  
-  
 ```vb
+`tabs.Item(indicePestaña).Enabled = True  
 tabs.Item(indicePestaña).Enabled = False
 'Ejemplo: Seleccionar una pestaña y desabilitar otra.
 gForm.Controls("TabDatos").item(0).Enabled = false

@@ -52,15 +52,3 @@ Advanced Colors*/
   --md-admonition-fg-color: var(--md-typeset-color); /* Text color for admonitions */
 }
 /*#endregion*/
-
-/* Dark mode fix for imported HTML tables with inline black text */
-[data-md-color-scheme="darkmode"] .md-typeset table,
-[data-md-color-scheme="darkmode"] .md-typeset table td,
-[data-md-color-scheme="darkmode"] .md-typeset table th,
-[data-md-color-scheme="darkmode"] .md-typeset table p,
-[data-md-color-scheme="darkmode"] .md-typeset table span,
-[data-md-color-scheme="darkmode"] .md-typeset table strong,
-[data-md-color-scheme="darkmode"] .md-typeset table em,
-[data-md-color-scheme="darkmode"] .md-typeset table u {
-  color: var(--md-typeset-color) !important;
-}

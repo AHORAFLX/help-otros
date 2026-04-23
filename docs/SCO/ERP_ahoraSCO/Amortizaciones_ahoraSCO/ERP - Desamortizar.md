@@ -13,9 +13,9 @@ _Desamortizar desde la Grid_
 Dependiendo del criterio contable de las amortizaciones, en unos casos necesitamos tener un asiento contable por cada cuota que se está desamortizando o un asiento contable de todas las cuotas que estamos desamortizando. En función del criterio anteriormente detallado, si por ejemplo estamos a mes de junio 2019, desamortizamos las primeras seis cuotas del año y nuestro objetivo es tener un asiento contable por el total de las cuotas desamortizadas, nos posicionaremos en el mes de junio y amortizaremos dejando marcado el check de “Generar asientos”. Si nuestro objetivo es tener un asiento contable por cada cuota desamortizada, iremos desamortizando mes a mes dejando marcado el check de “Generar asientos” para tener un registro contable de la amortización de forma mensual.
 
   
+![](../../../docs_assets/images/v9mYJvz46dpiLBiwZktPlR2KDvA5fVAcAg.png)
 
-<table border="0" cellpadding="0" cellspacing="0" data-identifyelement="984" style="box-sizing: border-box; max-width: 100%; border-collapse: collapse; border-spacing: 0px; cursor: default; border: none; width: 538.5pt; empty-cells: show; text-align: start;" width="718"><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; cursor: text; font-size: 13px; padding: 3pt; border: 1px solid rgb(175, 175, 175); width: 269.25pt; min-width: 5px; user-select: text;" width="50%"><span style="box-sizing: border-box; overflow-wrap: break-word;"><span style="box-sizing: border-box; overflow-wrap: break-word;"> <p style="box-sizing: border-box; margin-bottom: 8pt; margin-left: 0cm; font-size: 15px; line-height: 16.05px; word-break: normal; overflow-wrap: break-word; padding-top: 4px; color: rgb(24, 50, 71); font-family: Calibri, sans-serif;"><span style="box-sizing: border-box; font-size: 13px; line-height: 13.91px; font-family: Tahoma, sans-serif; color: black;"><span style="box-sizing: border-box; overflow-wrap: break-word;"><img class="fr-fic fr-dii lightbox-image" data-attachment="[object Object]" data-id="2043290930105" data-index="1" src="../../../docs_assets/images/v9mYJvz46dpiLBiwZktPlR2KDvA5fVAcAg.png" style="box-sizing: border-box; max-width: calc(100% - 10px); border: 0px; display: inline-block; margin-left: 5px;" width="186"/></span></span></p> </span></span></td><td style="box-sizing: border-box; cursor: text; font-size: 13px; padding: 3pt; border: 1px solid rgb(175, 175, 175); width: 269.25pt; min-width: 5px; user-select: text;" width="50%"><span style="box-sizing: border-box; overflow-wrap: break-word;"><span style="box-sizing: border-box; overflow-wrap: break-word;"> <p style="box-sizing: border-box; margin-bottom: 8pt; margin-left: 0cm; font-size: 15px; line-height: 16.05px; word-break: normal; overflow-wrap: break-word; padding-top: 4px; color: rgb(24, 50, 71); font-family: Calibri, sans-serif;"><span style="box-sizing: border-box; font-size: 13px; line-height: 13.91px; font-family: Tahoma, sans-serif; color: black;"><span style="box-sizing: border-box; overflow-wrap: break-word;"><img class="fr-fic fr-dii lightbox-image" data-attachment="[object Object]" data-id="2043290930108" data-index="2" src="../../../docs_assets/images/uzCamBHgpOtiGhSkz8pPncqn_o65jVPKlw.png" style="box-sizing: border-box; max-width: calc(100% - 10px); border: 0px; display: inline-block; margin-left: 5px;" width="269"/></span></span></p> </span></span></td></tr></tbody></table>
-
+![](../../../docs_assets/images/uzCamBHgpOtiGhSkz8pPncqn_o65jVPKlw.png)
  
 
 _Generar asientos al Desamortizar_
@@ -55,11 +55,10 @@ Si quieres aprender más sobre la gestión de las amortizaciones, no dudes en co
   1. [Alta de una amortización](ERP - Alta de una amortización.md)
      1. [Por compra de un activo](ERP - Alta de activos por compra.md)
      2. [En curso o proveniente de otro programa](ERP%20-%20​Alta%20de%20Amortizaciones%20en%20curso%20(O%20provenientes%20de%20otro%20programa).md)
-  2. Mantenimiento de naturalezas
-  3. Cuadro contable y cuadro fiscal
+  2. [Mantenimiento de naturalezas](./ERP%20-%20Naturalezas%20de%20una%20amortización.md)
+  3. [Cuadro contable y cuadro fiscal](./ERP%20-%20Amortizaciones-%20Cuadro%20contable%20y%20fiscal.md)
   4. [Modificar una amortización](ERP - Modificar una amortización.md)
-  5. Proceso de amortización
+  5. [Proceso de amortización](./ERP%20-%20Alta%20de%20una%20amortización.md)
   6. [Desamortizar](ERP - Desamortizar.md)
-  7. Baja de un activo
-  8. Artículos adicionales
-  9. [Libro de IVA: check inmovilizado](ERP%20-%20Amortizaciones-%20Check%20Inmovilizado%20en%20Libro%20de%20IVA.md)
+  7. [Baja de un activo](./ERP%20-%20Baja%20de%20activos%20por%20robo%20o%20venta.md)
+  8. [Libro de IVA: check inmovilizado](ERP%20-%20Amortizaciones-%20Check%20Inmovilizado%20en%20Libro%20de%20IVA.md)

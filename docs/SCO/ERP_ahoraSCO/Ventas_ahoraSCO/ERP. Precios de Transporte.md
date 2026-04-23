@@ -69,12 +69,8 @@ Además, en la pestaña Económicos de la ficha del cliente, en el campo Lista P
   
 
   
-Recomendamos no perder de vista estos artículos:
+Recomendamos no perder de vista este artículo:
 
   
 
 [ERP. Precios de Transporte por Agrupaciones](ERP.%20Precios%20de%20Transporte%20por%20Agrupaciones.md)
-
-  
-
-[ERP. Precios de Transporte con intervalos de Unidades, Pesos o Bultos](ERP.%20Precios%20de%20Transporte%20con%20intervalos%20de%20Unidades,%20Pesos%20o%20Bultos%20(EN%20PROCESO).md)

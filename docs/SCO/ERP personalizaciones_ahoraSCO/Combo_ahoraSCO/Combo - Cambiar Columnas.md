@@ -24,25 +24,21 @@ Ver código ejemplo
 
   
 
-`With aCombo`
-
-` ' Parámetros de la columna 1`
-
-` .C1Nombre = "NombreC1"`
-
-` .C1TipoDato = IndiceTipoDato`
-
-` .C1Anchura = TamañoAncho  
-`
-
-  
-
-` .NColumnas = {1,2,3}`
-
-` .CActiva = {1,2,3}  
 ```vb
+With aCombo
+
+' Parámetros de la columna 1
+
+.C1Nombre = "NombreC1"
+
+.C1TipoDato = IndiceTipoDato
+
+.C1Anchura = TamañoAncho  
+
+.NColumnas = {1,2,3}
+
+.CActiva = {1,2,3}  
 End With
 ```
-`
 
 ##### Autor: Pablo Pellicer

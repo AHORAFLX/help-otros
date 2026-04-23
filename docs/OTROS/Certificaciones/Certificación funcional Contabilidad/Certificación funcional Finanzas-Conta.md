@@ -36,14 +36,14 @@ Pulsando sobre ellos accederemos a su contenido.
 
   
 
-1 Contabilidad
+1 [Contabilidad](https://ayuda.ahora.es/erp/2026.03/ERP/Contabilidad/ERP%20-%20%20Cierre%20y%20apertura%20del%20ejercicio%20contable/)
 
-2 Cartera de Pagos
+2 [Cartera de Pagos](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Cartera%20Cobros-Pagos/)
 
-3 Cartera de cobros
+3 [Cartera de cobros](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Cartera%20Cobros-Pagos/)
 
 4 Finanzas
 
-[5 Analítica y centros de coste.](Certificación%20Funcional%20-%20Analítica%20y%20Centros%20de%20Coste.md)
+[5 Analítica y centros de coste.](https://ayuda.ahora.es/erp/2026.03/ERP/Contabilidad%20-%20Centros%20de%20Coste/ERP%20-%20Centros%20de%20Coste/)
 
-6. -[ Suministro inmediato de información SII](https://ahora.freshdesk.com/a/solutions/categories/44000675742/folders/44001185488)
+6. -[ Suministro inmediato de información SII](https://ayuda.ahora.es/erp/2026.03/ERP/SII/Como%20revisar%20las%20facturas%20pendientes%20de%20env%C3%ADo/)

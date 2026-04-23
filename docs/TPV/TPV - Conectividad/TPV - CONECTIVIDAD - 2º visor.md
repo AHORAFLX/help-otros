@@ -45,16 +45,17 @@ Funcionamiento
 Cuando se inserten un artículo en la línea de ticket mediante lector de código de barras, búsqueda o inserción directa, en el visor aparece en un texto con la descripción, cantidad y precio del artículo. 
 
   
+![](../../docs_assets/images/S2hTJ5IgjuX5drDDPDiJdeobuxs_hxiOWw.png)
 
-<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 50.0000%;"><img class="fr-fic fr-fil fr-dib" data-attachment="[object Object]" data-id="2043052699085" src="../../docs_assets/images/S2hTJ5IgjuX5drDDPDiJdeobuxs_hxiOWw.png" style="width: 281px;"/></td><td style="width: 50.0000%;"><img class="fr-fil fr-dib" data-attachment="[object Object]" data-id="2043052699034" src="../../docs_assets/images/nJaO_R-qWq2JU0SY_GEfiR5qoF7hXN6nsw.png" style="box-sizing: border-box; border: 0px; max-width: 100%; cursor: pointer; text-align: left; color: rgb(0, 0, 0); font-family: Calibri, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 298px;"/></td></tr></tbody></table>
+Al cobrar aparece el total a cobrar.
 
- 
+![](../../docs_assets/images/nJaO_R-qWq2JU0SY_GEfiR5qoF7hXN6nsw.png)
 
-<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 50%; vertical-align: top;"><span style="color: black;">Al cobrar aparece el total a cobrar.</span><br/><br/><img class="fr-fil fr-dib" data-attachment="[object Object]" data-id="2043052699485" src="../../docs_assets/images/RpGxnPs8y5WqATilpHcDLQ0qjAiK6b8fFw.png" style='box-sizing: border-box; border: 0px; max-width: 100%; cursor: pointer; text-align: left; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: auto;'/></td><td style="width: 50%; vertical-align: top;"> P<span style="color: black;">or último una vez finalizada la venta aparece el total a devolver y el mensaje de despedida "Vuelva pronto".</span><img class="fr-dib" data-attachment="[object Object]" data-id="2043052699492" src="../../docs_assets/images/cDuhSVDkXB1u033bT5ngXjhwZviBpu5GAw.png" style='box-sizing: border-box; border: 0px; max-width: 100%; cursor: pointer; text-align: left; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 265px;'/> </td></tr></tbody></table>
+![](../../docs_assets/images/RpGxnPs8y5WqATilpHcDLQ0qjAiK6b8fFw.png)
 
- 
+Por último una vez finalizada la venta aparece el total a devolver y el mensaje de despedida "Vuelva pronto".
 
-  
+![](../../docs_assets/images/cDuhSVDkXB1u033bT5ngXjhwZviBpu5GAw.png)
 
 Mensaje Visor
 

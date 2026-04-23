@@ -34,7 +34,7 @@ Si ya disponemos de una base de datos, conectaremos AHORA API a nuestra base de 
 En caso de haber seleccionado el Check de Datos Demo , la base de datos que hayamos configurado, se poblará de datos de demo, entre los que ya se encuentra configurada la aplicación AHORA TPV. Únicamente será necesario dirigirse a AHORA ERP, crear la conexión y establecer el CIF de la empresa desde la opción AHORA Express del Asistente de configuración. Que al igual que en la opción anterior "Instalar Base de datos", se activará de forma automática en nuestro primer acceso.
 
 NOTA :
-Si necesita ampliar información sobre la utilización del asistente para esta configuración, consulte el manual disponible ["Asistente de configuración"](TPV - ERP - Configuración Lotes y propiedades de artículos.md)
+Si necesita ampliar información sobre la utilización del asistente para esta configuración, consulte el manual disponible ["Asistente de configuración"](https://ayuda.ahora.es/erp/2026.03/ERP/Configuraci%C3%B3n/ERP%20-%20Asistente%20de%20configuraci%C3%B3n/)
 
   
 

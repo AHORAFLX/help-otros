@@ -44,21 +44,6 @@ Documentacion agrupada de categorias `SC0` y `ahoraSCO`, con mezcla de ERP, FAQs
 - [Introducción y descripción del entorno](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Introducci%C3%B3n%20y%20descripci%C3%B3n%20del%20entorno.md)
 - [Zona de código](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Zona%20de%20c%C3%B3digo.md)
 
-## Rutas rapidas
-
-Si lo que quieres es navegar por carpetas completas, estas suelen ser buenas puertas de entrada:
-
-- `docs/TPV/TPV - Primeros pasos`
-- `docs/TPV/TPV - Configuración y parámetros`
-- `docs/TPV/TPV - Personalizador`
-- `docs/TPV/TPV OFFLINE - Documentación técnica`
-- `docs/OTROS/AHORA Framework`
-- `docs/OTROS/Helpdesk`
-- `docs/OTROS/Explotación de información`
-- `docs/SCO/ERP_ahoraSCO`
-- `docs/SCO/ERP personalizaciones_ahoraSCO`
-- `docs/SCO/General_ahoraSCO`
-
 ## Uso recomendado
 
 Para no perdernos:

@@ -1,6 +1,6 @@
 # Certificación Funcional - Cartera de Cobros
 
-Se deben de conocer las funcionalidades y opciones disponibles que nos permiten para gestionar la cartera de cobros.
+Se deben de conocer las funcionalidades y opciones disponibles que nos permiten para gestionar la cartera de pagos.
 
   
 
@@ -13,44 +13,36 @@ Bancos
 
 Ficha Bancos
 
- Domiciliaciones
+[Domiciliaciones](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Domiciliaciones/)
 
-Conciliación
+[Conciliación](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Conciliaci%C3%B3n%20bancaria/)
 
 Efectos 
 
-[ Tipos de efecto](../../Explotación de información/QlikView/QlikView - Tipos de licencias QlikView.md)
+[Tipos de efecto](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Tipos%20de%20Efectos/)
 
- Formas de pago
+[Formas de pago](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP-%20Formas%20de%20pago/)
 
-Cartera Cobros  (ver)
+[Cartera Cobros](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Cartera%20Cobros-Pagos/) 
 
 Uso cartera
 
 Estados efectos
 
-Sustitución efectos
+[Sustitución efectos](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Sustituir%20efectos/)
 
-Recepción de efectos
+[Aceptación efectos](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Aceptar-Recibir%20efectos/)
 
- Cobro
+[Pago efectos](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Pagar%20efectos/)
 
-[Gestión impagados](../../Helpdesk/Portal de Canal/Portal - Gestión de licencias versión 4.4.2100 o anterior.md)
-
-Dudoso cobro/perdida definitiva
-
-Compensación con pagos
+[Compensación con cobros](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP%20-%20Compensaci%C3%B3n%20de%20efectos/)
 
 Efectos no remesados
-
-Cobro automático de efectos
-
-Agrupación efectos
 
   
 
 Remesas 
 
-Creación de remesas
+[Creación de remesas](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20-%20Remesas/ERP%20-%20Gesti%C3%B3n%20de%20Remesas)
 
-Cuadernos SEPA
+[Cuadernos SEPA](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20-%20Remesas/ERP%20-%20MODALIDAD%20SEPA/)

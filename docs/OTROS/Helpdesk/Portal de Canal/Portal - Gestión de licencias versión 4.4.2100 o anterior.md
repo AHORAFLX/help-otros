@@ -1,6 +1,6 @@
 # Portal - Gestión de licencias versión 4.4.2100 o anterior
 
-Este artículo se aplica a las versiónes 4.4.2100 o anteriores. Si nuestra versión es posterior a la versión 4.4.2100 se debe consultar el artículo publicado [aquí](../Reciclar/Versión 4.4.2200.md).
+Este artículo se aplica a las versiónes 4.4.2100 o anteriores. Si nuestra versión es posterior a la versión 4.4.2100 se debe consultar el artículo publicado [aquí](https://ayuda.ahora.es/erp/2026.03/Producto%20-%20Versiones/Versi%C3%B3n%204.4.2100/HotFix%2022%20-%2016-09-2019/).
 
   
 

@@ -10,10 +10,10 @@ A continuación, os dejamos un detalle de los principales aspectos funcionales a
 
   
 
-[1 Definición de centros de coste ](Certificación Funcional - Analítica y Centros de Coste.md)
+[1 Definición de centros de coste ](https://ayuda.ahora.es/erp/2026.03/ERP/Contabilidad%20-%20Centros%20de%20Coste/ERP%20-%20Centros%20de%20Coste/d)
 
-[2 Centros de coste manuales ](Certificación Funcional - Analítica y Centros de Coste.md)
+[2 Centros de coste manuales ](https://ayuda.ahora.es/erp/2026.03/ERP/Contabilidad%20-%20Centros%20de%20Coste/ERP%20-%20Centros%20de%20Coste%20Manuales/)
 
-[3 Centros de coste automáticos ](Certificación Funcional - Analítica y Centros de Coste.md)
+[3 Centros de coste automáticos ](https://ayuda.ahora.es/erp/2026.03/ERP/Contabilidad%20-%20Centros%20de%20Coste/ERP%20-%20Centros%20de%20Coste%20Autom%C3%A1ticos/)
 
 4 Explotación de centros de coste. Balances, contabilidad.

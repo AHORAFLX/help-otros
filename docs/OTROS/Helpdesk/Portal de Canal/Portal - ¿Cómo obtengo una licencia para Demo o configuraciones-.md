@@ -40,9 +40,9 @@ OBSERVACIÓN: sólo podemos tener una operación marcada con el check "Demo - co
 Un vez registrada, modificaremos el estado de la operación a aceptada. Posteriormente ya podemos generar la licencia siguiendo los pasos indicados según la versión del ERP que queramos licenciar:  
   
 
-.- Versión 4.4.2100 o anterior: 
+.- Versión 4.4.2100 o anterior
 
-.- Versión 4.4.2200 o posterior: [aqui](../../ERP%20-%20Configuración%20ADMON/Licencias%204.0/ERP%20-%20Licenciamiento%20versión%204.4.2200%20o%20posterior.md)
+.- Versión 4.4.2200 o posterior: [aqui](https://ayuda.ahora.es/erp/2026.03/ERP%20-%20Configuraci%C3%B3n%20ADMON/Licencias%204.0/ERP%20-%20Tipos%20de%20licencias%20versi%C3%B3n%204.4.2200%20o%20posterior/?h=licencias)
 
   
 

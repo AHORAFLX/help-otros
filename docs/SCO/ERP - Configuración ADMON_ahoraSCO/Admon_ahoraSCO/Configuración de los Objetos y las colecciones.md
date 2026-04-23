@@ -49,13 +49,13 @@ Ejemplo:
 
   
 
-_Colección Facturas (Sql= SELECT * FROM vFacturas_Cli_Cab)_
+Colección Facturas (Sql= SELECT * FROM vFacturas_Cli_Cab)
 
-_CadenaDescrip = Factura [NumFactura] del cliente [Cliente]
+CadenaDescrip = Factura [NumFactura] del cliente [Cliente]
 
-_Objeto Factura: (Sql= SELECT * From Facturas_cli_Cab)_
+Objeto Factura: (Sql= SELECT * From Facturas_cli_Cab)
 
-_CadenaDescrip=Factura [NumFactura] del cliente {Select Cliente FROM Clientes_Datos WHERE Idcliente=[IdCliente]}_
+CadenaDescrip=Factura [NumFactura] del cliente {Select Cliente FROM Clientes_Datos WHERE Idcliente=[IdCliente]}
 
 Descripción : Es la descripción que sale en la aplicación a la hora de elegir una colección por la que filtrar.
 

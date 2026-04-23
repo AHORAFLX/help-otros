@@ -74,9 +74,9 @@ Las listas de precios se puede actualizar de diversas formas. Enumeramos algunas
 
   1. Desde la propia lista de precios. Como vimos en el punto anterior. 
   2. Desde la ficha del artículo. Donde podremos modificar el precio de un artículo en cada lista. 
-  3. Desde el [ _importador de tarifas._](../../ERP/Compras/ERP%20-%20Importador%20de%20tarifas.md)
-  4. Vinculándolas con las listas de compra.___Funcionalidad conocida como listas de precios dinámicas._
-  5. Vinculándolas a los costes de compra. Escandallos de  _precios por famili_ a _y por artículo_ _._
+  3. Desde el [ _importador de tarifas._](https://ayuda.ahora.es/erp/2026.03/ERP/Compras/ERP%20-%20Importador%20de%20tarifas/)
+  4. Vinculándolas con las listas de compra. Funcionalidad conocida como listas de precios dinámicas.
+  5. Vinculándolas a los costes de compra. Escandallos de  _precios por familia y por artículo._
 
   
 

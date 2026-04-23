@@ -22,4 +22,3 @@ lObjFrm.carga "Pers_NombreForm"
 ```
 
 ##### Autor: Pablo Pellicer
-```

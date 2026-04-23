@@ -5,13 +5,9 @@ RESUMEN GENERAL
 Los datos de transporte sirven para reflejar información referida al porte (generalmente propio) de ese albarán. Está relacionado con las listas de precios de transporte aunque no tienen porqué ser utilizadas (depende del caso), puesto que también se puede indicar importe manualmente. Ese importe, en caso de asociarse sobre un albarán de venta posteriormente se incluirá en la factura generada de ese albarán como un Cargo adicional de tipo Porte con el objetivo de repercutirlo al cliente.
 
   
+![](../../../docs_assets/images/7yaI2gXtLmWdDWOiwmCJka2d-QAwawPn2w.png)
 
-<table style="box-sizing: border-box; max-width: 100%; border-collapse: collapse; border-spacing: 0px; cursor: default; border: none; width: 656.875px;"><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td style="box-sizing: border-box; cursor: text; font-size: 13px; padding: 4px; border: 1px solid rgb(175, 175, 175); width: 183.609px;"><div class="image-container" style="box-sizing: border-box; font-size: 13px; line-height: 18px; margin-bottom: 0px; margin-left: 0px; word-break: normal; overflow-wrap: break-word;"><a class="image-enlarge-link" href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043277554332/original/QXWgv4qMrPY2NE_S11qf3Nfk_BoVlAu5uQ.png?1636965959" style="box-sizing: border-box; color: rgb(41, 171, 226); font-weight: bold;" target="_blank"><img class="fr-fic fr-fil fr-dib lightbox-image" data-attachment="[object Object]" data-id="2043290895253" src="../../../docs_assets/images/7yaI2gXtLmWdDWOiwmCJka2d-QAwawPn2w.png" style='box-sizing: border-box; max-width: 100%; border: 0px; margin-bottom: 5px; margin-left: 0px; display: block; cursor: pointer; padding: 0px 1px; text-align: left; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 400; text-indent: 0px; width: auto; height: 264.053px;'/></a></div></td><td dir="ltr" style="box-sizing: border-box; cursor: text; font-size: 13px; padding: 4px; border: 1px solid rgb(175, 175, 175); width: 472.266px;"><div class="image-container" style="box-sizing: border-box; font-size: 13px; line-height: 18px; margin-bottom: 0px; margin-left: 0px; word-break: normal; overflow-wrap: break-word;"><a class="image-enlarge-link" href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043277554627/original/UxyRjF98L1QVV8Ulpx2eHHR4qJpEfpAe8g.png?1636966011" style="box-sizing: border-box; color: rgb(41, 171, 226); font-weight: bold;" target="_blank"><img class="fr-fic fr-fil fr-dib lightbox-image" data-attachment="[object Object]" data-id="2043290895259" src="../../../docs_assets/images/aNwbDQD1-zXEE7cqATyneXUf_CjYz0Pigw.png" style="box-sizing: border-box; max-width: 100%; border: 0px; margin-bottom: 5px; margin-left: 0px; display: block; width: auto; height: 361.677px;"/></a></div> </td></tr></tbody></table>
-
- 
-
-  
-
+![](../../../docs_assets/images/aNwbDQD1-zXEE7cqATyneXUf_CjYz0Pigw.png)
   
 
 DATOS DE TRANSPORTE
@@ -59,6 +55,3 @@ Los transportistas son proveedores que se dan de alta y en su casilla Filtro se 
 
 ![](../../../docs_assets/images/j5TQITYjCNJeEx8GwbjyA3LJXjJoU_qiMw.png)
 
-  
-
-Sigue a Precios de Transporte -->

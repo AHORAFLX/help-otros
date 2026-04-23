@@ -83,4 +83,4 @@ Si deseamos que el ejercicio predeterminado sea el que acabamos de crear debemos
 
   
 
-Enlaces relacionados: Apertura y cierre contable
+[Enlaces relacionados: Apertura y cierre contable](./Cierre%20y%20apertura%20de%20un%20ejercicio%20contable.md)

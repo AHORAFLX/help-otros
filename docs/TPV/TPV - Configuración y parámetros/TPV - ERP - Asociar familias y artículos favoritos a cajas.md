@@ -45,7 +45,7 @@ Tras activar los parámetros, se habilita un nuevo nodo en el menú de la aplica
 
   
 
-Si tras realizar la activación de los parámetros no visualiza el nodo de la captura anterior, consulte la siguiente [FAQ.](TPV - ERP - Asociar familias y artículos favoritos a cajas.md)
+Si tras realizar la activación de los parámetros no visualiza el nodo de la captura anterior, consulte la siguiente [FAQ.](https://ayuda.ahora.es/erp/2026.03/ERP/FAQ/FAQ%20-%20No%20veo%20en%20el%20men%C3%BA%20el%20nodo%20Asociar%20Familias%2C%20productos%20y%20art%C3%ADculos%20favoritos%20a%20cajas/)
 
   
 
@@ -58,24 +58,16 @@ Asociar Familias a la caja
 Para asociar las familias a la caja o cajas, pulsaremos en el menú la opción habilitada "Asociar Familias, productos y favoritos a cajas", y se abrirá un asistente como el que vemos a continuación.
 
   
+- Paso 1: Seleccionaremos en la grid o rejilla inferior la caja o cajas a las cuales asociaremos las familias
 
-<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 66.9327%;"><img class="fr-fic fr-fil fr-dib" data-attachment="[object Object]" data-id="154030995282" src="../../docs_assets/images/COajs1pm6thwBzVaXLThTZ0zihcWpjv9Dg.png" style="width: auto; max-width: 100%;"/></td><td style="width: 32.9533%;"><p><strong><span style="color: rgb(44, 130, 201);">PASO 1</span></strong></p><p><br/></p><p>Seleccionaremos en la grid o rejilla inferior la caja o cajas a las cuales asociaremos las familias</p><br/></td></tr></tbody></table>
-
+![](../../docs_assets/images/COajs1pm6thwBzVaXLThTZ0zihcWpjv9Dg.png)
  
+- Paso 2: Marcaremos la familia o familias que queremos asociar. Esta selección incluirá todos los artículos incluidos en la familia seleccionada.
 
-  
+Para cada familia que seleccionemos, el sistema nos pedirá confirmación.
 
-  
-
-<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 67.1608%;"><img class="fr-fic fr-fil fr-dib" data-attachment="[object Object]" data-id="154030995393" src="../../docs_assets/images/gLEIkxrZNsRzMoCXYWRzc2AuYW8bzmzXJw.png" style="width: auto; max-width: 100%;"/></td><td style="width: 32.7252%;"><p><strong><span style="color: rgb(44, 130, 201);">PASO 2</span></strong></p><p><br/></p><p>Marcaremos la familia o familias que queremos asociar. Esta selección incluirá todos los artículos incluidos en la familia seleccionada.</p><p><br/></p><p>Para cada familia que seleccionemos, el sistema nos pedirá confirmación.</p><br/></td></tr></tbody></table>
-
+![](../../docs_assets/images/gLEIkxrZNsRzMoCXYWRzc2AuYW8bzmzXJw.png)
  
-
-  
-
-  
-
-  
 
 En caso de no seleccionar una caja, el sistema lo detectará y nos informará mediante el siguiente aviso.
 

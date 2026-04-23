@@ -25,8 +25,5 @@ Y se rellena así, destacando que a partir de esta versión 4.4.2200 , se utiliz
 
 ![](../../docs_assets/images/miV0edxtupXPIKPN-m_uKylZvQ9Q45SdRw.png)
 
-  
-
- * NOTA:
 
 Si quieres saber como localizar la ruta de conexión de la API , consulta el [siguiente artículo.](FAQ - TPV - En la configuración de AHORA TPV pone la ruta de la API mal.md)

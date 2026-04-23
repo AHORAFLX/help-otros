@@ -90,8 +90,6 @@ Desde esta ventana, generaremos los modelos fiscales que se permiten en el perio
 
  * NOTA : Debido a las actualizaciones y modificaciones que incorpora la AEAT en las definiciones de los modelos fiscales, de forma regular se van añadiendo nuevas definiciones de los modelos en AHORA ERPy por ello como última definición del modelo del ejemplo es susceptible a futuros cambios.
 
- *
-
   
 
 Como ejemplo, vemos la cabecera de este formulario para el modelo 115, habiendo seleccionado la última definición del mismo.

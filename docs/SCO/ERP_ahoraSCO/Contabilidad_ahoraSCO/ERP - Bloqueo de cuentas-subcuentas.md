@@ -56,9 +56,13 @@ Otra forma de gestionar nuestra contabilidad y sus apuntes en un ejercicio conta
 
   
 
-  
+![](../../../docs_assets/images/E-1TSpv_dOgSdVQLU1wmEN8zctiU5p2Omg.png)
 
-<table><tbody><tr><td><a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043036872307/original/E-1TSpv_dOgSdVQLU1wmEN8zctiU5p2Omg.png?1564468750" target="_blank"><img class="fr-fic fr-dii" data-fileid="2043037138939" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043037138939/original/4n6tHbvaDu4LN_vv_AX9BIaVkhL6TrOR3Q.png?1564554040" data-uniquekey="1564553991744" src="../../../docs_assets/images/4n6tHbvaDu4LN_vv_AX9BIaVkhL6TrOR3Q.png"/></a></td><td><a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043036872980/original/Ins1EQjchthc6f-vc6Gu80wKP5OJhwcORw.png?1564468929" target="_blank"><img class="fr-fic fr-dii" data-fileid="2043037138935" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043037138935/original/y96q_cHOpSgCxcFLDY2FYCuSLe56c8kunQ.png?1564554040" data-uniquekey="1564553991744" src="../../../docs_assets/images/y96q_cHOpSgCxcFLDY2FYCuSLe56c8kunQ.png"/></a></td></tr></tbody></table>
+![](../../../docs_assets/images/4n6tHbvaDu4LN_vv_AX9BIaVkhL6TrOR3Q.png)
+
+![](../../../docs_assets/images/Ins1EQjchthc6f-vc6Gu80wKP5OJhwcORw.png)
+
+![](../../../docs_assets/images/y96q_cHOpSgCxcFLDY2FYCuSLe56c8kunQ.png)
 
  
 
@@ -90,7 +94,6 @@ Para bloquear las cuentas en un periodo fiscal tenemos que insertar las cuentas/
 
  * NOTA: Si tenemos el bloqueo de cuentas por periodos fiscales que intervienen en el cierre del ejercicio no nos dejará hacer el cierre del ejercicio si el periodo fiscal (último trimestre y anual) asumen fecha cuando hacemos el cierre.
 
- *
 
 ![](../../../docs_assets/images/wA5OYq5w-UyHs3IQkTorcc9wALsIAeYzeg.png)
 
@@ -114,9 +117,12 @@ Paso seguido se abre la pantalla del ejercicio contable seleccionado, con 4 pest
 
   
 
-  
+![](../../../docs_assets/images/pkE-C6HzB5Hz4AW7K5iB_Gvcjx5GJXgz6w.png) 
 
-<table><tbody><tr><td><p><a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043036892849/original/pkE-C6HzB5Hz4AW7K5iB_Gvcjx5GJXgz6w.png?1564473577" target="_blank"><img class="fr-fic fr-dii" data-fileid="2043037138948" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043037138948/original/r_1pmg_97WThKY3LaXHqlGHETTu_ynASjQ.png?1564554040" data-uniquekey="1564553991744" src="../../../docs_assets/images/r_1pmg_97WThKY3LaXHqlGHETTu_ynASjQ.png"/></a></p></td></tr><tr><td><br/><a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043036892403/original/g2VtfnXZSrZTghBOQdrxC0Kg5t8QzrM-8Q.png?1564473485" target="_blank"><img class="fr-fic fr-dii" data-fileid="2043037138949" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043037138949/original/EC5S4GqQpd9btdC47EJyTXndwTgKlZpatg.png?1564554040" data-uniquekey="1564553991744" src="../../../docs_assets/images/EC5S4GqQpd9btdC47EJyTXndwTgKlZpatg.png"/></a></td></tr></tbody></table>
+![](../../../docs_assets/images/r_1pmg_97WThKY3LaXHqlGHETTu_ynASjQ.png)
+
+![](../../../docs_assets/images/EC5S4GqQpd9btdC47EJyTXndwTgKlZpatg.png)
+
 
  
 

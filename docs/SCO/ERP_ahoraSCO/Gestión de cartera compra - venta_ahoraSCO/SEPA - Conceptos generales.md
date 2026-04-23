@@ -26,7 +26,7 @@ Algunas de las características de la modalidad CORE son las siguientes:
 
 ### Características de la modalidad B2B
 
-Algunas de las características de la modalidad B2B son las siguientes:__
+Algunas de las características de la modalidad B2B son las siguientes:
 
   1. Las operaciones son en euros
   2. Acreedor y deudor pueden ser empresas o autónomos, excluyendo a los consumidores

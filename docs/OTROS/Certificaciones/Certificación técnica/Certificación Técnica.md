@@ -47,9 +47,3 @@ ERP - Diseño y programación por Ctrl + F10
   
 
 Con la documentación referenciada se tiene acceso a todos los conocimientos necesarios, no obstante ponemos a disposición de los candidatos un curso que trata estos temas de una forma más genérica centrándose en un caso práctico, el cual recorre todos los puntos necesarios para la generación de una solución completa y que esperamos les resulte de utilidad.
-
-Pueden acceder al mismo a través del siguiente [enlace](https://ahora.freshdesk.com/a/solutions/categories/44000802746/folders/44001204136?view=all).
-
-  
-
-Les deseamos la mejor de las suertes.

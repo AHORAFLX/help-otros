@@ -26,5 +26,6 @@ A.IdArticulo, A.Descrip, A.IdDoc, 0 Precio, I.NombreFichero, dbo.Valor_Parametro
     INNER JOIN Articulos A ON A.IdFamilia = F.IdFamilia
     LEFT JOIN vImagenes_Articulos I on A.IdDoc = I.IdDocObjeto and I.Principal = 1  
 FOR XML PATH('R'), ROOT('Articulos')
+```
 
 Una vez detectados estos errores, será necesario eliminarlos o cambiarlos por símbolos equivalentes y que sí estén permitidos, o por caracteres en blanco.

@@ -4,7 +4,7 @@ El ámbito de conocimiento que englobamos en esta sección comprende tanto los c
 
   
 
-Disponen de información básica en todos los puntos del [enlace adjunto](https://ahora.freshdesk.com/a/solutions/categories/44000801634/folders/44001195099?view=all) y de un completo [manual introductorio](https://ahora.freshdesk.com/a/solutions/categories/44000801634/folders/44001204295?view=all), de nivel medio, que recoge todos los puntos críticos necesarios para superar la certificación.
+Disponen de información básica en todos los puntos del [enlace adjunto](https://ayuda.ahora.es/erp/2026.03/SQL%20Server%2C%20IIS%2C%20otros/IIS/Introducci%C3%B3n%20%C2%BFQu%C3%A9%20es%20el%20IIS-/) y de un completo manual introductorio, de nivel medio, que recoge todos los puntos críticos necesarios para superar la certificación.
 
   
 

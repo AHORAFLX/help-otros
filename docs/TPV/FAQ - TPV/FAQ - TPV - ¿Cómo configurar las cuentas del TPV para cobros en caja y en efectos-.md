@@ -80,7 +80,7 @@ Crear un tipo de cuenta (1) , después debemos asociarlo al objeto domiciliacion
 
   
 
- * IMPORTANTE: Dada la complejidad de esta pantalla y la repercusión que puede tener un cambio en los movimientos contables, debe ser utilizada únicamente por alguien con conocimientos de la misma. Consulta este artículo para aprender más acerca de esta pantalla[ERP - Tipos de Operaciones y Tipos de Cuentas](../TPV - Configuración y parámetros/TPV - ERP - Configurar tipos de gastos.md).
+ * IMPORTANTE: Dada la complejidad de esta pantalla y la repercusión que puede tener un cambio en los movimientos contables, debe ser utilizada únicamente por alguien con conocimientos de la misma. Consulta este artículo para aprender más acerca de esta pantalla[ERP - Tipos de Operaciones y Tipos de Cuentas](https://ayuda.ahora.es/erp/2026.03/ERP/Contabilidad/ERP%20-%20Tipos%20de%20Operaciones%20y%20Tipos%20de%20Cuentas/).
 
 
 Después ya nos aparecerá incluida en todas las domiciliaciones de empresa.
@@ -107,7 +107,7 @@ Si cambiamos  esta cuenta en la domiciliación de la caja (1) , _todos los cobro
 
   
 
- * _NOTA:_ Si quieres aprender a crear una domiciliación consulta el siguiente artículo [ERP- Domiciliaciones Empresa](../../ERP/Cartera%20de%20cobros%20y%20pagos/ERP-%20Domiciliaciones%20Empresa.md).
+ * _NOTA:_ Si quieres aprender a crear una domiciliación consulta el siguiente artículo [ERP- Domiciliaciones Empresa](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP-%20Domiciliaciones%20Empresa/).
 
 
 En este ejemplo será la domiciliación CAJA EMPRESA que tendrá lasubcuenta 570000003(2) , cuenta por la que vamos a querer cobrar nuestros efectos en tarjeta.

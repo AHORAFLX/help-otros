@@ -59,8 +59,8 @@ Al pulsar sobre formas de pago se abre una ventana de mantenimiento con dos pest
 
     
     
-    IMPORTANTE:
-    En caso de querer tener la posibilidad de cobrar en contado, pero sin pasar por ImaCash , será necesario crear un nuevo efecto contado y forma de pago que no tenga el check marcado.
+IMPORTANTE:
+En caso de querer tener la posibilidad de cobrar en contado, pero sin pasar por ImaCash , será necesario crear un nuevo efecto contado y forma de pago que no tenga el check marcado.
 
   
 

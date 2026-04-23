@@ -9,8 +9,8 @@
 Como podemos observar, en la zona de exploración podemos ver muchos iconos asociados a bloques (tabs), subbloques o campos. Vamos a mostrarlos, explicando que significa cada uno de los iconos, y que propiedades tienen.
 
   
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td> <img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969611" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969611/original/JATryNce0v-ux1OSSnxlNHnE_wFUCyhXUA.png?1567665099" data-uniquekey="1567665094678" src="../../../docs_assets/images/JATryNce0v-ux1OSSnxlNHnE_wFUCyhXUA.png" title="Icono"/></td><td><p>Este icono representa un panel</p></td></tr></tbody></table>
+![](../../../docs_assets/images/JATryNce0v-ux1OSSnxlNHnE_wFUCyhXUA.png)
+-Este icono representa un panel
 
  
 
@@ -25,8 +25,9 @@ Sus propiedades son las siguientes:
      * Ancho
      * Posición X
      * Posición Y
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969622" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969622/original/r5SctNehEan_ElAPDDII6f9itUtxy3oiog.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/r5SctNehEan_ElAPDDII6f9itUtxy3oiog.png" title="Icono"/> </td><td><p>Este icono representa una etiqueta.</p></td></tr></tbody></table>
+     
+![](../../../docs_assets/images/r5SctNehEan_ElAPDDII6f9itUtxy3oiog.png)
+- Este icono representa una etiqueta.
 
  
 
@@ -34,9 +35,8 @@ Sus propiedades son las siguientes:
 
 Esto es, un texto, que suele acompañar a una caja de texto, no es modificable Las etiquetas no tienen propiedades en la zona de propiedades por defecto*, lo que únicamente implica que las propiedades que tenga no son visibles ni configurables en nuestra utilidad Ctrl+F10.
 
-  
-
-<table border="0" cellpadding="2"><tbody><tr><td> <img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969609" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969609/original/QnqYsl8RiY-QLImddRmdWhXkVPFBkODGdg.png?1567665098" data-uniquekey="1567665094678" src="../../../docs_assets/images/QnqYsl8RiY-QLImddRmdWhXkVPFBkODGdg.png" title="Icono"/></td><td><p>Este icono representa una caja de texto.</p></td></tr></tbody></table>
+![](../../../docs_assets/images/QnqYsl8RiY-QLImddRmdWhXkVPFBkODGdg.png)
+- Este icono representa una caja de texto.
 
  
 
@@ -67,8 +67,9 @@ Sus propiedades son las siguientes:
      * Visible
   4. Sistema
      * Etiqueta Visible
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969625" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969625/original/qYX0ZUFVZG54m7Y4bLDjgJMGBrHltj8Frg.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/qYX0ZUFVZG54m7Y4bLDjgJMGBrHltj8Frg.png" title="Icono"/> </td><td><p>Este icono representa una botonera</p></td></tr></tbody></table>
+     
+![](../../../docs_assets/images/qYX0ZUFVZG54m7Y4bLDjgJMGBrHltj8Frg.png)
+- Este icono representa una botonera
 
  
 
@@ -81,8 +82,8 @@ Esto es, el espacio destinado a albergar un número determinado de botones, norm
 Al Igual que le pasa a las etiquetas, las botoneras no tienen propiedades en la zona de propiedades por defecto*, lo que únicamente implica que las propiedades que tenga no son visibles ni configurables en nuestra utilidad Ctrl+F10.
 
   
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969623" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969623/original/uUCyEC1FbE493hSShiOCGHfs-uSCkWYdEQ.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/uUCyEC1FbE493hSShiOCGHfs-uSCkWYdEQ.png" title="Icono"/> </td><td><p>Este icono representa una combo también llamado desplegable.</p></td></tr></tbody></table>
+![](../../../docs_assets/images/uUCyEC1FbE493hSShiOCGHfs-uSCkWYdEQ.png)
+- Este icono representa una combo también llamado desplegable.
 
  
 
@@ -131,7 +132,9 @@ Sus propiedades son:
   6. Sistema
      * Etiqueta Visible
 
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969624" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969624/original/nwdfJBSCu8CAxXFq0B-fW3sao0G5mx985w.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/nwdfJBSCu8CAxXFq0B-fW3sao0G5mx985w.png" title="Icono"/> </td><td><p>Este icono representa un grupo de pestañas</p></td></tr></tbody></table>
+
+![](../../../docs_assets/images/nwdfJBSCu8CAxXFq0B-fW3sao0G5mx985w.png)
+- Este icono representa un grupo de pestañas
 
  
 
@@ -146,8 +149,10 @@ Sus propiedades son:
   1. Seguridad
      * Activado
      * Visible
+     
 
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td> <img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969626" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969626/original/MOxJvr56yOOV3WoTbUfGW5GXew9ZLppYHA.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/MOxJvr56yOOV3WoTbUfGW5GXew9ZLppYHA.png" title="Icono"/></td><td><p>Este icono representa al EObjeto</p></td></tr></tbody></table>
+![](../../../docs_assets/images/MOxJvr56yOOV3WoTbUfGW5GXew9ZLppYHA.png)
+- Este icono representa al EObjeto
 
  
 
@@ -161,7 +166,8 @@ Al Igual que le pasa a las etiquetas y las botoneras, el EObjeto no tiene propie
 
   
 
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969627" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969627/original/vVZEMDrfbmaXf9N9q_BBgGPVVJMw6MKO4g.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/vVZEMDrfbmaXf9N9q_BBgGPVVJMw6MKO4g.png" title="Icono"/> </td><td><p>Este icono representa el menú</p></td></tr></tbody></table>
+![](../../../docs_assets/images/vVZEMDrfbmaXf9N9q_BBgGPVVJMw6MKO4g.png)
+- Este icono representa el menú
 
  
 
@@ -174,8 +180,8 @@ Esto es, lo que se coloca en la parte superior del menú, son desplegables, y de
 Al Igual que le pasa a las etiquetas, las botoneras y el EObjeto, el menú no tiene propiedades en la zona de propiedades por defecto*, lo que únicamente implica que las propiedades que tenga no son visibles ni configurables en nuestra utilidad Ctrl+F10.
 
   
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969628" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969628/original/VHgmGgVYsvo1yGgZv_ye_C8-dHSJg4gEUA.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/VHgmGgVYsvo1yGgZv_ye_C8-dHSJg4gEUA.png" title="Icono"/></td><td><p>Este icono representa grids</p></td></tr></tbody></table>
+![](../../../docs_assets/images/VHgmGgVYsvo1yGgZv_ye_C8-dHSJg4gEUA.png)
+- Este icono representa grids
 
  
 
@@ -191,7 +197,9 @@ Sus propiedades son:
      * Activado
      * Visible
 
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td> <img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969632" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969632/original/bFamjvDYZX0s2z3bLMOLWYdVdX0flqOwVw.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/bFamjvDYZX0s2z3bLMOLWYdVdX0flqOwVw.png" title="Icono"/></td><td><p>Este icono representa un botón</p></td></tr></tbody></table>
+
+![](../../../docs_assets/images/bFamjvDYZX0s2z3bLMOLWYdVdX0flqOwVw.png)
+- Este icono representa un botón
 
  
 
@@ -204,8 +212,9 @@ Esto es, un Cuadro cliqueable que al apretarlo ejecuta una acción.
 Al Igual que le pasa a las etiquetas, las botoneras, el EObjeto y el menú, los botones no tienen propiedades en la zona de propiedades por defecto*, lo que únicamente implica que las propiedades que tenga no son visibles ni configurables en nuestra utilidad Ctrl+F10
 
   
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969629" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969629/original/UDNO1EWSYOe0F7qIIm7OFCm7QI07HOxSjA.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/UDNO1EWSYOe0F7qIIm7OFCm7QI07HOxSjA.png" title="Icono"/></td><td><p>Este icono representa una caja de texto alineado a la derecha (normalmente texto numérico)</p></td></tr></tbody></table>
+  
+![](../../../docs_assets/images/UDNO1EWSYOe0F7qIIm7OFCm7QI07HOxSjA.png)
+- Este icono representa una caja de texto alineado a la derecha (normalmente texto numérico)
 
  
 
@@ -222,7 +231,9 @@ Sus propiedades son:
      * Bloqueado
      * Visible
 
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td> <img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969631" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969631/original/BrtwxFAeHIIfR8QArgdYdZo6tTDZXpxfSg.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/BrtwxFAeHIIfR8QArgdYdZo6tTDZXpxfSg.png" title="Icono"/></td><td><p>Este icono representa un check.</p></td></tr></tbody></table>
+
+![](../../../docs_assets/images/BrtwxFAeHIIfR8QArgdYdZo6tTDZXpxfSg.png)
+- Este icono representa un check.
 
  
 
@@ -242,8 +253,9 @@ Sus propiedades son:
   2. Seguridad
      * Activado
      * Visible
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td> <img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969633" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969633/original/C_dwQRAkfn5Igkn2O4bwKJg6htid_ehPUA.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/C_dwQRAkfn5Igkn2O4bwKJg6htid_ehPUA.png" title="Icono"/></td><td><p>Este icono representa una caja de texto multilínea</p></td></tr></tbody></table>
+     
+![](../../../docs_assets/images/C_dwQRAkfn5Igkn2O4bwKJg6htid_ehPUA.png)
+- Este icono representa una caja de texto multilínea
 
  
 
@@ -259,8 +271,9 @@ Sus propiedades son:
      * Activado
      * Bloqueado
      * Visible
-
-<table border="0" cellpadding="2" cellspacing="2"><tbody><tr><td><img alt="Icono" class="fr-fic fr-dii" data-fileid="2043044969636" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043044969636/original/jBGgt9vvxyurmXplmnTxAy9gMOwzL_y80g.png?1567665100" data-uniquekey="1567665094678" src="../../../docs_assets/images/jBGgt9vvxyurmXplmnTxAy9gMOwzL_y80g.png" title="Icono"/> </td><td><p>Este icono representa propiedades (las propiedades de Artículo-maquina en nuestro caso concreto)</p></td></tr></tbody></table>
+     
+![](../../../docs_assets/images/jBGgt9vvxyurmXplmnTxAy9gMOwzL_y80g.png)
+- Este icono representa propiedades (las propiedades de Artículo-maquina en nuestro caso concreto)
 
  
 

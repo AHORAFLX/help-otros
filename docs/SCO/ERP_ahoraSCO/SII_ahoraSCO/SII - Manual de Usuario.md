@@ -79,8 +79,7 @@ Desde la pantalla comentada, podremos modificar cualquiera de los campos en caso
 
 ### Tipo de facturas
 
- _  
-_
+
 
 #### _Factura recibida DUA_
 
@@ -157,8 +156,7 @@ Dato
   * Factura recibida desde pedido o de acreedor, con un proveedor de tipo nacional con el check marcado de Sujeto pasivo.
   * Genera una factura con el Tipo factura 'F1' y con la Clave de Régimen '01' y con el check marcado de Inversión Sujeto.
 
-#### _  
-_
+####
 
 #### _Factura recibida pedido nacional_
 
@@ -305,8 +303,7 @@ Dato
   * Factura desde pedido de cliente, con un cliente nacional y el IVA distinto 0%.
   * Genera una factura con Tipo No Exenta 'S1', el tipo de operación 'Entrega' y se informa además la Base Imponible, Tipo Impositivo y Cuota Repercutida
 
- _  
-_
+
 
 #### _Factura emitida nacional entrega sujeta no exenta sujeto pasivo_
 

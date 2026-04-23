@@ -70,7 +70,7 @@ Es la zona verde de la imagen anterior.
 
   
 
-Si queremos generar un nuevo pedido, [oferta ](../Fiscalidad_ahoraSCO/ERP - Doble apunte comunitario en compras.md)o solicitud de compra con las líneas seleccionadas. Aquí tendremos que elegir el proveedor y contacto sobre el que queremos generar el documento. 
+Si queremos generar un nuevo pedido, oferta o solicitud de compra con las líneas seleccionadas. Aquí tendremos que elegir el proveedor y contacto sobre el que queremos generar el documento. 
 
   
 

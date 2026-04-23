@@ -2,7 +2,22 @@
 
 ###
 
-### - Para cambiar el tamaño de la fila utilizaremos la propiedad.grid.RowHeight - Para cambiar el tamaño de letra utilizaremos la propiedad campo("nombrecampo").column.style.font.size = 25 - Para cambiar el estilo del pie de columna (por ejemplo si hay totales) accederemos a las propiedades de la columna footerStyle gForm.Controls("grdLineas").campo("Cantidad").Column.footerStyle.font.bold=True Para cambiar la alineación (Alignment) de texto de una columna: Sub Show () 'Centrar el gform.controls("grdLineas").campo("IdArticulo").Column.Alignment=2 'dbgCenter End sub Nota: Para más información sobre propiedades de estilos como pueden ser la fuente, negrita, etc. Consulta la guía del fabricante Teniendo en cuenta que el modelo de estilo es similar a Microsoft Word y Excel. [http://helpcentral.componentone.com/nethelp/truedbgrid8/howtousestyles.html](http://helpcentral.componentone.com/nethelp/truedbgrid8/howtousestyles.html) A Style object is a combination of font, color, picture, and formatting information comprising the following properties
+- Para cambiar el tamaño de la fila utilizaremos la propiedad.grid.RowHeight 
+
+- Para cambiar el tamaño de letra utilizaremos la propiedad campo("nombrecampo").column.style.font.size = 25 
+
+- Para cambiar el estilo del pie de columna (por ejemplo si hay totales) accederemos a las propiedades de la columna footerStyle gForm.Controls("grdLineas").campo("Cantidad").Column.footerStyle.font.bold=True 
+
+- Para cambiar la alineación (Alignment) de texto de una columna: 
+
+```vb
+Sub Show () 
+'Centrar el gform.controls("grdLineas").campo("IdArticulo").Column.Alignment=2 
+'dbgCenter 
+End sub 
+```
+
+Nota: Para más información sobre propiedades de estilos como pueden ser la fuente, negrita, etc. Consulta la guía del fabricante Teniendo en cuenta que el modelo de estilo es similar a Microsoft Word y Excel. [http://helpcentral.componentone.com/nethelp/truedbgrid8/howtousestyles.html](http://helpcentral.componentone.com/nethelp/truedbgrid8/howtousestyles.html) A Style object is a combination of font, color, picture, and formatting information comprising the following properties
 
 Ver código ejemplo
 

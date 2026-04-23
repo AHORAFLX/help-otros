@@ -360,6 +360,7 @@ Seleccionaremos el objeto Inicio y el modo menú. Agregaremos un título y compl
 Este contenido donde básicamente utilizamos la función NavigateTo
 
 
+```html
 <li onclick=\"navigateTo('grid','Pers_Pedido')\"><span class=\"km-icon km-cart\"></span>Pedidos</li>
 
 <li onclick=\"navigateTo('grid','Cuenta','nivel=\\'0\\'','gridClientes',null,null,'nivel=0')\"><span class=\"km-icon km-contacts\"></span>Clientes</li>
@@ -370,6 +371,7 @@ Este contenido donde básicamente utilizamos la función NavigateTo
 
 <li onclick=\"navigateTo('grid','Pers_Stock')\"><span class=\"km-icon km-play\"></span>Stock</li>
 
+```
 
 Produce el siguiente resultado:
 
@@ -382,7 +384,7 @@ Podemos diseñar un panel de inicio para cuando arranque nuestro App. Para ello 
 
 Este contenido donde básicamente utilizamos la función NavigateTo
 
-
+```html
 <div style=\"width:75%;max-width:400px;margin:0 auto;margin-top:5em;text-align:center;\">
 
 <img onclick=\"navigateTo('grid','Pers_Pedido')\" style=\"text-align:center;height:75px;\" src=\"data:image/png;base64,
@@ -405,6 +407,7 @@ Marcadoimagenbase64\"/>
 
 <div>
 
+```
 
 Para las imágenes utilizamos su definición en base64, para ello podemos utilizar webs como <http://www.base64-image.de/> donde subimos la imagen y nos dan la definición base64 de esta.
 

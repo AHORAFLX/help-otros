@@ -93,7 +93,6 @@ Generación del modelo. Cálculo.
 
  * NOTA : Debido a las actualizaciones y modificaciones que incorpora la AEAT en las definiciones de los modelos fiscales, de forma regular se van añadiendo nuevas definiciones de los modelos en AHORA ERP y por ello como última definición del modelo del ejemplo es susceptible a futuros cambios.
 
- *
 
 Para generar el modelo fiscal, seguiremos los pasos indicados en el documento [ _ERP - Obtención de los modelos fiscales_](ERP%20-%20Obtención%20de%20los%20modelos%20fiscales.md) , seleccionando el  _Modelo 111_ y procediendo como se indica en dicho documento para obtener este modelo.
 
@@ -166,4 +165,4 @@ Desde el menú  _Modelo_ (1), con la opción de menú  _Deshacer validación_ (2
 
 ![](../../../docs_assets/images/kmTfRwDP77Kg-_bgjyBDGx9npEjG71WOpA.png)  
 
-(*) Esta opción eliminará todos los datos introducidos en la pestaña  _Totales_ , teniendo que volver a introducirlos manualmente.
+(*) Esta opción eliminará todos los datos introducidos en la pestaña  _Totales_, teniendo que volver a introducirlos manualmente.
