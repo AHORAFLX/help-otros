@@ -1,9 +1,3 @@
-# Documentacion Consolidada
-
-Esta portada agrupa la documentacion que tienes ahora mismo preparada dentro de `docs/`, organizada por producto para que podamos movernos rapido entre `TPV`, `OTROS` y `SCO`.
-
-La idea es simple: entrar por producto, ir a un articulo de referencia y desde ahi seguir tirando del hilo.
-
 ## Productos disponibles
 
 ### TPV
@@ -43,12 +37,3 @@ Documentacion agrupada de categorias `SC0` y `ahoraSCO`, con mezcla de ERP, FAQs
 - [El editor de formularios [ Ctrl+F10 ]](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/El%20editor%20de%20formularios%20%5B%20Ctrl%2BF10%20%5D.md)
 - [Introducción y descripción del entorno](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Introducci%C3%B3n%20y%20descripci%C3%B3n%20del%20entorno.md)
 - [Zona de código](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Zona%20de%20c%C3%B3digo.md)
-
-## Uso recomendado
-
-Para no perdernos:
-
-1. Entra por el producto.
-2. Abre un articulo indice o de introduccion.
-3. Desde ahi sigue los enlaces internos del bloque.
-4. Si un enlace falla, conviene revisar si viene en HTML puro o si arrastra una ruta antigua del export.

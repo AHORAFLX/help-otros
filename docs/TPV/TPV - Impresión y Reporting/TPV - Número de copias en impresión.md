@@ -47,4 +47,3 @@ Se deja como muestra un procedimiento ya personalizado que obtiene el número de
 
  * NOTA : La impresión desde los buscadores es diferente a la impresión directa. Los datos necesarios se encuentran anidados dentro de nodos de tipo Líneas dentro del XML de entrada. Si se desea personalizar no sólo la impresión directa, sino también por listado, se deberá modificar el procedimiento adjunto para que tenga en cuenta todos los casos necesarios.
 
- *

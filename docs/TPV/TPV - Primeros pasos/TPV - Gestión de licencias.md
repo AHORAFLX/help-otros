@@ -67,8 +67,8 @@ La API ha sido modificada para gestionar las licencias desde la versión 4.4.240
 
 Si tienes dudas acerca de como instalar o desinstalar la API, consulta los siguientes artículos.
 
-  * [AHORA Install - Modifique, repare o desinstale](../FAQ - TPV/FAQ - TPV - ¿Cómo realizo un cierre de caja desde AHORA ERP-.md)
-  * [AHORA Install - Instalación](../FAQ - TPV/FAQ - TPV - ¿Cómo realizo un cierre de caja desde AHORA ERP-.md)
+  * [AHORA Install - Modifique, repare o desinstale](https://ayuda.ahora.es/erp/2026.03/Herramientas%20de%20instalaci%C3%B3n/AHORA%20Install/AHORA%20Install%20-%20Modifique%20o%20desinstale/)
+  * [AHORA Install - Instalación](https://ayuda.ahora.es/erp/2026.03/Herramientas%20de%20instalaci%C3%B3n/AHORA%20Install/AHORA%20Install%204.4.2400%20-%20Instalaci%C3%B3n/)
 
   
 
@@ -82,7 +82,7 @@ Si tienes dudas acerca de como instalar o desinstalar la API, consulta los sigui
 
 ### Acceso a AHORA TPV con licencia de demo
 
-Cuando generamos una base de datos con Datos de Demo, es necesario acceder al ERP y añadir el CIF a la empresa para que nos otorgue una licencia de demo valida para 2 usuarios y con un mes de validez. Esto se explica en el [siguiente artículo](../FAQ - TPV/FAQ - TPV - ¿Cómo realizo un cierre de caja desde AHORA ERP-.md) en la sección Base de datos Demo.
+Cuando generamos una base de datos con Datos de Demo, es necesario acceder al ERP y añadir el CIF a la empresa para que nos otorgue una licencia de demo valida para 2 usuarios y con un mes de validez. Esto se explica en el [siguiente artículo](https://ayuda.ahora.es/erp/2026.03/Herramientas%20de%20instalaci%C3%B3n/AHORA%20Install/AHORA%20Install%204.4.2400%20-%20Instalaci%C3%B3n/) en la sección Base de datos Demo.
 
   
 

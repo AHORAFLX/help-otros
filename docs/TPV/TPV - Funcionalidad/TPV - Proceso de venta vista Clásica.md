@@ -145,7 +145,7 @@ Si añadimos el código de barras, y el artículo no tiene ni propiedades ni lot
 
   
 
-<table class="fr-no-borders" data-identifyelement="697" style="width: 100%;"><tbody data-identifyelement="698"><tr data-identifyelement="699"><td data-identifyelement="700" style="width: 26.7045%;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043214430812" data-identifyelement="502" src="../../docs_assets/images/qOOATGewduj0OolkNuoXiKtcc7__hNKddw.png" style="width: auto;"/></td><td data-identifyelement="703" style="width: 73.2008%;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043214431265" data-identifyelement="503" src="../../docs_assets/images/MjJcPuZY2souzzzUiYZ3zUsAZTwrwzRLSA.png" style="width: auto;"/></td></tr></tbody></table>
+<table class="fr-no-borders" data-identifyelement="697" style="width: 100%;"><tbody data-identifyelement="698"><tr data-identifyelement="699"><td data-identifyelement="700" style="width: 26.7045%;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043214430812" data-identifyelement="502" src="../../../docs_assets/images/qOOATGewduj0OolkNuoXiKtcc7__hNKddw.png" style="width: auto;"/></td><td data-identifyelement="703" style="width: 73.2008%;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043214431265" data-identifyelement="503" src="../../../docs_assets/images/MjJcPuZY2souzzzUiYZ3zUsAZTwrwzRLSA.png" style="width: auto;"/></td></tr></tbody></table>
 
  
 

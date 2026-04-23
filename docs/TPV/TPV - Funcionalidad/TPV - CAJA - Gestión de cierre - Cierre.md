@@ -8,7 +8,7 @@ Una vez finalizado el proceso de venta del día, semana o el del período establ
 
   
 
-<table class="fr-no-borders" style="width: 62%; margin-right: calc(38%);"><tbody><tr><td style="width: 50%; text-align: center;"><div style="text-align: center;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099833831" src="../../docs_assets/images/xZz7H3k1IOca6BfW-AfqLX-6OA3szdqbHA.png" style="width: auto;"/></div></td><td style="width: 50.0000%;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099833901" src="../../docs_assets/images/DRxBLxpJZbDdlZoOeZqxVAaqPZ1F63AKtg.png" style="width: auto;"/></td></tr></tbody></table>
+<table class="fr-no-borders" style="width: 62%; margin-right: calc(38%);"><tbody><tr><td style="width: 50%; text-align: center;"><div style="text-align: center;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099833831" src="../../../docs_assets/images/xZz7H3k1IOca6BfW-AfqLX-6OA3szdqbHA.png" style="width: auto;"/></div></td><td style="width: 50.0000%;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099833901" src="../../../docs_assets/images/DRxBLxpJZbDdlZoOeZqxVAaqPZ1F63AKtg.png" style="width: auto;"/></td></tr></tbody></table>
 
  
 

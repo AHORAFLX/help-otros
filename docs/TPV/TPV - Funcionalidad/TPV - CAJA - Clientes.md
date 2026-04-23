@@ -33,7 +33,7 @@ En la versión 5.0.0.28 se incluye la posibilidad de crear contactos para cualqu
 
   
 
-<table class="fr-no-borders"><tbody><tr><td><h3><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099848060" src="../../docs_assets/images/JUbsrEiC1tkEcU67vcWccODgp-7uh31m8g.png" style="width: 78px;"/></span></h3></td><td style="vertical-align: bottom;"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Nuevo Cliente:</span></strong> mostrará un asistente para dar de alta nuevos clientes.</span></p></td></tr></tbody></table>
+<table class="fr-no-borders"><tbody><tr><td><h3><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099848060" src="../../../docs_assets/images/JUbsrEiC1tkEcU67vcWccODgp-7uh31m8g.png" style="width: 78px;"/></span></h3></td><td style="vertical-align: bottom;"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Nuevo Cliente:</span></strong> mostrará un asistente para dar de alta nuevos clientes.</span></p></td></tr></tbody></table>
 
  
 
@@ -74,7 +74,7 @@ En la pantalla de alta de cliente se encuentran las siguientes secciones y campo
 
   
 
-<table class="fr-no-borders"><tbody><tr><td><p><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099848273" src="../../docs_assets/images/pLmJ4mqA1fTCmZw8z0SsqitKZCXSNltQaA.png" style="width: auto;"/></span></p></td><td><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><br/></strong></span></p><p><span dir="ltr" style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Nuevo contacto:</span></strong> aparece un formulario para dar de alta un contacto.</span></p></td></tr></tbody></table>
+<table class="fr-no-borders"><tbody><tr><td><p><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099848273" src="../../../docs_assets/images/pLmJ4mqA1fTCmZw8z0SsqitKZCXSNltQaA.png" style="width: auto;"/></span></p></td><td><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><br/></strong></span></p><p><span dir="ltr" style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Nuevo contacto:</span></strong> aparece un formulario para dar de alta un contacto.</span></p></td></tr></tbody></table>
 
  
 
@@ -92,7 +92,7 @@ Desde esta versión, se carga por defecto el cliente del ticket activo y se perm
 
 ### Modificar Cliente  
 
-<table class="fr-no-borders"><tbody><tr><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099848731" src="../../docs_assets/images/34qZKeY4yYyLJQLh4ZkxxbVsLkdo-yijTA.png" style="width: 80px;"/></span></p></td><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><br/></strong></span></p><p><br/></p><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Modificar Cliente:</span> </strong>permite seleccionar un cliente existente y modificar sus datos.</span></p></td></tr></tbody></table>
+<table class="fr-no-borders"><tbody><tr><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099848731" src="../../../docs_assets/images/34qZKeY4yYyLJQLh4ZkxxbVsLkdo-yijTA.png" style="width: 80px;"/></span></p></td><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><br/></strong></span></p><p><br/></p><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Modificar Cliente:</span> </strong>permite seleccionar un cliente existente y modificar sus datos.</span></p></td></tr></tbody></table>
 
 ![](../../docs_assets/images/Uh_4YCa9Vhb7u-B17TWAxi-sFiim6cuzTw.png)
 
@@ -109,7 +109,7 @@ Después de editar la ficha del cliente, pulsar el botónGuardar.
 
   
 
-<table class="fr-no-borders"><tbody><tr><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099855550" src="../../docs_assets/images/69qrHdt_egFGeATu_o4_T9IftBf-eYrTqg.png" style="width: auto;"/></span></p></td><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><br/></strong></span></p><p><span dir="ltr" style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Modificar contacto:</span></strong> permite recuperar un contacto de la lista de contactos<strong dir="ltr"> </strong>y modificar los datos del mismo en la pantalla de modificación de contacto.</span></p></td></tr></tbody></table>
+<table class="fr-no-borders"><tbody><tr><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><img class="fr-fic fr-fil fr-dib fr-bordered" data-id="2043099855550" src="../../../docs_assets/images/69qrHdt_egFGeATu_o4_T9IftBf-eYrTqg.png" style="width: auto;"/></span></p></td><td colspan="1"><p><span style="font-family: Tahoma,Geneva,sans-serif;"><strong><br/></strong></span></p><p><span dir="ltr" style="font-family: Tahoma,Geneva,sans-serif;"><strong><span style="color: rgb(44, 130, 201);">Modificar contacto:</span></strong> permite recuperar un contacto de la lista de contactos<strong dir="ltr"> </strong>y modificar los datos del mismo en la pantalla de modificación de contacto.</span></p></td></tr></tbody></table>
 
  
 

@@ -47,7 +47,7 @@ El entorno táctil está diseñado específicamente para pantallas táctiles, si
 
 Se puede consultar las diferencias específicas en el apartado de documentación siguiente:
 
-[Documentación de la TPV Táctil](https://ayuda.ahora.es/{{producto}}/154000298271)
+[Documentación de la TPV Táctil](../TPV%20-%20Táctil/TPV%20Táctil%20-%20Entorno.md)
 
   
 

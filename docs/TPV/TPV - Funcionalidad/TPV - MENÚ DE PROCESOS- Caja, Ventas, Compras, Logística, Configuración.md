@@ -1,6 +1,6 @@
 # TPV - MENÚ DE PROCESOS: Caja, Ventas, Compras, Logística, Configuración
 
-En la [sección de Configuración de Entorno](https://ahora.freshdesk.com/a/solutions/folders/44000999731) de trabajo, se menciona el menú de procesos de la aplicación. Éste recoge las funcionalidades y los procesos disponibles en AHORA TPV.
+En la sección de Configuración de Entorno de trabajo, se menciona el menú de procesos de la aplicación. Éste recoge las funcionalidades y los procesos disponibles en AHORA TPV.
 
   
 
