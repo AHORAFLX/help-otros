@@ -162,10 +162,6 @@ La sección 'Configuración' , se encuentra en el menú de procesos de la aplica
       </td>
       <td dir="ltr">
         Acceso al visor de eventos.
-        Más información en el artículo
-        <a href="../../TPV%20-%20Men%C3%BA%20de%20configuraci%C3%B3n%20-%20Visor%20de%20eventos/" rel="noreferrer" target="_blank">
-          TPV - Menú de configuración - Visor de eventos
-        </a>
       </td>
     </tr>
 

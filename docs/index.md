@@ -21,10 +21,10 @@ Bloque mixto con articulos de ayuda general, framework, helpdesk, portal, explot
 
 - [Configurar una App Offline en Framework](./OTROS/AHORA%20Framework/APPS%20Offline_flexygo/Configurar%20una%20App%20Offline%20en%20Framework.md)
 - [Storeds para el funcionamiento de la web api y las aplicaciones offline](./OTROS/AHORA%20Framework/APPS%20Offline_flexygo/Storeds%20para%20el%20funcionamiento%20de%20la%20web%20api%20y%20las%20aplicaciones%20offline.md)
-- [Portal - ¿Qué es-](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFQu%C3%A9%20es-.md)
-- [Portal - ¿Cómo accedo-](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20accedo-.md)
-- [Portal - ¿Cómo obtengo una licencia para mi implantación-](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20obtengo%20una%20licencia%20para%20mi%20implantaci%C3%B3n-.md)
-- [Portal - ¿Cómo obtengo una licencia para Demo o configuraciones-](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20obtengo%20una%20licencia%20para%20Demo%20o%20configuraciones-.md)
+- [Portal - ¿Qué es?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFQu%C3%A9%20es-.md)
+- [Portal - ¿Cómo accedo?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20accedo-.md)
+- [Portal - ¿Cómo obtengo una licencia para mi implantación?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20obtengo%20una%20licencia%20para%20mi%20implantaci%C3%B3n-.md)
+- [Portal - ¿Cómo obtengo una licencia para Demo o configuraciones?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20obtengo%20una%20licencia%20para%20Demo%20o%20configuraciones-.md)
 - [FAQ - Qlik Sense - Ayuda con instalación](./OTROS/Explotaci%C3%B3n%20de%20informaci%C3%B3n/FAQ%20QlikSense/FAQ%20-%20Qlik%20Sense%20-%20Ayuda%20con%20instalaci%C3%B3n.md)
 
 ### SCO
@@ -34,6 +34,6 @@ Documentacion agrupada de categorias `SC0` y `ahoraSCO`, con mezcla de ERP, FAQs
 - [ERP - Proceso de ventas](./SCO/ERP_ahoraSCO/Ventas_ahoraSCO/ERP%20-%20Proceso%20de%20ventas.md)
 - [ERP - Artículos por propiedades - Tallas y Colores](./SCO/ERP_ahoraSCO/Ventas_ahoraSCO/ERP%20-%20Art%C3%ADculos%20por%20propiedades%20-%20Tallas%20y%20Colores.md)
 - [SII - Manual de Usuario](./SCO/ERP_ahoraSCO/SII_ahoraSCO/SII%20-%20Manual%20de%20Usuario.md)
-- [El editor de formularios [ Ctrl+F10 ]](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/El%20editor%20de%20formularios%20%5B%20Ctrl%2BF10%20%5D.md)
+- [El editor de formularios Ctrl F10](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/El%20editor%20de%20formularios%20Ctrl%20F10.md)
 - [Introducción y descripción del entorno](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Introducci%C3%B3n%20y%20descripci%C3%B3n%20del%20entorno.md)
 - [Zona de código](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Zona%20de%20c%C3%B3digo.md)

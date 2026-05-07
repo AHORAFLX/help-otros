@@ -53,6 +53,5 @@ Set lObj = CreateObject ("Prueba_ExternoNet.Procesos")
 lObj.mensaje
 lObj.crearPedido gcn, "00001", "0", 25En este ejemplo se mostraría un mensaje y se crearía un pedido.
 ```
-[](../../ERP%20configuración%20por%20Ctrl+%20F10/Documentación%20versiones%20anteriores/Varios%20-%20Enlace%20con%20DLL%20externa.md "Teclas de acceso rápido")
 
 ##### Autor: Daniel Ernesto Lutz Llano

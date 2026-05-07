@@ -1,4 +1,6 @@
-# Script - Recargar código de formulariosútil para cuando modificamos el código de script de un formulario por tablas y queremos evitar salir del ERP para recargarlo.
+# Script - Recargar código de formularios
+
+útil para cuando modificamos el código de script de un formulario por tablas y queremos evitar salir del ERP para recargarlo.
 
 ###
 

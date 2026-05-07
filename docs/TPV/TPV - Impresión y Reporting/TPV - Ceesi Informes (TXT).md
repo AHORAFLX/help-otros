@@ -39,6 +39,7 @@ SELECT * FROM CEESI_Informes
     SELECT * FROM CEESI_Informes_Tipos
     
     SELECT * FROM CEESI_Informes_Tipos_SubTipos
+```
 
 Los TXT que se pueden utilizar en la TPV vieja y AHORA TPV son
 
@@ -63,7 +64,6 @@ IdInforme Descrip
 39 Cajas Movimientos de E/S Txt
 
 41 Albaran TXT
-```
 
 Estos informes de tipo TXT se pueden modificar de forma personalizada , para ello se deben analizar las funciones de tipo table que los generan de forma dinámica y modificar mediante programación.
 

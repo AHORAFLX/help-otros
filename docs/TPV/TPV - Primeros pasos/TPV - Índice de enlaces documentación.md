@@ -167,7 +167,7 @@ Enlaces
   * [TPV - Personalizaciones en Tablas](../TPV%20-%20Impresión%20y%20Reporting/TPV%20-%20Personalizaciones%20en%20Tablas.md)
   * [TPV - Número de copias en impresión](../TPV%20-%20Impresión%20y%20Reporting/TPV%20-%20Número%20de%20copias%20en%20impresión.md)
 
-## [TPV - Personalizador (35](https://ayuda.ahora.es/{{producto}}/154000298300 "TPV - Personalizador"))
+## TPV - Personalizador (35)  
 
   * [TPV - Alcance e introducción al personalizador](../TPV%20-%20Personalizador/TPV%20-%20Alcance%20e%20introducción%20al%20personalizador.md)
   * [TPV - Elementos personalizables](../TPV%20-%20Personalizador/TPV%20-%20Elementos%20personalizables.md)
