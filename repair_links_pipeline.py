@@ -11,6 +11,8 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import unquote, quote
 
+from freshdesk_filters import es_aparte
+
 # =========================================================================
 # 1. Utilidades y Configuración de Rutas
 # =========================================================================
@@ -118,7 +120,9 @@ def phase_fuzzy_repair(docs_dir: Path, log_path: Path):
     print("[*] Iniciando Fase 2: Reparación Difusa de Enlaces...")
     
     file_map = {} 
-    all_md_files = list(docs_dir.rglob('*.md'))
+    # Lo apartado (_borradores, _ArticulosSinVisibilidad) no se publica: ni se
+    # repara ni puede ser destino de un enlace del sitio.
+    all_md_files = [p for p in docs_dir.rglob('*.md') if not es_aparte(p, docs_dir)]
     for p in all_md_files:
         norm = normalize_name(p.name)
         if norm not in file_map:
@@ -210,7 +214,7 @@ def phase_validation(docs_dir: Path, log_path: Path):
     code_block_pattern = re.compile(r'```.*?```', re.DOTALL)
     inline_code_pattern = re.compile(r'`[^`]+`')
 
-    files = list(docs_dir.rglob('*.md'))
+    files = [p for p in docs_dir.rglob('*.md') if not es_aparte(p, docs_dir)]
     for md_file in files:
         content = md_file.read_text(encoding='utf-8')
         clean_content = code_block_pattern.sub('CODE_BLOCK_PLACEHOLDER', content)

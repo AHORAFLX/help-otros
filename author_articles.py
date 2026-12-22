@@ -33,6 +33,11 @@ from generation_state import (
     record_generated_article,
     should_generate_article,
 )
+from freshdesk_filters import (
+    append_error_log,
+    load_folder_visibility,
+    motivo_no_publicable,
+)
 
 # ---------------------------------------------------------------------------
 # Configuración de sesión HTTP global (reutiliza conexiones TCP)
@@ -1298,6 +1303,9 @@ def main():
     target_articles: list[dict] = []
     count_skipped_non_target_author = 0
 
+    visibilidad_carpetas = load_folder_visibility(cursor)
+    count_skipped_unpublishable = 0
+
     cursor.execute("SELECT JSONDATA FROM [dbo].[freshdesk_articles] WHERE JSONDATA IS NOT NULL")
     for row in cursor.fetchall():
         try:
@@ -1308,6 +1316,11 @@ def main():
 
             art_id = articulo.get('Id') or articulo.get('id')
             if art_id is None:
+                continue
+
+            # Borradores y carpetas no visibles para todos: no se publican.
+            if motivo_no_publicable(articulo, visibilidad_carpetas):
+                count_skipped_unpublishable += 1
                 continue
 
             cat_id = str(articulo.get('CategoryId') or articulo.get('category_id') or '')
@@ -1448,10 +1461,17 @@ def main():
 
         except Exception as e:
             count_err += 1
+            art_title = str(articulo.get('Title') or articulo.get('title') or '')
+            print(f'[ERROR] No se pudo generar el artículo {art_id} «{art_title}»: {e}', flush=True)
+            append_error_log(output_dir, 'author_articles.py', str(art_id), art_title, e)
             continue
 
     cursor.close()
     conn.close()
+    if count_skipped_unpublishable:
+        print(f'[*] Omitidos {count_skipped_unpublishable} borradores o artículos de carpetas privadas.')
+    if count_err:
+        print(f'[!] {count_err} artículos del autor objetivo NO generados por error.')
 
     print('\n=====================================================')
     print(f' Finalizado: {count_ok} artículos .md objetivo en sus carpetas. ')

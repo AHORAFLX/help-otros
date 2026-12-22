@@ -2,6 +2,14 @@
 
 docs_dir: docs
 
+# Artículos que no se publican: borradores de Freshdesk y artículos de
+# carpetas que en Freshdesk no son visibles para todos. Se guardan en el repo
+# por si alguien los reclama; para publicar uno se hace visible en Freshdesk
+# y se regenera.
+exclude_docs: |
+  _borradores/
+  _ArticulosSinVisibilidad/
+
 theme:
   name: material
   custom_dir: ./overrides/

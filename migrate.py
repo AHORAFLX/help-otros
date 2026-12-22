@@ -36,6 +36,16 @@ from generation_state import (
     should_generate_article,
 )
 from migrate_author_bridge import run_author_articles
+from freshdesk_filters import (
+    ERRORS_LOG_NAME,
+    append_error_log,
+    carpeta_aparte,
+    es_aparte,
+    load_folder_visibility,
+    motivo_no_publicable,
+    prune_unpublishable,
+    ruta_aparte,
+)
 
 # ---------------------------------------------------------------------------
 # Configuración de sesión HTTP global (reutiliza conexiones TCP)
@@ -1390,7 +1400,9 @@ def postprocess_erp_links(docs_root: Path) -> int:
     if not root_path.exists():
         return 0
 
-    all_files = list(root_path.rglob('*.md'))
+    # Lo apartado (borradores, sin visibilidad) no se publica: ni se toca ni
+    # puede ser destino de un enlace del sitio.
+    all_files = [f for f in root_path.rglob('*.md') if not es_aparte(f, root_path)]
     file_word_map: list[dict[str, object]] = []
     for f in all_files:
         words = _erp_link_words(f.stem)
@@ -1400,7 +1412,7 @@ def postprocess_erp_links(docs_root: Path) -> int:
     link_pattern = re.compile(r'\[([^\]]*)\]\(([^)]+)\)')
     fixed_count = 0
 
-    for filepath in root_path.rglob('*.md'):
+    for filepath in all_files:
         content = filepath.read_text(encoding='utf-8')
         new_content = content
         matches = list(link_pattern.finditer(content))
@@ -1494,6 +1506,9 @@ def main():
     generation_state = load_generation_state(output_dir)
     incremental_mode = state_path.exists()
     reset_run_state(output_dir)
+    errors_log = output_dir / ERRORS_LOG_NAME
+    if errors_log.exists():
+        errors_log.unlink()
 
     if incremental_mode:
         last_generated_at = generation_state.get('meta', {}).get('last_generated_at', '')
@@ -1602,8 +1617,12 @@ def main():
         except Exception:
             pass
 
+    visibilidad_carpetas = load_folder_visibility(cursor)
+
     cursor.execute("SELECT JSONDATA FROM [dbo].[freshdesk_articles] WHERE JSONDATA IS NOT NULL")
     all_article_rows = cursor.fetchall()
+    # El reparto de rutas ve todos los artículos para que los nombres sean
+    # estables entre ejecuciones; lo que se genera y enlaza es solo lo publicable.
     planned_article_paths = build_article_output_plan(
         all_article_rows,
         docs_folder,
@@ -1611,6 +1630,58 @@ def main():
         dic_carpetas,
         selected_ids=selected_ids,
     )
+
+    # ==========================================
+    # 2.b APARTAR BORRADORES Y CARPETAS SIN VISIBILIDAD
+    # ==========================================
+    # No se publican, pero tampoco se tiran: se generan con su mismo árbol en
+    # docs/_borradores/ o docs/_ArticulosSinVisibilidad/, que mkdocs.yml
+    # excluye del sitio. Los enlaces del sitio solo se resuelven contra lo
+    # publicable, para no apuntar nunca a una página excluida.
+    publishable_rows = []
+    excluded_rows = []
+    excluded_reasons: dict[str, str] = {}
+    for row in all_article_rows:
+        try:
+            j = json.loads(row[0])
+        except (json.JSONDecodeError, TypeError):
+            continue
+        art_id = str(j.get('Id') or j.get('id') or '')
+        motivo = motivo_no_publicable(j, visibilidad_carpetas)
+        if motivo:
+            excluded_reasons[art_id] = motivo
+            excluded_rows.append(row)
+        else:
+            publishable_rows.append(row)
+
+    excluded_in_scope = {aid: m for aid, m in excluded_reasons.items() if aid in planned_article_paths}
+    if excluded_in_scope:
+        from collections import Counter
+        resumen = Counter(carpeta_aparte(m) for m in excluded_in_scope.values())
+        print(f'[*] No se publican {len(excluded_in_scope)} artículos; se apartan en: '
+              + ', '.join(f'docs/{k}/ ({n})' for k, n in resumen.items()))
+
+    # Un artículo puede estar en tres sitios: el público, _borradores o
+    # _ArticulosSinVisibilidad. Se queda solo en el que le toca ahora y se
+    # borran las otras copias, que serían de una ejecución anterior en la que
+    # tenía otra visibilidad.
+    huerfanas: list[Path] = []
+    for aid, ruta_publica in list(planned_article_paths.items()):
+        posibles = [
+            ruta_publica,
+            ruta_aparte(docs_folder, ruta_publica, 'borrador'),
+            ruta_aparte(docs_folder, ruta_publica, 'carpeta privada'),
+        ]
+        if aid in excluded_in_scope:
+            destino = ruta_aparte(docs_folder, ruta_publica, excluded_in_scope[aid])
+            planned_article_paths[aid] = destino
+        else:
+            destino = ruta_publica
+        huerfanas.extend(r for r in posibles if r != destino)
+    borrados = prune_unpublishable(huerfanas, docs_folder)
+    if borrados:
+        print(f'[*] Eliminadas {borrados} copias de artículos que han cambiado de visibilidad.')
+    all_article_rows = publishable_rows
 
     # ==========================================
     # 3. PRE-CALCULAR RUTAS DE ARTÍCULOS
@@ -1654,6 +1725,8 @@ def main():
     # ==========================================
     # 4. PROCESAR ARTÍCULOS
     # ==========================================
+    # Se generan los publicables y los apartados, cada uno en su ruta.
+    all_article_rows = publishable_rows + excluded_rows
     print('[*] Generando archivos .md...')
     count_ok = 0
     count_err = 0
@@ -1688,6 +1761,7 @@ def main():
             continue
 
     for index, row in enumerate(all_article_rows, start=1):
+        articulo = None
         try:
             raw = row[0]
             if not raw or not raw.strip():
@@ -1708,7 +1782,6 @@ def main():
             folder_name = dic_carpetas.get(folder_id, 'Carpeta_Desconocida')
 
             out_dir_art = docs_folder / cat_name / folder_name
-            out_dir_art.mkdir(parents=True, exist_ok=True)
 
             title = articulo.get('Title') or articulo.get('title') or ''
             desc  = articulo.get('Description') or articulo.get('description') or ''
@@ -1718,6 +1791,7 @@ def main():
             if md_path is None:
                 clean_title = get_safe_filename(title, f'Articulo_{art_id}')
                 md_path = out_dir_art / f'{clean_title}.md'
+            md_path.parent.mkdir(parents=True, exist_ok=True)
 
             if incremental_mode and not should_generate_article(
                 generation_state,
@@ -1767,6 +1841,10 @@ def main():
 
         except Exception as e:
             count_err += 1
+            art_ref = str((articulo or {}).get('Id') or (articulo or {}).get('id') or '?') if isinstance(articulo, dict) else '?'
+            art_title = str((articulo or {}).get('Title') or (articulo or {}).get('title') or '') if isinstance(articulo, dict) else ''
+            print(f'[ERROR] No se pudo generar el artículo {art_ref} «{art_title}»: {e}', flush=True)
+            append_error_log(output_dir, 'migrate.py', art_ref, art_title, e)
             continue
 
     cursor.close()
@@ -1774,6 +1852,8 @@ def main():
 
     print('\n=====================================================')
     print(f' Finalizado: {count_ok} artículos .md en sus carpetas. ')
+    if count_err:
+        print(f' [!] {count_err} artículos NO generados por error: ver {ERRORS_LOG_NAME}')
     print(f' Enlaces internos reparados a formato local: {enlaces_reparados[0]}')
     print('=====================================================')
 
