@@ -19,6 +19,8 @@ TABLA DE CONTENIDOS
 
 Es necesario que los usuarios se encuentren dados de alta en la empresa, un usuario se entiende por un empleado de la empresa que tiene acceso a la TPV bajo su nombre y apellidos
 
+ *
+
 #### Modificar empleado
 
 Activar el check "Modificar empleado" y guardar los cambios, a continuación, inicia sesión en AHORA TPV, en caso de querer realizar un cambio rápido sin necesidad de salir de la aplicación, pulsa sobre el botón de perfil de usuario y se despliega la opción de cambio de usuario.
@@ -30,6 +32,8 @@ Activar el check "Modificar empleado" y guardar los cambios, a continuación, in
  * NOTA:
 
 Si el check indicado no se ha activado, al pulsar sobre este botón no se despliega la opción de cambio rápido.
+
+ *
 
 Selecciona la opción de nuevo usuario, sale una ventana para iniciar sesión, aquí se introducirán los datos del nuevo usuario.
 
@@ -54,6 +58,8 @@ Si se cierra sesión con el botón de la esquina superior derecha, con otro usua
  * NOTA:
 
 La petición de login al cambiar de usuario y cerrar sesión es necesaria para respetar la ley antifraude y evitar problemas de uso y acceso a datos por los diferentes usuarios.
+
+ *
 
 #### Multilogin vendedor
 

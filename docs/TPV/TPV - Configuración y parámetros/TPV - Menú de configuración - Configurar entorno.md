@@ -16,10 +16,12 @@ Al pulsar sobre esta opción se abre una ventana con dos pestañas o secciones d
 
   
 
-![](../../docs_assets/images/IKG2uJbC-h10lyyo0hkEhjwj2l3PCYfV6w.png)
+![](../../docs_assets/images/_UPZu6ELbxq0iDIW3X9tEN52FMTll4m0kw.png)
 
-NOTA:
-Los botones Guardar y Cancelar son únicos para todas las pestañas, al pulsar guardar se guardan todos los cambios realizados y se cerrará la ventana de la aplicación.
+    
+    
+    NOTA:
+    Los botones Guardar y Cancelar son únicos para todas las pestañas, al pulsar guardar se guardan todos los cambios realizados y se cerrará la ventana de la aplicación.
 
   
 
@@ -33,7 +35,7 @@ En esta pestaña se pueden activar una serie de opciones mediante parámetros, p
 
   
 
-![](../../docs_assets/images/Ur4wxkZaPZcO1PKKKhW23YR9C2IjpCcD9Q.png)
+![](../../docs_assets/images/v3mPSzrr8gvB5Y89FrfBrgZRlaIfz7anOQ.png)
 
   
 
@@ -61,7 +63,7 @@ Esta selección habilita el cursor del tabulador en el campo escogido,. De ese m
 
   
 
-![](../../docs_assets/images/cW3SqY01UHWTHR7kSem3-0ShK-k5_fkEYA.png)
+![](../../docs_assets/images/boVWKi4topE16_m4gfTI44difsuXJV0cVw.png)
 
   
 
@@ -69,7 +71,7 @@ Y por último, están disponibles los siguientes parámetros de configuración:
 
   
 
-![](../../docs_assets/images/NaO_pnLSm691KEpAMvuKO-VlSyB_kwZQkA.png)
+![](../../docs_assets/images/OgzOevIbWnHjwGBtTdrinoCElPuj82z5kQ.png)
 
   
 
@@ -83,6 +85,9 @@ Y por último, están disponibles los siguientes parámetros de configuración:
   * Permitir modificar saldo de apertura: Desde la versión 4.4.2400.60 se incluye el parámetro que permite modificar el saldo de apertura en el formulario de apertura.
   * Modo aprendizaje : habilita el modo aprendizaje. En este modo se muestran iconos de ayuda que permite consultar la operativa concreta de la funcionalidad accediendo a la ayuda de la aplicación. Además, el icono de la aplicación abre la ayuda integrada.
   * Alertas sonoras: Desde la versión 5.0.0.100 es posible desactivar las alertas sonoras de la TPV que se reproducen cuando se dan errores. En entornos en los que el hilo musical depende directamente del audio del equipo en el que está instalada la TPV es especialmente relevante poder deshabilitar estos sonidos.
+  * Búsqueda por palabras: Desde la versión 5.0.0.128 es posible cambiar entre dos formatos de búsqueda en los combos y buscadores de la TPV. Este nuevo parámetro define cómo el sistema procesa los términos introducidos en el buscador de artículos:
+    * Desactivado (Búsqueda exacta) : el sistema busca la coincidencia literal de la frase. Si escribes "Collar perlas", solo aparecerán los artículos que tengan exactamente esas dos palabras juntas y en ese orden.
+    * Activado (Búsqueda por palabras) : el sistema descompone la frase. Si escribes "Collar perlas", se mostrarán todos los artículos que contengan la palabra "collar" o la palabra "perlas", independientemente de su posición en el nombre. Esto facilita encontrar productos aunque no se recuerde el nombre exacto o el orden de las palabras.
 
   
 

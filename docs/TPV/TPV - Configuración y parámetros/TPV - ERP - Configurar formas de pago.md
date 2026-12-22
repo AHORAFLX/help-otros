@@ -153,9 +153,13 @@ Sí, por ejemplo, se modifica la forma de pago contado eliminando el tipo de efe
 
 Al configurar una Forma de Pago de Contado (Efectivo), nunca debes asignar una "cuenta puente" o de "domiciliación" como si fuera un cobro con tarjeta o banco.
 
-IMPORTANTE:
+  
 
-Si cobras en efectivo, la cuenta contable debe ser siempre la cuenta de la Caja física.
+    
+    
+    IMPORTANTE:
+    
+    Si cobras en efectivo, la cuenta contable debe ser siempre la cuenta de la Caja física.
 
   
 

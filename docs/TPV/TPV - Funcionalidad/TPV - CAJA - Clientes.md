@@ -2,12 +2,18 @@
 
 ## Menú Clientes
 
-IMPORTANTE:
+  
 
-Para habilitar los procesos de clientes es necesario que se cumplen las siguientes condiciones:
-1- Tener habilitado el parámetro TPV_ALTAMODIFICLIENTESCRED
-2- Tener una apertura de caja en curso.
-3- No existir ningún cierre de caja credo y pendiente de validar.
+  
+
+    
+    
+     IMPORTANTE:
+    
+    Para habilitar los procesos de clientes es necesario que se cumplen las siguientes condiciones:
+    1- Tener habilitado el parámetro TPV_ALTAMODIFICLIENTESCRED
+    2- Tener una apertura de caja en curso.
+    3- No existir ningún cierre de caja credo y pendiente de validar.
 
   
 
@@ -19,7 +25,11 @@ AHORA TPV permite realizar una gestión sencilla de clientes y clientes no habit
 
 Se considera cliente o cliente de crédito a aquel cliente habitual, el cual puede tener una forma de pago contado o de crédito. Los contactos son clientes puntuales que no queremos tener en nuestro listado de clientes habituales, por lo que en el sistema se darán de alta como contactos del cliente genérico asociado a la caja.
 
-En la versión 5.0.0.28 se incluye la posibilidad de crear contactos para cualquier cliente, no sólo para el cliente asociado a la caja.
+  
+
+    
+    
+    En la versión 5.0.0.28 se incluye la posibilidad de crear contactos para cualquier cliente, no sólo para el cliente asociado a la caja.
 
   
 

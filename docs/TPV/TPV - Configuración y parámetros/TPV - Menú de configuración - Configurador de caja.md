@@ -28,7 +28,7 @@ Al pulsar sobre esta opción de menú, se abre la ventana del "Configurador de c
 
 3 - Pie: Se encuentran de forma fija los campos de tipo check que permiten activar o desactivar el cambio de usuario. 
 
-Checks: Modificar empleado, empleado asociado a login: son utilizados para realizar el cambio rápido de empleado. Consulta el artículo [ _TPV - Multiusuario_](../TPV%20-%20Inicio%20de%20sesión%20y%20preparar%20entorno%20de%20trabajo/TPV%20-%20Multiusuario.md) para ampliar información.
+Checks: Modificar empleado, empleado asociado a login: son utilizados para realizar el cambio rápido de empleado. Consulta el artículo [ _TPV - Multiusuario_](../TPV%20-%20Inicio%20de%20sesión%20y%20preparar%20entorno%20de%20trabajo/TPV%20-%20Multiusuario.md) __ para ampliar información.
 
 En la parte inferior central inferior, se ubican los botones "Guardar" y "Cancelar". 
 
@@ -68,8 +68,12 @@ A continuación en la pestaña "Series" , se pueden modificar cada una de las se
 
 ![](../../docs_assets/images/cCQSNFZ3a1rW3ZtKFHMbMoPmiVV5QK8rnA.png)
 
-IMPORTANTE:
-Los combos tienen filtros de series por delegación de la caja. Si no aparece ninguna serie en esta pantalla será porque no hay ninguna serie definida para la delegación asociada a la caja.
+  
+
+    
+    
+    IMPORTANTE:
+    Los combos tienen filtros de series por delegación de la caja. Si no aparece ninguna serie en esta pantalla será porque no hay ninguna serie definida para la delegación asociada a la caja.
 
   
 

@@ -18,10 +18,12 @@ Antes de comenzar con el personalizador, crearemos la vista en la base de datos.
   
 
     
+    
+    -- Crea la vista con las necesidades del cliente
 
 ```sql
--- Crea la vista con las necesidades del cliente
 CREATE VIEW [dbo].[vpers_Clientes_Efectos_Pdtes] AS
+```
 
       select sum(pendienteeuros) as Saldo, idcliente from VClientes_Efectos_Pdtes group by idcliente
     
@@ -33,8 +35,8 @@ CREATE VIEW [dbo].[vpers_Clientes_Efectos_Pdtes] AS
     
     GO
 
-```
   
+
 En nuestro caso, queremos un botón en el formulario que ponga 'Continuar' para seguir con el ticket de venta, por lo que vamos a prepararlo antes que el modelo, así, cuando editemos el modelo, lo haremos sin interrupciones. Para ello necesitaremos un subproceso, un proceso y un menú, por ese orden
 
   
@@ -136,11 +138,14 @@ Una vez tenemos el modelo creado, tenemos que personalizar el proceso que querem
   
 
 Antes de continuar con el personalizador, vamos a volver a la base de datos para crear la función que determinará si se va a mostrar o no el modelo que hemos creado.
-   
 
-```sql    
--- Crea la función que determinará si se muestra o no la ventana de saldo pendiente
+  
 
+    
+    
+    -- Crea la función que determinará si se muestra o no la ventana de saldo pendiente
+
+```sql
 CREATE FUNCTION [dbo].[persfunTPV_DameSaldo] (@IdCliente varchar(15))
     RETURNS @Resultado TABLE (Resultado varchar(50))
     AS BEGIN

@@ -10,6 +10,8 @@ La 'Gestión de cobros ' permite cobrar los efectos pendientes de cobro de nuest
 
 ![](../../docs_assets/images/gFl5hGxN6Gs7w-ILX_9Rce2t75x1cdJg6A.png)
 
+ *
+
   
 
 Para ello, nos dirigiremos al menú de la aplicación -> pestaña “CAJA ” y seleccionar la opción “Gestión de cobros ”.
@@ -77,3 +79,5 @@ En cualquier otro caso se pueden cobrar tantos efectos agrupados, parcial o tota
   
 
 IMPORTANTE : El parámetro que limita los cobros en efectivo/contado se encuentra limitado a un importe máximo de 400 € según legislación vigente.
+
+ *

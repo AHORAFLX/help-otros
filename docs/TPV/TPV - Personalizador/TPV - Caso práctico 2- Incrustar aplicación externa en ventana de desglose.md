@@ -8,9 +8,7 @@ En primer lugar entramos en el menú superior derecha del personalizador y selec
 
   
 
-Una vez dentro, pulsamos sobre el desplegable de selección de modelos y clickamos sobre Entorno - > Layout principal estándar -> layout principal estándar.
-
-![](../../docs_assets/images/x3mmVEefjJ4oDDpeDo9xHpw_zTbBotHnYQ.png)  
+Una vez dentro, pulsamos sobre el desplegable de selección de modelos y clickamos sobre Entorno - > Layout principal estándar -> layout principal estándar.![](../../docs_assets/images/x3mmVEefjJ4oDDpeDo9xHpw_zTbBotHnYQ.png)  
 
   
 
@@ -18,15 +16,11 @@ Una vez seleccionado el layout debemos cambiar la distribución de la sección p
 
   
 
-Para ello seleccionamos la sección Panel central dentro de Esquema de modelo:
-
-![](../../docs_assets/images/v7w-PolqzdxijwClsniQAm-XEDovYKWkyw.png)  
+Para ello seleccionamos la sección Panel central dentro de Esquema de modelo:![](../../docs_assets/images/v7w-PolqzdxijwClsniQAm-XEDovYKWkyw.png)  
 
   
 
-Y abrimos el desplegableDiseño - > Distribución y cambiamos la visualización a Flexible
-
-![](../../docs_assets/images/Rr-T-DptTHOBzd3Mup02aiBh0XWA1QPydQ.png)
+Y abrimos el desplegableDiseño - > Distribución y cambiamos la visualización a Flexible![](../../docs_assets/images/Rr-T-DptTHOBzd3Mup02aiBh0XWA1QPydQ.png)
 
   
 

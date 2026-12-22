@@ -17,3 +17,7 @@ El comportamiento de la TPV al cobrar un ticket como factura (no factura simplif
   
 
 Para solucionar esta incidencia es necesario modificar, manualmente, el procedimiento almacenado TPV_Genera_Factura_DesdeTicket_Personalizado , cambiando la línea de devolución "Return -2" por un "Return -1". De esta forma se ejecutará el procedimiento estándar de nuevo.
+
+  
+
+El caso que aquí se describe se encuentra desde su localización en los foros, en la sección de errores reconocidos y se puede consultar también aquí: <https://ahora.freshdesk.com/es/support/discussions/topics/44001010008>

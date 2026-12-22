@@ -54,6 +54,8 @@ Desde la versión 4.4.2200.26 se incluye un nuevo campo de búsqueda por código
 
 Desde la versión 4.4.2300.24, se pueden insertar de manera rápida códigos de barras añadiendo, antes del código la cantidad y el signo *. Por ejemplo, 5*111000000010 añade 5 artículos del código de barras 111000000010.
 
+ *
+
   
 
 ### Cambio de cliente
@@ -174,6 +176,8 @@ Una vez elegido el artículo, podemos modificar la descripción, la cantidad, el
  * DATO:
 
 Por defecto, este parámetro en la base de datos vacía, está desactivado y en la Base de datos con datos de "Demo" se encuentra activado. 
+
+ *
 
   
 

@@ -10,9 +10,7 @@ Para acceder al componente de origen de datos, se abre el personalizador y se cr
 
   
 
-Al crear un modelo nuevo, dentro de la secciónDatos del modelo encontramos el componente con un botón + para añadir un nuevo origen de datos. 
-
-![](../../docs_assets/images/YObh_JfIiIzKRUQL6cZRZhhgxFjoAoOoyw.png)
+Al crear un modelo nuevo, dentro de la secciónDatos del modelo encontramos el componente con un botón + para añadir un nuevo origen de datos. ![](../../docs_assets/images/YObh_JfIiIzKRUQL6cZRZhhgxFjoAoOoyw.png)
 
   
 

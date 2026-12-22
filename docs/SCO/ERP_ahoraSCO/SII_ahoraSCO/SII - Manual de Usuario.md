@@ -2,6 +2,7 @@
 
 ## Introducción
 
+ *
 
 El objetivo principal de este documento es el de servir de guía para rápida para utilizar la versión SII AHORA 1.1 para AHORA ERP.
 
@@ -15,6 +16,7 @@ Este nuevo diseño lleva consigo importantes cambios a nivel de usuario, ya que 
 
 ## Gestión de Objetos
 
+ *
 
 En este apartado se explica como funciona el nuevo circuito para la gestión de facturas de clientes y proveedor. La primera para es común a ambas: se crea la factura en el ERP y en el momento que se actualiza, se añade al registro que corresponda. Si se decide desactualizar la factura, esta se borrará del registro y se realiza alguna modificación que afecte a algunos de los datos a informar en el SII, también se actualizará el registro.
 
@@ -79,7 +81,8 @@ Desde la pantalla comentada, podremos modificar cualquiera de los campos en caso
 
 ### Tipo de facturas
 
-
+ _  
+_
 
 #### _Factura recibida DUA_
 
@@ -145,6 +148,9 @@ Dato
   * Factura recibida desde pedido o de acreedor, con un proveedor de tipo intracomunitario.
   * Genera una factura con el Tipo Factura 'F1' y la clave de régimen '09'. No tiene que aparecer marcar el check de Inversión Sujeto.
 
+_  
+_
+
 #### _Factura recibida nacional con inversión sujeto pasivo_
 
 ![](../../../docs_assets/images/NmECJn2eEpYh_mxG9ubhQEdIB5mVXA5nRA.png)![](../../../docs_assets/images/ROhoRcdmKFBbfSzAw7gxF5j607s_p4xV9A.png)
@@ -156,7 +162,8 @@ Dato
   * Factura recibida desde pedido o de acreedor, con un proveedor de tipo nacional con el check marcado de Sujeto pasivo.
   * Genera una factura con el Tipo factura 'F1' y con la Clave de Régimen '01' y con el check marcado de Inversión Sujeto.
 
-####
+#### _  
+_
 
 #### _Factura recibida pedido nacional_
 
@@ -303,7 +310,8 @@ Dato
   * Factura desde pedido de cliente, con un cliente nacional y el IVA distinto 0%.
   * Genera una factura con Tipo No Exenta 'S1', el tipo de operación 'Entrega' y se informa además la Base Imponible, Tipo Impositivo y Cuota Repercutida
 
-
+ _  
+_
 
 #### _Factura emitida nacional entrega sujeta no exenta sujeto pasivo_
 
@@ -371,6 +379,7 @@ Una vez generado/os, podemos entrar en la pestañaMetálico y subir estos regist
 
 ## Gestión de Envíos
 
+ *
 
 Tal y como ocurre en la gestión de facturas, los envíos se gestionan desde su propia ventana que podemos encontrar en el buscador de Objetos como SII Envíos. Hacemos click con el botón derecho y seleccionamos la opción de Nuevo para que se abra una nueva ventana para crear el envío.
 

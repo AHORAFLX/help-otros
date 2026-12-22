@@ -16,6 +16,7 @@ Entre ambas solo hay una diferencia y es que la primera la asignaremos y validar
 
  * NOTA: Para ampliar información acerca de los tipos de licencia puedes consultar el [siguiente artículo.](QlikView%20-%20Tipos%20de%20licencias%20QlikView.md)
 
+ *
 
 La licencia de QlikView Desktop se solicita a fábrica, a través de formulario que se encuentra en la sección descargas del portal con el ID Descarga 570, una vez descargado y cumplimentado el archivo de la plantilla de solicitud se manda por eMail al correo: ncarrasco@ahora.es
 
@@ -34,3 +35,5 @@ La licencia se cursa desde administración y se envía en un PDF que presenta el
   
 
  * NOTA: Al tratarse de una producto de terceros, se adjunta al artículo el "Acuerdo de licencia de usuario de Qlik®" en formato pdf.
+
+ *

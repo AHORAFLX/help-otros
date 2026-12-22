@@ -26,6 +26,8 @@ IMPORTANTE:
 
 El parámetro modifica el cobro de la TPV Techfun y se ha probado exclusivamente en AHORA TPV. Los procedimientos modificados son estándar, sin embargo, si existe algún procedimiento adicional que genere facturas en la TPV Clásica y no se utilice desde TPV Techfun, al no modificarse no actualizará las facturas al utilizarse en la TPV Clásica. 
 
+ *
+
   
 
 Es decir, si se activa el parámetro se garantiza el correcto funcionamiento en AHORA TPV Techfun y el "posible" funcionamiento correcto en la TPV Clásica (descontinuada) al menos en cobros de venta directa y cierres de caja. Se desaconseja usarlo en la TPV Clásica.

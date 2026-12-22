@@ -5,10 +5,14 @@ Si vas a aplicar descuentos y ofertas a clientes para fidelizarlos, el sistema d
   
 ![](../../docs_assets/images/AA4d7xd0Dyj8mdhpf1ZEWtgN6vWlvVNwJg.png)
 
+  
 
+  
 
-NOTA
-Si quieres activar esta funcionalidad y tienes permisos de administrador, consulta el artículo [TPV - Parámetros - Fidelización de Clientes](../TPV%20-%20Configuración%20y%20parámetros/TPV%20-%20Parámetros%20-%20Fidelización%20de%20Clientes.md)
+    
+    
+    NOTA
+    Si quieres activar esta funcionalidad y tienes permisos de administrador, consulta el artículo [TPV - Parámetros - Fidelización de Clientes](../TPV%20-%20Configuración%20y%20parámetros/TPV%20-%20Parámetros%20-%20Fidelización%20de%20Clientes.md)
 
   
 
@@ -34,6 +38,9 @@ Para aplicar el código de fidelización en la venta, se realiza un ticket y se 
 
 ![](../../docs_assets/images/LEjSaa42EGOPGULvOjg6jPuIaCAmLEvYPA.png)
 
+  
 
-NOTA :
-También se permite modificar el código de fidelización al recuperar y cambiar la forma de pago del mismo.
+    
+    
+    NOTA :
+    También se permite modificar el código de fidelización al recuperar y cambiar la forma de pago del mismo.

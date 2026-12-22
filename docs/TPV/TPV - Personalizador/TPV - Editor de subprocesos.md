@@ -160,7 +160,7 @@ Se establece las funciones que se ejecutarán antes o después de que se ejecute
 
 A continuación, se detallan las posibles funciones que se muestran al usar el icono de filtro del selector.
 
-  * confirmar : muestra un mensaje de confirmación con el texto indicado.
+  * _confirmar : muestra un mensaje de confirmación con el texto indicado.
     * Texto: mensaje que se mostrará en la ventana de confirmación.
     * Tipo: tipo de mensaje que saldrá
       * 1: Respuestas: Sí/No
@@ -234,9 +234,7 @@ Para saber mas acerca de los orígenes de datos consulta el siguiente artículo.
 
   
 
-### Parámetros
-
-Los parámetros que requiere el subproceso también se establecen desde la zona de edición situada en la parte derecha de la ventana. Los parámetros que se informen aquí van a sustituir a los que se han añadido en el subproceso.
+### ParámetrosLos parámetros que requiere el subproceso también se establecen desde la zona de edición situada en la parte derecha de la ventana. Los parámetros que se informen aquí van a sustituir a los que se han añadido en el subproceso.
 
 ![](../../docs_assets/images/5dY34e3dpl6g02LghsqKj1RKKrwbuLLDhQ.png)
 

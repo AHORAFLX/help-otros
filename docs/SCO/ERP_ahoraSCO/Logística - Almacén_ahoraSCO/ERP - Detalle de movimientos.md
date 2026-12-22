@@ -74,7 +74,7 @@ Como comentamos antes, cuando accedemos al detalle de movimientos de un document
 
 Si el artículo gestiona números de serie o Lotes deberemos de indicar los números de serie asociados a dicho movimiento. 
 
-Para que el reparto sea valido y podamos actualizar el documento. La suma de unidades del detalle ha de cuadrar con el total de la línea.En este artículo podréis ver como más detalle como gestionar números de serie.Articulo
+Para que el reparto sea valido y podamos actualizar el documento. La suma de unidades del detalle ha de cuadrar con el total de la línea.En este artículo podréis ver como más detalle como gestionar números de serie.[Articulo](../Amortizaciones_ahoraSCO/ERP%20-%20Añadir%20artículo%20a%20una%20amortización.md)
 
   
 

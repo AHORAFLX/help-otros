@@ -19,6 +19,12 @@ Extrae el archivo comprimido en un directorio, los controladores están numerado
 
 Una vez instalados los 4 controladores, es posible que el equipo necesite reiniciarse.
 
+ *
+
 La instalación es sencilla y rápida, puedes ver aquí el vídeo “Instalando controladores”.
 
 <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/dL1cSk2L-EM?&amp;wmode=opaque" title="YouTube video player" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+
+ *
+
+Si quieres configurar la tableta de firmas para trabajar por el puerto serie, consulta el artículo [TPV - CONECTIVIDAD - Instalando controladores tableta de firma](TPV%20-%20CONECTIVIDAD%20-%20Instalando%20controladores%20tableta%20de%20firma.md).

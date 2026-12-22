@@ -15,9 +15,12 @@ En este artículo se detalla la configuración y funcionamiento de la integraci�
   * Correspondencias ImaCash-Ahora TPV
   * FAQ
 
+  
 
-IMPORTANTE : 
-En la versión 5.0.0.24 se incluye la licencia de IMACASH como módulo integrado dentro de la gestión de licencias del ERP 5. Cualquier instalación previa a esta versión requiere de una actualización de la licencia para poder seguir trabajando de forma correcta. Consultar a Unidad de Negocio para regularizar la licencia.
+    
+    
+    IMPORTANTE : 
+    En la versión 5.0.0.24 se incluye la licencia de IMACASH como módulo integrado dentro de la gestión de licencias del ERP 5. Cualquier instalación previa a esta versión requiere de una actualización de la licencia para poder seguir trabajando de forma correcta. Consultar a Unidad de Negocio para regularizar la licencia.
 
   
 
@@ -59,8 +62,8 @@ Al pulsar sobre formas de pago se abre una ventana de mantenimiento con dos pest
 
     
     
-IMPORTANTE:
-En caso de querer tener la posibilidad de cobrar en contado, pero sin pasar por ImaCash , será necesario crear un nuevo efecto contado y forma de pago que no tenga el check marcado.
+    IMPORTANTE:
+    En caso de querer tener la posibilidad de cobrar en contado, pero sin pasar por ImaCash , será necesario crear un nuevo efecto contado y forma de pago que no tenga el check marcado.
 
   
 
@@ -98,7 +101,7 @@ En la versión 5.0.0.24 se añade el módulo IMACASH como módulo licenciable de
 
   
 
-Se recomienda consultar el artículo de licenciamiento del ERP [ERP - Licencias AHORA 5](../TPV - Primeros pasos/TPV - Gestión de licencias en AHORA 5.md) para familiarizarse con el proceso de licenciamiento o consultar con la Unidad de Negocio para pedir la inclusión del módulo dentro de la licencia.
+Se recomienda consultar el artículo de licenciamiento del ERP ERP - Licencias AHORA 5 para familiarizarse con el proceso de licenciamiento o consultar con la Unidad de Negocio para pedir la inclusión del módulo dentro de la licencia.
 
   
 

@@ -18,14 +18,18 @@ La forma más rápida de detectar estos errores es ejecutando la consulta asocia
 
 La consulta, a ejecutar manualmente en SSMS, sería la siguiente:
 
+  
 
-```sql    
-SELECT 
+    
+    
+    SELECT 
+```vb
 A.IdArticulo, A.Descrip, A.IdDoc, 0 Precio, I.NombreFichero, dbo.Valor_Parametro('PATHIMAGENES', USER) + '\' + I.NombreFichero as PathImagen, '' as imgData
+```
     FROM vTPV_Cajas_Familias_Asociadas F 
     INNER JOIN Articulos A ON A.IdFamilia = F.IdFamilia
     LEFT JOIN vImagenes_Articulos I on A.IdDoc = I.IdDocObjeto and I.Principal = 1  
+```vb
 FOR XML PATH('R'), ROOT('Articulos')
 ```
-
 Una vez detectados estos errores, será necesario eliminarlos o cambiarlos por símbolos equivalentes y que sí estén permitidos, o por caracteres en blanco.

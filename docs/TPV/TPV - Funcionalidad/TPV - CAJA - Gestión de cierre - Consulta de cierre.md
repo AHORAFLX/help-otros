@@ -65,6 +65,8 @@ A continuación se encuentra la sección Detalles, donde se visualizan en primer
 
  * IMPORTANTE: Esta tabla representa únicamente las ventas y abonos de facturas, no incluye cobro de efectos ni operaciones de ingreso o salida de caja.
 
+ *
+
 ![](../../docs_assets/images/Qylg0x_DJ7EtFFBn7Zh214S339BOpVosMw.png)
 
   
@@ -92,6 +94,8 @@ En siguiente lugar, después de las ventas se pueden consultar la operaciones de
 ![](../../docs_assets/images/4b_h-rQJ1Z9aEJKbFk5ppednz8qItBQxHQ.png)
 
  * IMPORTANTE: Representa cualquier operación en caja clasificada por tipo de movimiento realizado (abonos, cobros de facturas, cobros de efectos, movimientos de entrada y movimientos de salida)
+
+ *
 
 Si se desea ver el detalle de las operaciones se puede puede visualizar utilizando el menú contextual, que aparece pulsando el botón derecho del ratón y seleccionar la opción Detalle operaciones de caja. 
 
@@ -125,6 +129,8 @@ El campo Diferencia refleja el importe resultante de la resta delTotal entradas 
 
 ![](../../docs_assets/images/OU1AD1lUI9hlDbj6W_Sc9zmtedpii1FkKQ.png)
 
+ *
+
 Esta consulta se puede realizar sobre un cierre ya pasado desde el buscador de cierres -> Menú contextual -> Opción Consulta de cierre.
 
   
@@ -157,6 +163,8 @@ En caso de no reinstalar el servicio la impresión dará un error de tipo Error 
 
 Al ser impresión de Crystal Reports, ambos errores se podrán visualizar en el visor "Estado de Impresión " que se puede consultar desde el menú de configuración de la TPV.
 
+ *
+
 En caso de tener tanto el listado como el nuevo servicio, el nuevo botón dentro de la consulta del cierre imprimirá un report con la misma información y similar formato.
 
   
@@ -170,6 +178,8 @@ En caso de tener tanto el listado como el nuevo servicio, el nuevo botón dentro
 Aunque el nuevo informe está asociado al objeto de Cierre de Caja y aparecerá en el menú de impresión del buscador de cierres de caja, la funcionalidad de este nuevo informe es incompatible con la impresión estándar de forma que dará error. 
 
 Es decir, este nuevo report SOLO ES UTILIZABLE DESDE EL BOTÓN DE LA CONSULTA DE CIERRE.
+
+ *
 
   
 

@@ -16,6 +16,8 @@ A estos listados, por considerarlos descontinuados, ni se les aplica los cambios
 
 Esta configuración no se ha modificado para presentar los HTML directamente debido a que las antiguas TPV utilizan este configurador y se provocaría fallos en clientes con instalaciones antiguas.
 
+ *
+
   
 
 El formato TXT de la factura simplificada, que viene por defecto en la configuración estándar, tiene el siguiente aspecto.
@@ -39,7 +41,6 @@ SELECT * FROM CEESI_Informes
     SELECT * FROM CEESI_Informes_Tipos
     
     SELECT * FROM CEESI_Informes_Tipos_SubTipos
-```
 
 Los TXT que se pueden utilizar en la TPV vieja y AHORA TPV son
 
@@ -64,6 +65,7 @@ IdInforme Descrip
 39 Cajas Movimientos de E/S Txt
 
 41 Albaran TXT
+```
 
 Estos informes de tipo TXT se pueden modificar de forma personalizada , para ello se deben analizar las funciones de tipo table que los generan de forma dinámica y modificar mediante programación.
 
@@ -76,3 +78,5 @@ Estos informes de tipo TXT se pueden modificar de forma personalizada , para ell
  * NOTA:
 
 Dada la complejidad de estas modificaciones, y según se cita en [otros artículos](TPV%20-%20Listados-%20tickets%20y%20otros%20documentos.md) , desde fábrica se recomienda utilizar los documentos en formato HTML editables a través del [configurador de documentos.](TPV%20-%20Configurar%20Documentos.md)
+
+ *

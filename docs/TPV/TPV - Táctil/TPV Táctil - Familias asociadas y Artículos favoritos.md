@@ -6,7 +6,9 @@ La visualización de "familias" y "artículos favoritos" permite al usuario tene
 
 Estos artículos"favoritos" pueden estar asociados a diferentes familias y no tener ninguna relación entre ellos. 
 
- * NOTA: No es necesario cargar todas las familias ni artículos de la base de datos, desde AHORA ERP puede asociar las familias que quiere visualizar, así como el grupo de artículos favoritos.
+ * NOTA: No es necesario cargar todas las familias ni artículos de la base de datos, desde AHORA ERP puede asociar las familias que quiere visualizar, así como el grupo de artículos favoritos. Consulte [el siguiente artículo](TPV%20Táctil%20-%20Familias%20asociadas%20y%20Artículos%20favoritos.md) para ver cómo configurar esta funcionalidad.
+
+ *
 
   
 
@@ -19,3 +21,5 @@ Para poder visualizar los artículos favoritos, en la pantalla de visualización
   
 
  * NOTA: El criterio de clasificación de estos "artículos favoritos", se definirá durante la implantación de AHORA TPV. En caso de querer modificar la selección de familias o artículos definidos, será necesario utilizar AHORA ERP y realizarlo desde el objeto Caja. 
+
+ *

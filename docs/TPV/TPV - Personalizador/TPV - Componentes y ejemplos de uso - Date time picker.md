@@ -50,6 +50,8 @@ Y el input se ha convertido en un Date time picker.
 
 En el proceso de alta de cliente se deberá personalizar este campo a utilizar para que grabe la fecha de alta en la Base de datos.
 
+ *
+
 En el campo valor se añade el nombre precedido de una @ tal cual se ha nombrado en la Base de datos. A partir de la versión 4.4.2400.52 , se cambia el uso de @nombre a {{nombre}}.
 
   

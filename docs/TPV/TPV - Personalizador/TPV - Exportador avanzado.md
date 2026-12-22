@@ -34,6 +34,8 @@ De esta forma se garantiza tanto la posibilidad de llevarse el menú y el proces
 
 Es importante tener en cuenta que la exportación de las personalizaciones sólo se aplican a los elementos de la TPV mostrados en el propio exportador. Cualquier objeto de la base de datos necesario para el correcto funcionamiento (tablas, procedimientos almacenados, vistas, funciones) así como la inclusión de los procedimientos almacenados en API_EXEC , tendrán que trasladarse manualmente. De no hacerlo, en la TPV aparecerán los objetos personalizados (botones, grids, etc) pero al pulsarlo fallarán por no existir los objetos.
 
+ *
+
   
 
 Una vez realizada la selección de los elementos a exportar, se llegará a la pantalla de Finalización donde se muestra un pequeño resumen de los objetos que se van a incluir, además de posibilitar la selección de exportar sólo los objetos que están como activos. De esta forma, aunque en el proceso de selección se hayan incluido personalizados desactivados, en este punto se puede decidir sólo pasar los activos. Esto es útil, por ejemplo, si tenemos varias personalizaciones de un estándar pero sólo queremos exportar el activo.

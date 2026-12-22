@@ -1,6 +1,6 @@
 # TPV - Alcance funcional
 
-AHORA TPV es nuestra solución de punto de venta. Con un diseño funcional e intuitivo, AHORA TPV está orientada a dar soporte desde un terminal punto de venta a los procesos de compras, cobros, ventas, logística, … complementando los procesos de AHORA ERP.
+AHORA TPV __ es nuestra solución de punto de venta. Con un diseño funcional e intuitivo, AHORA TPV está orientada a dar soporte desde un terminal punto de venta a los procesos de compras, cobros, ventas, logística, … complementando los procesos de AHORA ERP.
 
 Un producto creado bajo el paraguas de la colaboración, la experiencia, la evolución tecnológica y la orientación clara a mejorar la gestión de las ventas y la experiencia de los usuarios. 
 

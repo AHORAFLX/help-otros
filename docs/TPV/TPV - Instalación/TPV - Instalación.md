@@ -4,7 +4,7 @@ La aplicación AHORA TPV presenta un cambio tecnológico en la forma de instalar
 
   
 
-Su instalación es un proceso sencillo, realizado a través del Asistente de instalación [AHORA Install](https://ayuda.ahora.es/erp/2026.03/Herramientas%20de%20instalaci%C3%B3n/AHORA%20Install/AHORA%20Install%204.4.2400%20-%20Instalaci%C3%B3n/?h=ahora+install+4.4.2400+instalaci%C3%B3n). Desde el asistente, accederá a la guía de instalación de AHORA TPV , entre otros productos.
+Su instalación es un proceso sencillo, realizado a través del Asistente de instalación [AHORA Install](http://documentacion.ahora.es/pages/viewpage.action?pageId=6357556)[.](http://Documentacion.ahora.es/display/AI/AHORA+Install) Desde el asistente, accederá a la guía de instalación de AHORA TPV , entre otros productos.
 
   
 

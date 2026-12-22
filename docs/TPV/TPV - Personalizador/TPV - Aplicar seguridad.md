@@ -38,10 +38,10 @@ Para personalizar los usuarios que pueden ejecutar un proceso concreto, se debe 
 ```sql
 SELECT @oXML ='<Resultado><Respuesta><Estado>ok</Estado></Respuesta><data></data><view /></Resultado>'
 
-```
   
 
 A partir de la versión 4.4.2400.100 , la forma de aplicar la seguridad en los procesos ha cambiado:
+```
 
 Los procesos con seguridad, ahora no solo utilizan al usuario introducido como validación, sino que ejecutan el proceso por completo, como en el proceso de creación de ticket, que crearía el ticket con el usuario que ha validado la acción, no con el original.
 

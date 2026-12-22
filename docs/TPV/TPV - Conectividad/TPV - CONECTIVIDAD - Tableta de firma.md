@@ -19,6 +19,8 @@ Este dispositivo se utiliza en AHORA TPV , para firmar albaranes de crédito, la
 
 El listado debe estar asignado al objeto Albarán en la configuración de la caja. Si quieres ampliar información, consulta este artículo.
 
+ *
+
   
 
 La tableta de firma permite capturar datos biométricos avanzados para una verificación más exacta.
@@ -67,7 +69,9 @@ En este vídeo se muestra como se firma un albarán de crédito en AHORA TPV med
 
  * NOTA:
 
-Consulta el siguiente artículo para conocer el proceso de generación de un albarán de crédito.
+Consulta el siguiente [artículo](../TPV%20-%20Funcionalidad/TPV%20-%20VENTAS%20-%20Generar%20albarán%20de%20crédito.md) para conocer el proceso de generación de un albarán de crédito.
+
+ *
 
 ### Personalizaciones
 
@@ -107,6 +111,8 @@ Esta condición la añadimos, en este ejemplo, porque el botón de guardado, don
 
 En este caso, clonamos el subproceso ya que, como el subproceso de 'Ventana de firma digital' es genérico, como tendremos que modificarlo, para asegurarnos de que no vayamos a interferir con su funcionamiento estándar u otras personalizaciones.
 
+ *
+
   
 
 Después, añadiremos el subproceso que acabamos de clonar al proceso estándar de guardado del cliente, y guardamos:
@@ -120,6 +126,8 @@ Después, añadiremos el subproceso que acabamos de clonar al proceso estándar 
  * NOTA:
 
 La ventana de petición de firma no obliga a firmar, las validaciones deberán realizarse o por procedimiento almacenado o con condiciones en los subprocesos.
+
+ *
 
 Una vez personalizado, tras intentar guardar el cliente, y haber firmado, la ventana nos pasará los datos de la firma, pero para poder guardarlos necesitaremos un procedimiento almacenado de guardado personalizado.
 

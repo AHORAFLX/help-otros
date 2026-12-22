@@ -233,6 +233,8 @@ El refresco del ticket solo será necesario en caso de querer mostrar las observ
 
   
 
+ *
+
 Incluimos el proceso en un menú:
 
   

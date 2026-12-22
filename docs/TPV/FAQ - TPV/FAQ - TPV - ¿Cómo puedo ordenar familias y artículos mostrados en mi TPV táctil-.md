@@ -12,6 +12,7 @@ Existe la posibilidad de personalizar la GRID desde el personalizador, mediante 
 
 Consulta [en este artículo](../TPV%20-%20Personalizador/TPV%20-%20Editor%20de%20grids.md) la información. 
 
+ *
 
 Ya que SQL Server sobrescribe el ORDER BY de las vistas para ejecutarse de forma más eficiente, hay que utilizar un ORDER BY con offset, disponible desde la versión de SQL Server 2012.
 
@@ -23,11 +24,14 @@ Una vez creada la vista, hay que cambiar el campo SQL de la colección TPV_Artic
 
     
     
-```sql
+```vb
 IF EXISTS(SELECT 1 FROM sys.views WHERE OBJECT_ID = OBJECT_ID('vPERS_TPV_Articulos_Familias'))
+```
       DROP VIEW vPERS_TPV_Articulos_Familias
     GO
+    
 
+```sql
 CREATE VIEW [dbo].[vPERS_TPV_Articulos_Familias]
     AS
     -- =============================================
@@ -92,10 +96,14 @@ A continuación, se muestra un ejemplo para mostrar las familias por orden desce
 
     
     
-```sql
+```vb
 IF EXISTS (SELECT 1 FROM sys.Objects WHERE Object_id = OBJECT_ID('pTPV_Articulos_Familias_Personalizado'))
+```
       DROP PROCEDURE [dbo].[pTPV_Articulos_Familias_Personalizado]
     GO
+    
+
+```sql
 CREATE PROCEDURE [dbo].[pTPV_Articulos_Familias_Personalizado]
       @IdCaja INT, 
       @oXML XML OUTPUT

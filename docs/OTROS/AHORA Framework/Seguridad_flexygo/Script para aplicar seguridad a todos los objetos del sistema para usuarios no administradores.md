@@ -2,9 +2,13 @@
 
 Pasamos el script en la base de datos de configuración para que ningún usuario pueda acceder a los objetos del sistema
 
-```sql
---Capar objetos del sistema para todos los grupos del Framework excepto para administradores. Solo visualización.
+  
 
+    
+    
+    --Capar objetos del sistema para todos los grupos del Framework excepto para administradores. Solo visualización.
+
+```sql
 insert into Seguridad_Objetos_Grupos (Objeto,Grupo,Editar,Borrar,Insertar,Ver,Imprimir)
     select o.Objeto, RoleName,0,0,0,1,1
     from objetos o

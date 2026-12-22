@@ -20,4 +20,4 @@ En los artículos con el prefijo "TPV - Menú Ventas", encontrarás la funcional
   * [Pedidos](TPV%20-%20VENTAS%20-%20Pedidos.md)
   * [Asociar Anticipos](TPV%20-%20VENTAS%20-%20Asociar%20Anticipos.md) (opción disponible sólo si hay un ticket abierto)
   * [Convertir en factura](TPV%20-%20VENTAS%20-%20Convertir%20en%20Factura.md) (opción que convierte una factura simplificada en una factura normal).
-  * Gestión de albaranes  (opción disponible sólo si hay un ticket abierto con un cliente de crédito seleccionado)
+  * [Gestión de albaranes ](TPV%20-%20VENTAS%20-%20Gestión%20de%20Albaranes.md) (opción disponible sólo si hay un ticket abierto con un cliente de crédito seleccionado)

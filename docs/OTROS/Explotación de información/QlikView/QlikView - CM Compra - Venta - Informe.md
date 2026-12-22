@@ -19,3 +19,5 @@ En caso de realizar la selección, la tabla se muestra en blanco, indicándonos 
   
 
  * NOTA: Los campos utilizados como dimensión se pueden personalizar bajo demanda del usuario. Si tienes dudas de cómo realizarlo, puedes consultar con fábrica a través de una consulta técnica.
+
+ *

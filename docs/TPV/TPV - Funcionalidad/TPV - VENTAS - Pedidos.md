@@ -66,6 +66,8 @@ Seleccionaremos el pedido haciendo doble clic sobre la linea o marcando el campo
 
  * NOTA: En la versión 4.4.2300 H16, se añade el parámetro TPV_PERMITIR_PEDIDOS_ERP, que permite decidir si se quiere trabajar con los pedidos creados desde el ERP y desde la TPV en ambas aplicaciones. Para poder cargar el pedido desde el TPV, todas las líneas del pedido del ERP deben tener el mismo almacén que la caja.
 
+ *
+
   
 
 Para cobrar, haga clic sobre el icono de la impresora de ticket o de imprimir factura, según se requiera. Ambos se encuentran en la cabecera principal (marcados en naranja).

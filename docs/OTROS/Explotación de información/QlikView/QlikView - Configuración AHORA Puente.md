@@ -2,11 +2,13 @@
 
 En la parte superior derecha se encuentra un botón que nos abrirá los asientos que hayamos seleccionado en una pantalla del ERP, desde la que podremos acceder al documento asociado. 
 
+ *
 
 NOTA:
 
 Esta funcionalidad se configura bajo petición normalmente ya que no es posible que un usuario lo pueda configurar. 
 
+ *
 
   
 
@@ -41,7 +43,8 @@ msgbox "Debe Permitir acceso al Sistema en el Script de Módulo, pulse CTRL+SHIF
 exit sub
 end if
 ' msgbox "Intentando Puente"
-
+```
+```vb
 Set lAhora = CreateObject("AhoraPuente.Puente")
       
        'msgbox "Puente Ok"
@@ -51,7 +54,9 @@ Set lAhora = CreateObject("AhoraPuente.Puente")
     
       
       if lgCn Is Nothing Then
-      
+```
+
+```vb
 msgbox "Abra Ahora ERP con su usuario e inténtelo de nuevo",16,"ERROR CONEXIÓN AHORA ERP"
 exit sub
 End If
@@ -67,7 +72,8 @@ lgCn.ConectaEmpresa 0,0,0,lEmpresaEntero
 ' ltest = "2404,2412"
 '
 'msgbox test
-
+```
+```vb
 Set lFrm = lgCn.ahoraproceso("ObjFormConta_Apuntes",False)
         lFrm.carga_extracto CLng(lEjercicio), 0, Nothing, cstr(lAsientos), True
       

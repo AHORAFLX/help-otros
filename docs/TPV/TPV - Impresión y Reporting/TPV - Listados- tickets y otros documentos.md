@@ -16,11 +16,14 @@ Originalmente, el ticket y resto de listados, se encuentran diseñados en format
 
 Desde la versión 4.4.2400.24 se incluye un nuevo formato de ticket llamado "Documentos" que se puede utilizar con el resto de informes. Puedes consultar la información relativa a los Documentos en el [siguiente enlace.](TPV%20-%20Configurar%20Documentos.md)
 
+  
 
-IMPORTANTE:
-En versiones anteriores a la 4.4.2400.24 , desde fabrica se recomienda utilizar el formato HTML, editable a través del configurador de documentos.
-
-En el siguiente [artículo](TPV%20-%20Configurador%20de%20documentos%20HTML.md) , se explica como configurar el objeto caja para imprimir los listados en formato HTML. Si se desea también se puede utilizar la aplicación Crystal Reports para personalizar un documento, añadiendo el listado al objeto para que este se pueda imprimir.
+    
+    
+    IMPORTANTE:
+    En versiones anteriores a la 4.4.2400.24 , desde fabrica se recomienda utilizar el formato HTML, editable a través del configurador de documentos.
+    
+    En el siguiente [artículo](TPV%20-%20Configurador%20de%20documentos%20HTML.md) , se explica como configurar el objeto caja para imprimir los listados en formato HTML. Si se desea también se puede utilizar la aplicación Crystal Reports para personalizar un documento, añadiendo el listado al objeto para que este se pueda imprimir.
 
   
 

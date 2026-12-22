@@ -6,8 +6,12 @@ Desde la versión v.4.4.2300.36 es posible conectar AHORA TPV desde una balanza 
 
 La descarga de la dependencia la puedes encontrar en la sección de descargas del [portal de canal](https://sc.ahora.es/Index#eyJuYXZpZ2F0ZUZ1biI6Im9wZW5wYWdlbmFtZSIsInRhcmdldGlkIjoiY3VycmVudCIsIm9iamVjdG5hbWUiOiJQQ19Eb3dubG9hZHMiLCJwYWdlbmFtZSI6IlBDX0Rvd25sb2FkcyIsInBhZ2V0eXBlaWQiOiJsaXN0In0=), con el Nº de descarga 2128.
 
-IMPORTANTE:
-Desde la versión 5.0.0.24 es necesario descargar y cambiar el módulo chrome-win del portal de descargas. En esta versión se actualizó componentes internos a versiones nuevas, entre ellos chrome-win. 
+  
+
+    
+    
+    IMPORTANTE:
+    Desde la versión 5.0.0.24 es necesario descargar y cambiar el módulo chrome-win del portal de descargas. En esta versión se actualizó componentes internos a versiones nuevas, entre ellos chrome-win. 
 
   
 
@@ -39,5 +43,9 @@ Selecciona la impresora TPV - Balanza que aparece en el desplegable y guarda los
 
 Por último, configura tu balanza para conectar AHORA TPV y empezar a trabajar.
 
-NOTA:
-Si quieres saber mas acerca de como conectar este dispositivo, consulta el artículo [TPV - CONECTIVIDAD - Balanzas](TPV%20-%20CONECTIVIDAD%20-%20Balanzas.md).
+  
+
+    
+    
+    NOTA:
+    Si quieres saber mas acerca de como conectar este dispositivo, consulta el artículo [TPV - CONECTIVIDAD - Balanzas](TPV%20-%20CONECTIVIDAD%20-%20Balanzas.md).

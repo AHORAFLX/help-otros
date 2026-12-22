@@ -37,7 +37,7 @@ El funcionamiento de cada una de ellas y del resto de funcionalidades, lo detall
 
 ## Iniciar sesión
 
-Tras la configuración realizada en los pasos anteriores, ya podremos Iniciar sesión en AHORA TPV, continuaremos activando una serie de parámetros para adaptar la TPV a la forma de trabajo y mejorar la experiencia de usuario, [pulse aquí para acceder a la documentación](./TPV%20-%20Entorno%20modo%20clásico.md) si todavía nos los ha configurado.
+Tras la configuración realizada en los pasos anteriores, ya podremos Iniciar sesión en AHORA TPV, continuaremos activando una serie de parámetros para adaptar la TPV a la forma de trabajo y mejorar la experiencia de usuario, [pulse aquí para acceder a la documentación](https://ayuda.ahora.es/{{producto}}/154000298299) si todavía nos los ha configurado.
 
   
 
@@ -54,6 +54,8 @@ El usuario y contraseña habrán sido facilitados previamente por el administrad
   * Usuario : Ahora
   * Contraseña : actualmente se accede sin contraseña con el fin de que cada usuario elija la suya. Es recomendable que haya una contraseña establecida. Este proceso lo debe realizar un usuario con permisos de administración a través de la gestión de usuarios de AHORA ERP. Si se pulsa en el icono del ojo que está a la derecha del campo Contraseña, desaparecerá la máscara de ésta, mostrando los caracteres escritos.
     * En caso de ya existir el usuario Ahora, será la contraseña que actualmente se tenga establecida.
+
+ *
 
   
 Después de cumplimentar los datos de acceso, pulsaremos el botón iniciar sesión.

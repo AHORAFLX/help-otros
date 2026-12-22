@@ -25,3 +25,5 @@ A continuación, abre la carpeta TPV y encontrarás un archivo de tipo zip, debe
   
 
  * NOTA: Si lo haces en el mismo servidor, debes asegurarte que ahora install de 64 ha sido desinstalado.
+
+ *

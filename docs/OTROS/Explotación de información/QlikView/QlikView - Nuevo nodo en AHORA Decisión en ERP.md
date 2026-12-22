@@ -4,9 +4,11 @@ Para poder ejecutar los cuadros de mando de AHORA DECISIÓN desde el ERP, lo que
 
   
 
+ *
 
 IMPORTANTE: Es necesario disponer del programa QlikView con la licencia aplicada. Es su versión trial no garantizamos el funcionamiento de los mismos.
 
+ *
 
   
 
@@ -68,8 +70,11 @@ La expresión que hay que poner en cada uno de ellos es:
     
 ```vb
 Sub Main()
-frmAux.Descargar 'ATENCIÓN: DEBE ESTAR SIEMPRE QUE NO SE MUESTRE EL FORMULARIO.
+frmAux.Descargar 'ATENCIÓN: DEBE ESTAR SIEMPRE QUE NO SE
+```
+    MUESTRE EL FORMULARIO.
 
+```vb
 Set lObjDocumento = gcn.Obj.DameObjeto ("Docs", "WHERE Id = 51")
     If Not lObjDocumento Is Nothing Then
     lObjDocumento.Objeto.Edita
@@ -77,7 +82,7 @@ Set lObjDocumento = gcn.Obj.DameObjeto ("Docs", "WHERE Id = 51")
     End Sub
 ```
 
-Ese id=51 es el identificador interno del documento que quiero abrir.
+    Ese id=51 es el identificador interno del documento que quiero abrir.
 
   
 

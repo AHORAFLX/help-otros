@@ -2,9 +2,15 @@
 
 Desde la versión 4.4.2400.16 en el área de conectividad se integra una nueva funcionalidad de conexión de datáfono para realizar el cobro directo con datáfonos en AHORA TPV, así como la relación del cobro con el pedido generado para facilitar la posterior labor contable.
 
-IMPORTANTE:
+  
 
-En la versión 4.4.2400.100 se actualizaron las librerías de Slimpack de la versión 14 a la versión 15. Cualquier implantación con datáfono activo anterior a esta versión requiere de la desinstalación de las librerías anteriores y la instalación de las nuevas librerías para seguir funcionando de forma correcta.
+  
+
+    
+    
+    IMPORTANTE:
+    
+    En la versión 4.4.2400.100 se actualizaron las librerías de Slimpack de la versión 14 a la versión 15. Cualquier implantación con datáfono activo anterior a esta versión requiere de la desinstalación de las librerías anteriores y la instalación de las nuevas librerías para seguir funcionando de forma correcta.
 
   
 
@@ -60,12 +66,7 @@ Las operaciones soportadas por el datáfono son:
   * Cobros de tickets de venta.
   * Abonos de tickets de venta.
   * Cobro de efectos.
-
-  
-
-Las operaciones NO incluidas en el alcance inicial del datáfono son:
-
-  * Generación de anticipos.
+  * Cobro de anticipos (desde la versión 5.0.0.128)
 
   
 
@@ -210,9 +211,7 @@ Esta opción de menú permite visualizar un listado con las operaciones realizad
 
 ![](../../docs_assets/images/b-UhwqMhJjfGpRQ8zmzBAagplSjSyCyTxw.png)
 
-### Permitir abono sin original
-
-En la versión5.0.0.108se incluye una nueva funcionalidad para dar soporte a los siguiente supuestos:
+### Permitir abono sin originalEn la versión5.0.0.108se incluye una nueva funcionalidad para dar soporte a los siguiente supuestos:
 
   * Se cobra un ticket en un datáfono y se quiere devolver en otro, bien sea dentro del mismo establecimiento o en establecimientos diferentes.
   * Se parte de un sistema migrado y los tickets del antiguo programa no se encuentran en la TPV, pero sigue siendo necesario poder gestionar las devoluciones de los clientes.En estos casos la única opción disponible por Redsys es la activación de las operaciones sin original. Este paso, a su vez, tiene que activarse en el banco con una petición explícita del cliente debido a los riesgos que conlleva.De igual forma, la activación en la TPV por parte de un administrador con acceso al mantenimiento de los datáfonos, muestra un mensaje explicando las consecuencias derivadas de usar un datáfono con esta modalidad.
@@ -297,11 +296,17 @@ En caso de no aparecer ninguna operación no será posible realizar el abono ten
 
 ![](../../docs_assets/images/hXyBMwlPfpMM4YTLQdU_h0fL5NSOizOboA.png)
 
-IMPORTANTE:
+  
 
-Tanto en el caso del abono manual de un ticket, como del abono desde el buscador de operaciones o el abono automático tras un error en el cobro, si el importe a abonar supera el importe total del cobro original descontando los importes de abonos anteriores, Redsys mostrará un error informando que no se puede devolver más cantidad de la pendiente.
+  
 
-Es decir, si se abonó previamente el cobro desde el buscador de operaciones o desde la plataforma de Redsys, no se podrá abonar el ticket desde la TPV con la misma forma de pago Tarjeta puesto que en Redsys constará como abonada.
+    
+    
+    IMPORTANTE:
+    
+    Tanto en el caso del abono manual de un ticket, como del abono desde el buscador de operaciones o el abono automático tras un error en el cobro, si el importe a abonar supera el importe total del cobro original descontando los importes de abonos anteriores, Redsys mostrará un error informando que no se puede devolver más cantidad de la pendiente.
+    
+    Es decir, si se abonó previamente el cobro desde el buscador de operaciones o desde la plataforma de Redsys, no se podrá abonar el ticket desde la TPV con la misma forma de pago Tarjeta puesto que en Redsys constará como abonada.
 
   
 
@@ -319,21 +324,29 @@ La impresión del resguardo únicamente funciona en los modelos de impresión es
 
 Ejemplo de cobro de efectos con datáfono y sin datáfono.
 
-![](../../docs_assets/images/lyzeqBa1XhuSHaK3GW2fZUaohWQwK2qJqA.png)
+  
 
-![](../../docs_assets/images/_faxnYsiPCYG5tjX-OFxWJQuuloxEjdSuA.png)
+<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td dir="ltr" style="width: 50%; vertical-align: top;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043241334639" src="../../../docs_assets/images/lyzeqBa1XhuSHaK3GW2fZUaohWQwK2qJqA.png" style='box-sizing: content-box; border: 1px solid rgb(204, 204, 204); vertical-align: top; position: relative; max-width: 100%; cursor: pointer; padding: 0px 1px; margin: 5px auto; display: block; float: none; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px;  text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; width: auto;'/> </td><td style="width: 50%; vertical-align: top;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043241334580" src="../../../docs_assets/images/_faxnYsiPCYG5tjX-OFxWJQuuloxEjdSuA.png" style="width: auto;"/></td></tr></tbody></table>
 
+ 
 
 Ejemplo de cobro de factura simplificada con datáfono y sin datáfono. 
 
-![](../../docs_assets/images/f_YUmwnoi8j0cj63oPlZ-t-bM4KUJC0arg.png)
+  
 
-![](../../docs_assets/images/yP1wHaOzeWmo8WltuUJWQQw78iTpRt5VTg.png)
+<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 50%; vertical-align: top; text-align: center;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043241335229" src="../../../docs_assets/images/f_YUmwnoi8j0cj63oPlZ-t-bM4KUJC0arg.png" style="width: auto;"/></td><td style="width: 50%; vertical-align: top;"><img class="fr-fic fr-dib fr-shadow fr-bordered" data-attachment="[object Object]" data-id="2043241335161" src="../../../docs_assets/images/yP1wHaOzeWmo8WltuUJWQQw78iTpRt5VTg.png" style="width: auto;"/></td></tr></tbody></table>
 
+ 
 
-IMPORTANTE:
+  
 
-Al ser una homologación con una librería propietaria de Redsys, toda operación realizada por la librería OBLIGATORIAMENTE muestra el diálogo de impresión de copias para clientes y comercio. No es posible evitar esta petición de impresión al ser un requisito de la homologación.
+    
+    
+    IMPORTANTE:
+    
+    Al ser una homologación con una librería propietaria de Redsys, toda operación realizada por la librería OBLIGATORIAMENTE muestra el diálogo de impresión de copias para clientes y comercio. No es posible evitar esta petición de impresión al ser un requisito de la homologación.
+    
+    Aunque se cancele la copia de cliente, siempre se imprime una copia para el establecimiento.
 
   
 

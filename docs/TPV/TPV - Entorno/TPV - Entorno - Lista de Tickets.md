@@ -24,3 +24,5 @@ No obstante, puesto que son procedimientos que trabajan con consultas XML anidad
 En la versión 4.4.2400.100 , se incluye un origen de datos AHOR132 , que es el nuevo origen de estos tickets, de forma que la personalización pasa por modificar la vista asociada a este origen de datos, resultando más sencillo de tratar y de personalizar.
 
  * Importante : Si se tiene una personalización previa de los procedimientos almacenados comentados, esta personalización se tendrá que llevar al nuevo origen de datos. De no hacerlo, la lista de tickets se visualizará con la nomenclatura estándar.
+
+ *

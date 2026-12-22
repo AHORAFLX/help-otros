@@ -16,6 +16,8 @@ Este modo, activado desde el configurador de caja, mostrará una serie de iconos
 
  * NOTA : El parámetro está deshabilitado por defecto para no recargar la interfaz con accesos a ayuda de poca utilidad para usuarios experimentados. Al ser un parámetro por caja, en cualquier momento se puede habilitar para la formación interna de nuevos empleados en cajas puntuales.
 
+ *
+
 La activación del parámetro supondrá la visualización de dos tipos de iconos. 
 
   

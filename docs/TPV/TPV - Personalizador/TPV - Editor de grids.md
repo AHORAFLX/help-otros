@@ -135,20 +135,17 @@ NOTA: A diferencia del uso de una vista en grids, al utilizar un procedimiento a
 
 Los datos de entorno se recogen en el procedimiento almacenado de la siguiente forma:
     
-```sql
-SELECT 
-@IdTicket = T.C.value('IdTicket[1]', 'INT')      
-FROM @iXML.nodes('./data') T(C)
-```
+    
+    SELECT 
+      @IdTicket = T.C.value('IdTicket[1]', 'INT')      
+    FROM @iXML.nodes('./data') T(C)
 
 Los filtros colocados en la cabecera se recogen en el procedimiento almacenado de la siguiente forma:
-
-
-```sql
-SELECT 
-@IdTicket = T.C.value('IdTicket[1]', 'INT')      
-FROM @iXML.nodes('./data/head') T(C)
-```
+    
+    
+    SELECT 
+      @IdTicket = T.C.value('IdTicket[1]', 'INT')      
+    FROM @iXML.nodes('./data/head') T(C)
 
 NOTA: Solo se volverá a consultar al procedimiento cuando se pulse el botón "recargar" del grid, mientras no se pulse, cualquier cambio realizado en los filtros de las cabeceras estará utilizando los datos de la última vez que se recargó el grid
 
@@ -158,15 +155,16 @@ Los datos devueltos deben tener una estructura concreta para que la TPV los inte
     
     
 
-```sql
+```vb
 SET @oXML = (
       SELECT *  FROM vTPV_Tickets_Lineas   
       WHERE  IdTicket = @IdTicket
       FOR XML PATH('data'), ELEMENTS, TYPE)
 
-```
+  
 
 Color en Filas
+```
 
 Otra novedad incluida en esta versión es la capacidad de cambiar el color de la letra si el origen de datos asociado a la Grid devuelve un campo ColorObj con un color en formato interpretable por HTML (por ejemplo, hexadecimal #008F39).
 

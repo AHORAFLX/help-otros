@@ -50,3 +50,7 @@ El aspecto que presenta el ticket en formato HTML es el siguiente.
   
 
 La elección de este tipo de listado se puede realizar de la manera descrita en el apartado anterior. Si se desea personalizar el listado, se podrá realizar un nuevo diseño HTML o modificar los existentes, a través del configurador de documentos. 
+
+  
+
+ *

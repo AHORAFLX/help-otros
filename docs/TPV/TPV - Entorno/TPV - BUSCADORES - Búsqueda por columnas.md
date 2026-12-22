@@ -129,6 +129,8 @@ Hasta el momento era necesario pulsar sobre el icono de recarga para aplicar los
 
 La pulsación del INTRO sólo se aplica si la búsqueda inicial devuelve más de 20.000 registros, o si el buscador está definido como Carga Manual. De esta forma se gana en rendimiento puesto que si la consulta es de menos de 20.000 registros, al estar ya cargados completamente en el buscador, no tiene sentido volver a lanzar la consulta sobre la base de datos.
 
+ *
+
   
 
 Otra mejora incluida para facilitar la usabilidad de los buscadores es que el foco se vuelve a posicionar en la columna sobre la que se ha realizado la búsqueda. De esta forma, si se desea afinar el filtrado o eliminarlo, al estar seleccionado el texto resulta mucho más ágil y evita la necesidad de volver a pulsar con el ratón sobre el campo.

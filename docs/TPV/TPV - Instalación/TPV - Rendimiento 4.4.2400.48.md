@@ -46,6 +46,8 @@ Este cambio es totalmente transparente al usuario, manteniéndose la misma devol
 
 Puesto que en fábrica no podemos conocer con absoluta seguridad qué tipo de integraciones se han podido llevar a cabo con AHORA API , o si las mismas han seguido las recomendaciones de buenas prácticas de fábrica, es importante que antes de actualizar a la versión 4.4.2400.48 o superior, se validen en un entorno de preproducción para evitar situaciones no contempladas por el desarrollo estándar.
 
+ *
+
 Otro factor a tener en cuenta en esta versión, incluido tanto en AHORA API como en AHORA TPV , es una nueva gestión de versiones dependientes de ambas aplicaciones. Puesto que las mejoras incluidas en AHORA API facilitan el desarrollo de AHORA TPV , es necesario que ambas aplicaciones sean compatibles para trabajar sin problemas. 
 
   
@@ -131,3 +133,5 @@ La diferencia en AHORA TPV será mostrar la tarjeta del error (no bloqueante, St
   
 
 ![](../../docs_assets/images/wDNnDPdhJS2VIyzw4Lu6ic4JxVRZ5mY60Q.png)
+
+ *

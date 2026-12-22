@@ -52,6 +52,8 @@ En caso de escoger la opción de "Asociar vale regalo", la ventana que aparece e
 
  * DATO: El vale regalo no está asociado al cliente ni al contacto como los anticipos, aunque en el sistema es considerado como un anticipo de cliente.
 
+ *
+
 ![](../../docs_assets/images/q09vUXPI1VRWbWxiUwHIYWQy2cBYoF2VIw.png)
 
   
@@ -71,3 +73,5 @@ Es posible eliminar uno o varios vales regalo. Si queremos eliminar un vale de l
   * Si el total de la suma de los anticipos es menor al total del ticket o factura a cobrar, será necesario cobrar el importe restante del total de ticket a través de la forma de pago seleccionada.
 
   
+
+ *

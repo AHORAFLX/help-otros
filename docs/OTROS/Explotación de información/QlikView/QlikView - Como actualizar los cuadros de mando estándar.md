@@ -2,16 +2,17 @@
 
 Existen dos cuadros de mando estándar desarrollados en QlikView.
 
+  
 
-- Cuadro de mando financiero
-![](../../../docs_assets/images/GUW_X9X-1_6k8RL1CIIUgN7Cq3LWPcWhWg.png)
+<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 50.0000%;"><span style='box-sizing: border-box; word-break: break-word; overflow-wrap: break-word; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 400; text-align: start; text-indent: 0px;'>Cuadro de mando financiero</span><span style='color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 400; text-align: start; text-indent: 0px;'> </span><br/><img class="fr-fic fr-dii" data-attachment="[object Object]" data-id="2043053070133" src="../../../docs_assets/images/GUW_X9X-1_6k8RL1CIIUgN7Cq3LWPcWhWg.png" style="width: 277px;" width="1188"/><br/><br/></td><td style="width: 50%; vertical-align: top;">Cuadro de mando de compras y ventas<br/><img class="fr-fic fr-dii" data-attachment="[object Object]" data-id="2043053070162" src="../../../docs_assets/images/c3vdrkFS8FsN8dLGSvI1VViN_8IKJlPYZQ.jpeg" style="width: 339px;" width="1538"/></td></tr></tbody></table>
 
-- Cuadro de mando de compra y venta
-![](../../../docs_assets/images/c3vdrkFS8FsN8dLGSvI1VViN_8IKJlPYZQ.jpeg)
  
 
 Cuando se publica una actualización a través de las vías habituales (documentación de la versión o comunicado semanal), se deben realizar dos pasos para actualizar los cuadros de mando.
 
+  
+
+  
 
 PASO 1 Actualización del entorno Qlik
 
@@ -47,3 +48,5 @@ Este script se ha de ejecutar sobre la base de datos, contiene la estructura de 
  * NOTA:
 
 En caso de haber personalizado los cuadros de mando en el cliente, deberemos realizar la misma personalización en las nuevas versiones de los cuadros estándar.
+
+ *

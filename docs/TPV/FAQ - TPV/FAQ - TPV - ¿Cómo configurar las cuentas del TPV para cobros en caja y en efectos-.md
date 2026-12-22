@@ -31,6 +31,7 @@ Estas formas de pago se indican en el formulario que ves a continuación. Accede
 
  * _NOTA:_ Para ampliar información acerca de la configuración del objeto caja consulta el artículo [TPV - Configurar una segunda caja sin asistente Tiendacore](../TPV%20-%20Configuración%20y%20parámetros/TPV%20-%20Configurar%20una%20segunda%20caja%20sin%20asistente%20Tiendacore.md) , en el mismo encontrarás un índice donde se explica cada una de las secciones del objeto.
 
+ *
 
 ### CASO 1 - Añadir un subcuenta al efecto tarjeta que no está en la domiciliación
 
@@ -48,9 +49,11 @@ Para crearla dirígete a Menú(1) -Mantenimientos\- Estudio Económico - Cuentas
 
   
 
+ *
 
-_NOTA:_ Si quieres ampliar información acerca de las cuentas y subcuentas, consulta el siguiente artículo [ERP - Cuentas y Subcuentas](FAQ - TPV - ¿Cómo configurar las cuentas del TPV para cobros en caja y en efectos-.md)
+_NOTA:_ Si quieres ampliar información acerca de las cuentas y subcuentas, consulta el siguiente artículo ERP - Cuentas y Subcuentas
 
+ *
 
 Esta cuenta se habrá creado en el ejercicio y ya podrás seleccionarla en el combo.
 
@@ -80,8 +83,9 @@ Crear un tipo de cuenta (1) , después debemos asociarlo al objeto domiciliacion
 
   
 
- * IMPORTANTE: Dada la complejidad de esta pantalla y la repercusión que puede tener un cambio en los movimientos contables, debe ser utilizada únicamente por alguien con conocimientos de la misma. Consulta este artículo para aprender más acerca de esta pantalla[ERP - Tipos de Operaciones y Tipos de Cuentas](https://ayuda.ahora.es/erp/2026.03/ERP/Contabilidad/ERP%20-%20Tipos%20de%20Operaciones%20y%20Tipos%20de%20Cuentas/).
+ * IMPORTANTE: Dada la complejidad de esta pantalla y la repercusión que puede tener un cambio en los movimientos contables, debe ser utilizada únicamente por alguien con conocimientos de la misma. Consulta este artículo para aprender más acerca de esta pantallaERP - Tipos de Operaciones y Tipos de Cuentas.
 
+ *
 
 Después ya nos aparecerá incluida en todas las domiciliaciones de empresa.
 
@@ -107,8 +111,9 @@ Si cambiamos  esta cuenta en la domiciliación de la caja (1) , _todos los cobro
 
   
 
- * _NOTA:_ Si quieres aprender a crear una domiciliación consulta el siguiente artículo [ERP- Domiciliaciones Empresa](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP-%20Domiciliaciones%20Empresa/).
+ * _NOTA:_ Si quieres aprender a crear una domiciliación consulta el siguiente artículo ERP- Domiciliaciones Empresa.
 
+ *
 
 En este ejemplo será la domiciliación CAJA EMPRESA que tendrá lasubcuenta 570000003(2) , cuenta por la que vamos a querer cobrar nuestros efectos en tarjeta.
 
@@ -145,9 +150,9 @@ De esta forma se evita que, al generar los apuntes partidos del anticipo (50% co
   
 
     
-
-IMPORTANTE:
-El campo de subcuenta a nulo se entiende como subcuenta de la caja. Por tanto, un nulo y una subcuenta diferente a la de la caja también son consideradas dos subcuentas diferentes y dará error.
+    
+    IMPORTANTE:
+    El campo de subcuenta a nulo se entiende como subcuenta de la caja. Por tanto, un nulo y una subcuenta diferente a la de la caja también son consideradas dos subcuentas diferentes y dará error.
 
   
 

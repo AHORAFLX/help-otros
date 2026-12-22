@@ -98,7 +98,8 @@ Una vez descrito el entorno del editor de procesos, a continuación, se explica 
 Es importante tener en cuenta que el personalizador posibilita un nivel de independencia tal que, funcionalmente, sería posible crear personalizaciones sin sentido. Es decir, el usuario podría decidir abrir el cajón después de guardar un cliente añadiendo el subproceso de apertura de cajón tras del subproceso de modificar cliente. La TPV no lleva a cabo comprobaciones lógicas, tiene que ser el usuario el que entienda lo que está haciendo.
 
 Pasando al ejemplo, en primer lugar se procede a la selección del proceso estándar que va a personalizarse, en este caso se escoge Modificar Cliente y la personalización consiste simplemente en cambiar datos del mismo. 
-_![](../../docs_assets/images/8affJ5ZF9yT2u01TOxLeRPlxxNbmOCLPmA.png)_
+_![](../../docs_assets/images/8affJ5ZF9yT2u01TOxLeRPlxxNbmOCLPmA.png)__  
+_
 
   
 
@@ -178,10 +179,14 @@ Para personalizar los usuarios que pueden ejecutar un proceso concreto, se debe 
 ```sql
 SELECT @oXML ='<Resultado><Respuesta><Estado>ok</Estado></Respuesta><data></data><view /></Resultado>'SELECT @oXML ='<Resultado><Respuesta><Estado>ok</Estado></Respuesta><data></data><view /></Resultado>'SELECT @oXML ='<Resultado><Respuesta><Estado>ok</Estado></Respuesta><data></data><view /></Resultado>'
 
-```
+SQL
+
   
 
-Actúa como visible(_Disponible desde la versión 4.4.2400 Hotfix 60_)
+  
+
+Actúa como visible(_Disponible desde la versión 4.4.2400 Hotfix 60)_
+```
 
 Este interruptor permite controlar la forma en que se presentará el proceso en caso de que no se cumplan las condiciones asociadas al mismo.
 

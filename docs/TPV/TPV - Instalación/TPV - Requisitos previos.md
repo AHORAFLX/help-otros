@@ -32,7 +32,7 @@ Antes de iniciar sesión en AHORA TPV, debemos tener en cuenta una serie de cons
   * Subcuenta Descuadre: subcuenta encargada de gestionar los descuadres de caja.
   * C.C. Descuadre: en caso de tener analítica, se debe crear el centro de coste al que se asociará el asiento de descuadre.
   * Dar de alta formas de pago en la caja. Tantas como se necesiten para trabajar en la aplicación AHORA TPV.  
-Si necesita ampliar información acerca de cómo dar de alta formas de pago, consulte el [siguiente artículo.](https://ayuda.ahora.es/erp/2026.03/ERP/Cartera%20de%20cobros%20y%20pagos/ERP-%20Formas%20de%20pago/)
+Si necesita ampliar información acerca de cómo dar de alta formas de pago, consulte el siguiente artículo.
   * Dar de alta tipos de efecto con los que vamos a trabajar en el TPV.
   * Series: es necesario tener dadas de alta las series que queremos asociar a la caja.
   * Tener un cliente dado de alta como cliente contado en la caja (cliente genérico con forma de pago contado, éste es el que saldrá por defecto en los tickets).
@@ -48,3 +48,5 @@ La gran mayoría de impresoras de tickets son compatibles, salvo las que indicam
   
 
 IMPORTANTE: No visualizar el objeto 'Caja' significa que no está activado o que no cuenta con los permisos necesarios para acceder a él. Consulte con su administrador de AHORA ERP.
+
+ *

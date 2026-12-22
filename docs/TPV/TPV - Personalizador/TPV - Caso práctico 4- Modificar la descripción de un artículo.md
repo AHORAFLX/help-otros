@@ -20,10 +20,13 @@ Antes de comenzar con el personalizador, crearemos los procedimientos almacenado
 
 El primer procedimiento almacenado devuelve la descripción del artículo seleccionado.
 
+  
+
+    
+    
+    -- Crea el procedimiento almacenado que traerá la descripción de la base de datos
 
 ```sql
--- Crea el procedimiento almacenado que traerá la descripción de la base de datos
-
 CREATE PROCEDURE [dbo].[pPers_TPV_DameDescrip]
       @iXML XML,
       @oXML XML OUTPUT

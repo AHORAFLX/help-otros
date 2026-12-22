@@ -77,42 +77,41 @@ En la captura de abajo podemos ver que el modelo está compuesto de un frame pri
   4. Componentes: en este desplegable encontramos una serie de componentes que podremos añadir. Hay que tener en cuenta que las opciones que aparecerán habilitadas se basan en el elemento que tengamos seleccionado de la ventana de visualización izquierda. Esto es, si hemos seleccionado una sección como en la captura de abajo no podremos añadir un frame ya que no es posible añadir componentes "padre" en los componentes "hijos". Tampoco sería posible añadir ningún componente si, por ejemplo, tenemos seleccionado un componente de último nivel, esto es: inputs, labels, selector de fechas etc. Veremos posteriormente cada uno de los componentes que se pueden añadir. Para navegar por componentes una vez llamado el modelo desde el TPV, se hará mediante el tabulador, además, desde la versión 4.4.2300 hotfix 24 también se puede navegar de un componente a otro pulsando la tecla intro.  
   
 ![](../../docs_assets/images/Tnu7V2xsQ8jKOnKi9LeUnS2UVSElsG4sGw.png)
-
-  - Frame: únicamente puede haber un frame en cada modelo.
-    * _Frame flotante_ : añade un marco modal  que actuará de contenedor principal del modelo. Desde la versión 4.4.2400.92 el frame flotante da la capacidad de permitir mover la ventana pinchando en la cabecera y arrastrando la ventana. Sólo aplicable a las nuevas personalizaciones.
-    * _Frame_ : añade un marco incrustado  que actuará de contenedor principal del modelo. 
-  - Sección: un modelo debe tener, al menos, una sección.
-    * _Sección_ : una sección es un espacio dentro de un frame que contiene componentes dentro de él. Es necesaria para poder añadir componentes. Una sección puede contener, a su vez, otras secciones dentro.
-  - Componente: los componentes deben estar dentro de una sección. Una misma sección puede contener varios componentes y componentes web.
-    * _Input_ : campo de texto.
-    * _Ahora menú_ : menú estándar o personalizado.
-    * _Título_ : añade un título.
-    * _Label_ : añade una etiqueta.
-    * _Párrafo_ : añade un cuadro de texto.
-    * _Selector de caja_ : añade un componente de checkbox.
-    * _Grid_ : añade un componente de tipo tabla, igual a los utilizados en los buscadores de la TPV para visualizar la información.
-    * _Desplegable con filtro: añade un desplegable de selección de objetos donde puede asignarse un origen de datos y un filtro. Este filtro debe ser con formato SQL, por ejemplo _IdFamila ='0'_._
-    * _Iframe_ : añade un marco donde pueden ser incrustadas otras páginas html externas a la TPV.
-    * _Imagen_ : añade un componente para cargar imágenes.
-    * _Switch_ : añade un componente de tipo switch para alternar entre dos estados.
-    * _Componente programado_ : añade un marco donde se pueden colocar componentes programados en el apartado "Componentes" del menú desplegable en la parte superior derecha.
-    * _Textarea_ : añade un campo de texto multilínea para almacenar en base de datos textos largos con saltos de línea. Incluido en la versión 4.4.2400.92
-    *  _SimpleGrid_ : Incluido en la versión 5.0.0.4 , añade un componente de tipo tabla, similar al _Grid_ , pero con funcionalidad reducida a cambio de un mejor rendimiento en su uso mientras el número de registros no sea demasiado elevado. El número de registros que se consideran "elevados" dependerá de las capacidades de cada equipo, pero normalmente son aproximadamente 1000 registros. No es recomendable su uso si se acerca y/o sobrepasa el límite, ya que se cargan todos los registros obtenidos aunque no sean visibles, y al cargar demasiados registros, causa una bajada de velocidad de carga que podría llegar a empeorar el rendimiento en comparación con el uso del componente _Grid_. Usar este componente implica que no se podrán utilizar las siguientes funcionalidades del _Grid_ :
-      1. Impresión desde menús de grid
-      2. Redimensión de columnas
-      3. Paginación
-      4. Filtrado de columna
-      5. Recarga manual
-      6. Edición de línea
-      7. Exportación a pdf y excel
-  * Componente web:los componentes web deben estar dentro de una sección. Una misma sección puede contener varioscomponentes y componentes web .
-    *  _Barra de herramientas_ : añade la barra de herramientas de ahora tpv, es decir, la cabecera de la TPV que contiene el logo, la fecha y hora, el botón Salir etc.
-    * _Lista Tickets_ : añade el componente de lista de tickets de ahora tpv
-    *  _Buscador simple_ : añade el componente de búsqueda de artículos.
-    * _Desglose ticket_ : añade la pantalla del desglose de ticket.
-    * _Buscador de familias_ : añade el componente de búsqueda por familias.
-    * _Inserción línea de ticket_ : añade el componente de introducción de línea del ticket.  
-
+     * Frame: únicamente puede haber un frame en cada modelo.
+       * _Frame flotante_ : añade un marco modal  que actuará de contenedor principal del modelo. Desde la versión 4.4.2400.92 el frame flotante da la capacidad de permitir mover la ventana pinchando en la cabecera y arrastrando la ventana. Sólo aplicable a las nuevas personalizaciones.
+       * _Frame_ : añade un marco incrustado  que actuará de contenedor principal del modelo. 
+     * Sección: un modelo debe tener, al menos, una sección.
+       * _Sección_ : una sección es un espacio dentro de un frame que contiene componentes dentro de él. Es necesaria para poder añadir componentes. Una sección puede contener, a su vez, otras secciones dentro.
+     * Componente: los componentes deben estar dentro de una sección. Una misma sección puede contener varios componentes y componentes web.
+       * _Input_ : campo de texto.
+       * _Ahora menú_ : menú estándar o personalizado.
+       * _Título_ : añade un título.
+       * _Label_ : añade una etiqueta.
+       * _Párrafo_ : añade un cuadro de texto.
+       * _Selector de caja_ : añade un componente de checkbox.
+       * _Grid_ : añade un componente de tipo tabla, igual a los utilizados en los buscadores de la TPV para visualizar la información.
+       * _Desplegable con filtro: añade un desplegable de selección de objetos donde puede asignarse un origen de datos y un filtro. Este filtro debe ser con formato SQL, por ejemplo _IdFamila ='0'_._
+       * _Iframe_ : añade un marco donde pueden ser incrustadas otras páginas html externas a la TPV.
+       * _Imagen_ : añade un componente para cargar imágenes.
+       * _Switch_ : añade un componente de tipo switch para alternar entre dos estados.
+       * _Componente programado_ : añade un marco donde se pueden colocar componentes programados en el apartado "Componentes" del menú desplegable en la parte superior derecha.
+       * _Textarea_ : añade un campo de texto multilínea para almacenar en base de datos textos largos con saltos de línea. Incluido en la versión 4.4.2400.92
+       *  _SimpleGrid_ : Incluido en la versión 5.0.0.4 , añade un componente de tipo tabla, similar al _Grid_ , pero con funcionalidad reducida a cambio de un mejor rendimiento en su uso mientras el número de registros no sea demasiado elevado. El número de registros que se consideran "elevados" dependerá de las capacidades de cada equipo, pero normalmente son aproximadamente 1000 registros. No es recomendable su uso si se acerca y/o sobrepasa el límite, ya que se cargan todos los registros obtenidos aunque no sean visibles, y al cargar demasiados registros, causa una bajada de velocidad de carga que podría llegar a empeorar el rendimiento en comparación con el uso del componente _Grid_. Usar este componente implica que no se podrán utilizar las siguientes funcionalidades del _Grid_ :
+         1. Impresión desde menús de grid
+         2. Redimensión de columnas
+         3. Paginación
+         4. Filtrado de columna
+         5. Recarga manual
+         6. Edición de línea
+         7. Exportación a pdf y excel
+     * Componente web:los componentes web deben estar dentro de una sección. Una misma sección puede contener varioscomponentes y componentes web .
+       *  _Barra de herramientas_ : añade la barra de herramientas de ahora tpv, es decir, la cabecera de la TPV que contiene el logo, la fecha y hora, el botón Salir etc.
+       * _Lista Tickets_ : añade el componente de lista de tickets de ahora tpv
+       *  _Buscador simple_ : añade el componente de búsqueda de artículos.
+       * _Desglose ticket_ : añade la pantalla del desglose de ticket.
+       * _Buscador de familias_ : añade el componente de búsqueda por familias.
+       * _Inserción línea de ticket_ : añade el componente de introducción de línea del ticket.  
+  
 
   5. Diseño: aquí se puede dar formato a cada uno de los componentes añadidos. Está dividido en dos secciones: distribución y tamaño y fuente
      * Distribución: las opciones variarán según el elemento seleccionado. El frame y la sección o secciones del modelo tendrán unas opciones y los componentes otras.

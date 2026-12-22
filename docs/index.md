@@ -13,27 +13,26 @@ Documentacion funcional, configuracion, conectividad, impresion, tactil, persona
 - [TPV - CONECTIVIDAD - Balanzas](./TPV/TPV%20-%20Conectividad/TPV%20-%20CONECTIVIDAD%20-%20Balanzas.md)
 - [TPV- Impresión con Crystal Reports](./TPV/TPV%20-%20Impresi%C3%B3n%20y%20Reporting/TPV-%20Impresi%C3%B3n%20con%20Crystal%20Reports.md)
 - [TPV - Entorno del personalizador](./TPV/TPV%20-%20Personalizador/TPV%20-%20Entorno%20del%20personalizador.md)
-- [Tablas implicadas](./TPV/TPV%20OFFLINE%20-%20Documentaci%C3%B3n%20t%C3%A9cnica/Tablas%20implicadas.md)
+- [TPV - VENTAS - Promociones](./TPV/TPV%20-%20Funcionalidad/TPV%20-%20VENTAS%20-%20Promociones.md)
 
 ### OTROS
 
-Bloque mixto con articulos de ayuda general, framework, helpdesk, portal, explotacion de informacion y material auxiliar.
+Bloque mixto con articulos de framework, explotacion de informacion y Sebastian by flexygo.
 
 - [Configurar una App Offline en Framework](./OTROS/AHORA%20Framework/APPS%20Offline_flexygo/Configurar%20una%20App%20Offline%20en%20Framework.md)
 - [Storeds para el funcionamiento de la web api y las aplicaciones offline](./OTROS/AHORA%20Framework/APPS%20Offline_flexygo/Storeds%20para%20el%20funcionamiento%20de%20la%20web%20api%20y%20las%20aplicaciones%20offline.md)
-- [Portal - ¿Qué es?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFQu%C3%A9%20es-.md)
-- [Portal - ¿Cómo accedo?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20accedo-.md)
-- [Portal - ¿Cómo obtengo una licencia para mi implantación?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20obtengo%20una%20licencia%20para%20mi%20implantaci%C3%B3n-.md)
-- [Portal - ¿Cómo obtengo una licencia para Demo o configuraciones?](./OTROS/Helpdesk/Portal%20de%20Canal/Portal%20-%20%C2%BFC%C3%B3mo%20obtengo%20una%20licencia%20para%20Demo%20o%20configuraciones-.md)
+- [QlikView - Asignación y validación de licencia](./OTROS/Explotaci%C3%B3n%20de%20informaci%C3%B3n/QlikView/QlikView%20-%20Asignaci%C3%B3n%20y%20validaci%C3%B3n%20de%20licencia.md)
+- [Configuración de gráficas en el panel](./OTROS/Explotaci%C3%B3n%20de%20informaci%C3%B3n/Panel%20de%20Inicio/Configuraci%C3%B3n%20de%20gr%C3%A1ficas%20en%20el%20panel.md)
+- [Como instalar Sebastian](./OTROS/Sebastian%20by%20flexygo/FAQ%20%28sebastian%29/Como%20instalar%20Sebastian.md)
 - [FAQ - Qlik Sense - Ayuda con instalación](./OTROS/Explotaci%C3%B3n%20de%20informaci%C3%B3n/FAQ%20QlikSense/FAQ%20-%20Qlik%20Sense%20-%20Ayuda%20con%20instalaci%C3%B3n.md)
 
 ### SCO
 
-Documentacion agrupada de categorias `SC0` y `ahoraSCO`, con mezcla de ERP, FAQs, general y personalizaciones.
+Documentacion agrupada de categorias `SC0` y `ahoraSCO`: ERP, configuracion ADMON, SGA - PDA y general.
 
-- [ERP - Proceso de ventas](./SCO/ERP_ahoraSCO/Ventas_ahoraSCO/ERP%20-%20Proceso%20de%20ventas.md)
-- [ERP - Artículos por propiedades - Tallas y Colores](./SCO/ERP_ahoraSCO/Ventas_ahoraSCO/ERP%20-%20Art%C3%ADculos%20por%20propiedades%20-%20Tallas%20y%20Colores.md)
+- [ERP - Amortizaciones - Primeras nociones](./SCO/ERP_ahoraSCO/Amortizaciones_ahoraSCO/ERP%20-%20Amortizaciones%20-%20Primeras%20nociones.md)
+- [ERP - Consulta de Stocks](./SCO/ERP_ahoraSCO/Log%C3%ADstica%20-%20Almac%C3%A9n_ahoraSCO/ERP%20-%20Consulta%20de%20Stocks.md)
 - [SII - Manual de Usuario](./SCO/ERP_ahoraSCO/SII_ahoraSCO/SII%20-%20Manual%20de%20Usuario.md)
-- [El editor de formularios Ctrl F10](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/El%20editor%20de%20formularios%20Ctrl%20F10.md)
-- [Introducción y descripción del entorno](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Introducci%C3%B3n%20y%20descripci%C3%B3n%20del%20entorno.md)
-- [Zona de código](./SCO/ERP%20personalizaciones_ahoraSCO/Entorno%20de%20desarrollo_ahoraSCO/Zona%20de%20c%C3%B3digo.md)
+- [ADMON - Qué es y cómo acceder](./SCO/ERP%20-%20Configuraci%C3%B3n%20ADMON_ahoraSCO/Admon_ahoraSCO/ADMON%20-%20Qu%C3%A9%20es%20y%20c%C3%B3mo%20acceder.md)
+- [ERP-Admon - Seguridad del ERP](./SCO/ERP%20-%20Configuraci%C3%B3n%20ADMON_ahoraSCO/Admon_ahoraSCO/ERP-Admon%20-%20Seguridad%20del%20ERP.md)
+- [Configuración PDA Zebra](./SCO/SGA%20-%20PDA_ahoraSCO/PDA_ahoraSCO/Configuraci%C3%B3n%20PDA%20Zebra.md)

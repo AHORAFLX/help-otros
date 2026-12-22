@@ -47,7 +47,7 @@ El entorno táctil está diseñado específicamente para pantallas táctiles, si
 
 Se puede consultar las diferencias específicas en el apartado de documentación siguiente:
 
-[Documentación de la TPV Táctil](../TPV%20-%20Táctil/TPV%20Táctil%20-%20Entorno.md)
+[Documentación de la TPV Táctil](https://ayuda.ahora.es/{{producto}}/154000298271)
 
   
 
@@ -62,6 +62,8 @@ La interfaz con teclado numérico integrado es funcionalmente similar a la TPV T
  * NOTA:
 
 Puesto que la ventana principal es un modelo, esta organización se puede personalizar con las necesidades específicas del cliente utilizando el Personalizador.
+
+ *
 
   
 

@@ -27,11 +27,15 @@ En el caso de la impresión directa siempre se tendrá en cuenta el número de c
 
  * NOTA : Para asegurarse del correcto funcionamiento de la impresión directa, es recomendable tener los listados debidamente configurados, teniendo un listado como "Listado defecto " por objeto. En caso de no tenerlo configurado, podrá hacer que la impresión no se realice directamente, y se tenga que pulsar manualmente el botón "imprimir".
 
+ *
+
 ![](../../docs_assets/images/9lccnbHqZvXk4XWWZ3QYgChojIEaaVDSBQ.png)
 
   
 
  * NOTA : Hasta la versión 4.4.2400.84 , el único informe que no respeta esta configuración por ser un proceso diferente al resto de procesos de la TPV es la impresión del Cierre de Caja desde la ventana de cierres de caja. En esta ventana no se piden número de copias y siempre se imprime un único informe.
+
+ *
 
 Otra mejora introducida es la posibilidad de modificar el origen del número de copias a imprimir con la inclusión de los procedimientos almacenados personalizables pTPV_IMP_Listados_Personalizado y pTPV_IMP_Listados_Personalizado_Post. Estos procedimientos son los que devuelven el número de copias asociados a los objetos (Ticket, Pedido, Albarán, etc) que se están imprimiendo.
 
@@ -47,3 +51,4 @@ Se deja como muestra un procedimiento ya personalizado que obtiene el número de
 
  * NOTA : La impresión desde los buscadores es diferente a la impresión directa. Los datos necesarios se encuentran anidados dentro de nodos de tipo Líneas dentro del XML de entrada. Si se desea personalizar no sólo la impresión directa, sino también por listado, se deberá modificar el procedimiento adjunto para que tenga en cuenta todos los casos necesarios.
 
+ *

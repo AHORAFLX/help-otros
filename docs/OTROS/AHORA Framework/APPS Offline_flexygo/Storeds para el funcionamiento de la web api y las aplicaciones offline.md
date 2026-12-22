@@ -4,30 +4,27 @@ STOREDS APP OFFLINE
 
 \- Recordad que una vez pasado los scripts de creación de funciones y tipos de datos, deberás asegurarte de poner en los dos procedimiento (pNet_funParseJSON y pNet_offline_sync) las siguientes instrucciones:
 
-```sql
-Set Ansi_nulls ON --y
+```vb
+Set Ansi_nulls ON y
 
 Set Quoted_Identifier ON
-```
+
   
 
 \- Si además necesitáis que la APP pueda realizar envíos muy grandes puede que os aparezca un error de “demasiados caracteres enviados”, solo si os aparece este mensaje podéis modificar el web.config de la WEBAPI:
 
-
-```html
 <system.web>
 
 <httpRuntime targetFramework="4.5" maxRequestLength="1048576" />
 
 </system.web>
-```
+
   
 
 En system.webserver añadimos lo siguiente:
 
+  
 
-
-```html
 <system.webServer>
 
 <security>
@@ -42,10 +39,12 @@ En system.webserver añadimos lo siguiente:
 
 </system.webServer>
 
-```
+  
 
+  
 
-```sql 
+    
+    
     IF EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[splitJSONstring]') AND type in (N'FN', N'IF', N'TF', N'FS', N'FT'))
     DROP FUNCTION [dbo].[splitJSONstring]
     GO
@@ -352,9 +351,10 @@ En system.webserver añadimos lo siguiente:
           SELECT @opendelimiter = @firstobject
 ```
 
-```sql
+```vb
 WHILE 1 = 1 --find the innermost object or list...
-
+```
+```sql
 BEGIN
             SELECT @lenjson = LEN(@json+'|')-1
             /* find the matching close-delimiter proceeding after the open-delimiter */
@@ -431,11 +431,15 @@ BEGIN
           ELSE
             IF SUBSTRING(@value, 1, 6) = '@array'
               INSERT INTO #hierarchy (name, parent_id, stringvalue, object_id, valuetype)
+```
 
               SELECT @name, @parent_id, SUBSTRING(@value, 7, 5), SUBSTRING(@value, 7, 5), 'array'
+     
+```vb
 ELSE
 IF SUBSTRING(@value, 1, 7) = '@string'
-
+```
+```sql
 INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
              
               SELECT @name, @parent_id, stringvalue, 'string'
@@ -527,7 +531,7 @@ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
       [Object_ID] [int] NULL,
       [NAME] [nvarchar](2000) NULL,
       [StringValue] [nvarchar](max) NULL,
-      [ValueType] [varchar](../../Helpdesk/Portal de Canal/Portal - Gestión de licencias versión 4.4.2100 o anterior.md) NOT NULL
+      [ValueType] [varchar](../../../SCO/ERP_ahoraSCO/SII_ahoraSCO/Codigo[4102]. El XML no cumple el esquema. Falta informar campo obligatorio.- DescripcionOperacion.md) NOT NULL
     )
     GO
     
@@ -585,7 +589,7 @@ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
     
     name,
     
-    Select top 1 @FieldsRET=left(S,len(s)-1) from (SELECT parent_id,replace(replace(convert(varchar(max),(SELECT convert(varchar(max),name)
+    'Select top 1 @FieldsRET=left(S,len(s)-1) from (SELECT parent_id,replace(replace(convert(varchar(max),(SELECT convert(varchar(max),name)
     
     FROM @TabPropiedades A WHERE A.parent_id = B.parent_id FOR XML PATH(''name''), TYPE)),''<name>'',''''),''</name>'','','') S
     
@@ -593,14 +597,16 @@ INSERT INTO #hierarchy (name, parent_id, stringvalue, valuetype)
     
      
     
-    Select distinct @IdsRET=left(S,len(s)-1)  from(
+    'Select distinct @IdsRET=left(S,len(s)-1)  from(
+```
 
     SELECT replace(replace(convert(varchar(max),(SELECT convert(varchar(max),parent_id)
     
     FROM (select distinct parent_id from @TabPropiedades A where parent_id in (select object_id from @TabPropiedades where parent_id ='+convert(varchar,object_id)+') ) X
     
+```vb
 FOR XML PATH(''parent_id''), TYPE)),''<parent_id>'',''''),''</parent_id>'','','') S
-
+```
     ) Oper' as Ids
     
     FROM @TabPropiedades where parent_id =(select object_id FROM @TabPropiedades where parent_id is null)
@@ -613,6 +619,10 @@ FOR XML PATH(''parent_id''), TYPE)),''<parent_id>'',''''),''</parent_id>'','',''
     
     FETCH NEXT FROM CursorPivot INTO @name,@Fields, @Ids
     
+     
+    
+
+```vb
 declare @SqlPivot as nvarchar(max)
     
     set @sqlpivot=''

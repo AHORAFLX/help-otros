@@ -56,6 +56,8 @@ Por tanto, para permitir la edición de línea con el procedimiento estándar, h
 
 El campo de precio esperado es PrecioParametroIVA. Se podría incluir en la tabla otros campos de precios, pero por mucho que se establezcan esos campos como editables y visualmente se llamen Precio, ni se leerán ni se utilizarán en el guardado dando como resultado que el precio quede siempre a 0.
 
+ *
+
 ### Origen de Datos
 
   
@@ -190,10 +192,12 @@ Una vez personalizada la tabla, se guarda la misma y se reinicia Ahora TPV para 
 
   
 
-Para saber cómo se comporta la tabla en modo edición, consultar el artículo TPV - Entorno - Edición en Tabla
+Para saber cómo se comporta la tabla en modo edición, consultar el artículo [TPV - Entorno - Edición en Tabla](../TPV%20-%20Configuración%20y%20parámetros/TPV%20-%20Entorno%20-%20Edición%20en%20Tabla.md)
 
   
 
  * IMPORTANTE:
 
 Se detectó un error que provocaba que los totales de línea y ticket no se actualizarán correctamente, que fue corregido en las versiones 4.4.2400.113 y 5.0.0.8.
+
+ *

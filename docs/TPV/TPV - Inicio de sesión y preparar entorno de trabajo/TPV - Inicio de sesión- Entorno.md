@@ -38,6 +38,8 @@ Contraseña: '-Instalador0000' → Se establece esta contraseña ya que la direc
 
   * En caso de ya existir el usuario Ahora, será la contraseña que actualmente se tenga establecida.
 
+ *
+
   
 Después de cumplimentar los datos de acceso, pulsaremos el botón iniciar sesión.
 
@@ -80,6 +82,8 @@ La pantalla principal permite realizar todas las gestiones durante el proceso de
  * NOTA:
 
 Consultar el artículo [Entorno](TPV%20-%20Entorno%20modo%20clásico.md) para conocer en detalle cada componente.
+
+ *
 
   
 

@@ -12,7 +12,7 @@ En caso de que querer trabajar con artículos con propiedades, se deberán habil
 
   
 
-Para ampliar información consulte el [siguiente Manual.](https://ayuda.ahora.es/erp/2026.03/ERP/Log%C3%ADstica%20-%20Gesti%C3%B3n%20de%20propiedades/Log%C3%ADstica%20-%20Tallas%20y%20Colores%20-%20Alta%20de%20art%C3%ADculos%20con%20propiedades/)
+Para ampliar información consulte el siguiente Manual.
 
   
 
@@ -42,3 +42,10 @@ Se activarán una serie de opciones configurables según la forma de trabajar.
 
  * NOTA: Desde la versión 4.4.2300 hotfix 20, para poder personalizar el orden mostrado de los lotes en las líneas de artículos, se ha añadido el procedimiento _pTPV_Articulos_Almacenes_Lotes_Personalizado_. Si éste devuelve _Return -2_ , saltará el procedimiento estándar
 
+ *
+
+Si desea ampliar información sobre trabajar con lotes puede [](http://videos.ahora.es/videos/36)consultar los siguientes artículos,
+
+\- LOTES
+
+\- PROPIEDADES

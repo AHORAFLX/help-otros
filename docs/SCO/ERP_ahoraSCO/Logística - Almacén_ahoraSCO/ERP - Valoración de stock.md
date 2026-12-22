@@ -26,31 +26,31 @@ Además de los filtros, en la pantalla podremos seleccionar opciones de agrupaci
 
 ![](../../../docs_assets/images/7m3PdwtmUV14cAuHCttszOjjgnlfWiaTwA.png)
 
-  * _Desglosado_ : mostrará todos los artículos sin realizar ningún tipo de agrupación.
+    * _Desglosado_ : mostrará todos los artículos sin realizar ningún tipo de agrupación.
 
 ![](../../../docs_assets/images/tHCd5gBaLUts0klbSFDDOPaElxtGUq602A.png)
 
-  * _Separado por familias_ : los artículos se muestran desglosados, una línea para cada artículo, pero agrupados por familia, con un subtotal por familia al cambiar esta.
+    * _Separado por familias_ : los artículos se muestran desglosados, una línea para cada artículo, pero agrupados por familia, con un subtotal por familia al cambiar esta.
 
 ![](../../../docs_assets/images/u8iLX7DquT0kDXyt0xUZNegDfno_R99mUg.png)
 
-  * _Agrupado por familias_ : valora el total de los artículos de la familia y muestra solo el valor de la familia, no hay desglose por artículo sino total por familia.
+    * _Agrupado por familias_ : valora el total de los artículos de la familia y muestra solo el valor de la familia, no hay desglose por artículo sino total por familia.
 
 ![](../../../docs_assets/images/rSkkct-PoP4CfMblj_FOOhlVHICzrmEkJg.png)
 
-  * _Separado por marcas_ : los artículos se muestran desglosados, una línea para cada artículo, pero agrupados por marca, con un subtotal por marca al cambiar esta.
+    * _Separado por marcas_ : los artículos se muestran desglosados, una línea para cada artículo, pero agrupados por marca, con un subtotal por marca al cambiar esta.
 
 ![](../../../docs_assets/images/3CsqV5Oir7Fm30y3QewK2Jbbkq-aV0-Rjg.png)
 
-  * _Agrupado por marcas_ : valora el total de los artículos de la marca y muestra solo el valor de la marca, no hay desglose por artículo sino total por marca.
+    * _Agrupado por marcas_ : valora el total de los artículos de la marca y muestra solo el valor de la marca, no hay desglose por artículo sino total por marca.
 
 ![](../../../docs_assets/images/dod_1HK4dCX4IFUD8UBVqL6jLVqLcSVvrQ.png)
 
-  * _Separado por marcas y familias_ : los artículos se muestran desglosados, una línea para cada artículo, pero agrupados por marca como primer nivel y familia como segundo, con un subtotal por marca y por familia al cambiar estas.
+    * _Separado por marcas y familias_ : los artículos se muestran desglosados, una línea para cada artículo, pero agrupados por marca como primer nivel y familia como segundo, con un subtotal por marca y por familia al cambiar estas.
 
 ![](../../../docs_assets/images/N0ft2010zoYJbDSnUzT9m7voavTYU_vsug.png)
 
-  * _Agrupado por marcas y familias_ : valora el total de los artículos de la marca y muestra solo el valor de la marca, no hay desglose por artículo sino total por marca.
+    * _Agrupado por marcas y familias_ : valora el total de los artículos de la marca y muestra solo el valor de la marca, no hay desglose por artículo sino total por marca.
 
 ![](../../../docs_assets/images/4Ii1B1sJ_AkVkzMKaTtJ23zfoa5QmJoUmw.png)
 

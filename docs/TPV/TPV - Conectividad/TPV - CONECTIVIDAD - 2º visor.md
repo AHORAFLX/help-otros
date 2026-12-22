@@ -9,8 +9,10 @@ Este dispositivo se conecta a través de puerto COM al PC o TPV y funciona como 
 ![](../../docs_assets/images/QH7jP9tb91DoCideuNUO6vletKDsN6zHKw.png)
 
   
-Prerrequisitos.
 
+```vb
+Prerrequisitos.
+```
 Desde el Hotfix 4.4.2300.4 1 se ha modificado el juego de instrucciones del visor para adoptar el estándar de comunicación de EPSON. Esta modificación era absolutamente necesaria para compatibilizar al máximo la visualización de la TPV con el uso de los visores más comunes del mercado.
 
 A partir de esta versión, por tanto, es necesario que el visor respete una serie de prerrequisitos:
@@ -45,17 +47,16 @@ Funcionamiento
 Cuando se inserten un artículo en la línea de ticket mediante lector de código de barras, búsqueda o inserción directa, en el visor aparece en un texto con la descripción, cantidad y precio del artículo. 
 
   
-![](../../docs_assets/images/S2hTJ5IgjuX5drDDPDiJdeobuxs_hxiOWw.png)
 
-Al cobrar aparece el total a cobrar.
+<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 50.0000%;"><img class="fr-fic fr-fil fr-dib" data-attachment="[object Object]" data-id="2043052699085" src="../../../docs_assets/images/S2hTJ5IgjuX5drDDPDiJdeobuxs_hxiOWw.png" style="width: 281px;"/></td><td style="width: 50.0000%;"><img class="fr-fil fr-dib" data-attachment="[object Object]" data-id="2043052699034" src="../../../docs_assets/images/nJaO_R-qWq2JU0SY_GEfiR5qoF7hXN6nsw.png" style="box-sizing: border-box; border: 0px; max-width: 100%; cursor: pointer; text-align: left; color: rgb(0, 0, 0); font-family: Calibri, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 298px;"/></td></tr></tbody></table>
 
-![](../../docs_assets/images/nJaO_R-qWq2JU0SY_GEfiR5qoF7hXN6nsw.png)
+ 
 
-![](../../docs_assets/images/RpGxnPs8y5WqATilpHcDLQ0qjAiK6b8fFw.png)
+<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 50%; vertical-align: top;"><span style="color: black;">Al cobrar aparece el total a cobrar.</span><br/><br/><img class="fr-fil fr-dib" data-attachment="[object Object]" data-id="2043052699485" src="../../../docs_assets/images/RpGxnPs8y5WqATilpHcDLQ0qjAiK6b8fFw.png" style='box-sizing: border-box; border: 0px; max-width: 100%; cursor: pointer; text-align: left; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: auto;'/></td><td style="width: 50%; vertical-align: top;"> P<span style="color: black;">or último una vez finalizada la venta aparece el total a devolver y el mensaje de despedida "Vuelva pronto".</span><img class="fr-dib" data-attachment="[object Object]" data-id="2043052699492" src="../../../docs_assets/images/cDuhSVDkXB1u033bT5ngXjhwZviBpu5GAw.png" style='box-sizing: border-box; border: 0px; max-width: 100%; cursor: pointer; text-align: left; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; width: 265px;'/> </td></tr></tbody></table>
 
-Por último una vez finalizada la venta aparece el total a devolver y el mensaje de despedida "Vuelva pronto".
+ 
 
-![](../../docs_assets/images/cDuhSVDkXB1u033bT5ngXjhwZviBpu5GAw.png)
+  
 
 Mensaje Visor
 
@@ -79,3 +80,5 @@ La visualización del mismo dependerá tanto de las acciones de finalización co
   * Al cerrar la aplicación o hacer logout el visor quedará en blanco. El mensaje sólo se mostrará cuando la TPV esté en ejecución.
 
  * NOTA : es importante tener en cuenta que la TPV ni controla el tamaño del mensaje, ni tiene incluida la funcionalidad de mostrarlo en varias líneas o hacer scroll del mismo. Será el usuario que defina el mensaje el que debe asegurar que se visualice correctamente en una sola línea del mismo.
+
+ *

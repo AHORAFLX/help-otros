@@ -10,8 +10,8 @@ Para poder subsanar este problema es obligatorio realizar el cierre de caja manu
 
     
     
-IMPORTANTE:
-Tampoco debe de existir ningún movimiento de caja con fecha posterior a la fecha del cierre de caja. Por tanto, este paso es imprescindible realizarlo antes de crear ventas, anticipos, movimientos manuales o cobro de efectos sobre la caja y apertura del ejercicio anterior.
+    IMPORTANTE:
+    Tampoco debe de existir ningún movimiento de caja con fecha posterior a la fecha del cierre de caja. Por tanto, este paso es imprescindible realizarlo antes de crear ventas, anticipos, movimientos manuales o cobro de efectos sobre la caja y apertura del ejercicio anterior.
 
   
 
@@ -58,9 +58,9 @@ En este nuevo cierre hay que indicar la fecha dentro del ejercicio contable de l
   
 
     
-
-NOTA:
-Si el cierre de caja no se ha realizado dentro del mismo ejercicio, el proceso venta y de cierre lo detectará en AHORA TPV y será necesario ejecutar desde esta ventana el cierre de caja, siendo obligatorio establecer la fecha de cierre en el Año de la apertura para que permita realizar y validar el cierre.
+    
+    NOTA:
+    Si el cierre de caja no se ha realizado dentro del mismo ejercicio, el proceso venta y de cierre lo detectará en AHORA TPV y será necesario ejecutar desde esta ventana el cierre de caja, siendo obligatorio establecer la fecha de cierre en el Año de la apertura para que permita realizar y validar el cierre.
 
   
 

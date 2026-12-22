@@ -57,9 +57,12 @@ El AHORA Servicio es necesario, ya que sirve como puente entre la API y Crystal 
 
 Para modificar aspectos de la impresión desde la TPV se pueden modificar desde el configurador de la caja, detallado en el [siguiente artículo](TPV%20-%20Listados-%20tickets%20y%20otros%20documentos.md).
 
+  
 
-NOTA:
-No recomendamos utilizar Crystal Reports para la impresión de tickets , ya que relentizará el cobro de 5 a 10 segundos, que es lo que tarda el sistema en imprimirlo y devolvérselo a la TPV.
+    
+    
+    NOTA:
+    No recomendamos utilizar Crystal Reports para la impresión de tickets , ya que relentizará el cobro de 5 a 10 segundos, que es lo que tarda el sistema en imprimirlo y devolvérselo a la TPV.
 
   
 
@@ -148,9 +151,9 @@ En ambos lugares se puede observar el campo "Estado"
 
 ![](../../docs_assets/images/44aeJR8_orCoOKiVc23uYEYIJviYXE0TQA.png)
     
-
-NOTA:
-En el apartado "estado de impresión" de la TPV, solo aparecerán los registros "pendientes" y "erróneos".
+    
+    NOTA:
+    En el apartado "estado de impresión" de la TPV, solo aparecerán los registros "pendientes" y "erróneos".
 
   
 
@@ -164,7 +167,7 @@ Si este campo se encuentra en estado "Pendiente" en la TPV, o "1" en base de dat
 
   
 
-El servicio es necesario para poder imprimir con crystal reports, para instalarlo, seguir las instrucciones del [artículo de instalación](https://ayuda.ahora.es/erp/2026.03/Herramientas%20de%20instalaci%C3%B3n/AHORA%20Install/AHORA%20Install%204.4.2400%20-%20Instalaci%C3%B3n/).
+El servicio es necesario para poder imprimir con crystal reports, para instalarlo, seguir las instrucciones del artículo de instalación.
 
   
 
@@ -180,9 +183,14 @@ Para iniciarlo, será suficiente con abrir la aplicación de servicios de Window
 
 El servicio no puede acceder a las impresiones que deban realizarse, si la base de datos a la que apunta no es la misma desde la que intentamos imprimir. 
 
+  
 
-IMPORTANTE:
-Es posible que el servicio esté apagado, pero en la ventana aparezca que sí lo está. Antes de descartar esta opción como posible causa, es recomendable actualizar la lista de servicios en caso de que se esté mostrando información incorrecta.
+  
+
+    
+    
+    IMPORTANTE:
+    Es posible que el servicio esté apagado, pero en la ventana aparezca que sí lo está. Antes de descartar esta opción como posible causa, es recomendable actualizar la lista de servicios en caso de que se esté mostrando información incorrecta.
 
   
 

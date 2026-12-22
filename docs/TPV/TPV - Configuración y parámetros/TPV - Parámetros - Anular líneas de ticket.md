@@ -12,6 +12,4 @@ Los parámetros se activan a través del menú de la aplicación AHORA ERP → C
 
   
 
-![](../../docs_assets/images/uD5hPZa8OOd_1ZqW28GZVrD6djXpDzffNg.png)
-
-También es posible activar o desactivar el parámetro desde el configurador de AHORA TPV Tiendacore.
+![](../../docs_assets/images/uD5hPZa8OOd_1ZqW28GZVrD6djXpDzffNg.png)También es posible activar o desactivar el parámetro desde el configurador de AHORA TPV Tiendacore.

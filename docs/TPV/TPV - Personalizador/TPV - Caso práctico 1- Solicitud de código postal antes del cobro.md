@@ -263,9 +263,7 @@ Antes de continuar, vamos a guardar el modelo, pues el paso siguiente implica ca
 
   
 
-Para finalizar la ventana necesitamos un botón de guardado y uno de cancelar la ventana. Para ello vamos a crear un nuevo Menú que contenga los botones. El proceso de Cancelar viene definido de forma estándar pero sí debemos crear un proceso de guardado del formulario personalizado. Primeramente necesitamos crear un Subproceso con las siguientes opciones:
-
-![](../../docs_assets/images/r5sFNFFsCJkgzUIKpr0yK5x3tgKSCRi-cg.png)
+Para finalizar la ventana necesitamos un botón de guardado y uno de cancelar la ventana. Para ello vamos a crear un nuevo Menú que contenga los botones. El proceso de Cancelar viene definido de forma estándar pero sí debemos crear un proceso de guardado del formulario personalizado. Primeramente necesitamos crear un Subproceso con las siguientes opciones:![](../../docs_assets/images/r5sFNFFsCJkgzUIKpr0yK5x3tgKSCRi-cg.png)
 
   
 
@@ -376,7 +374,7 @@ En la edición de subprocesos creamos uno con las siguientes opciones:
   * Tipo: Modelo (hace referencia a los modelos personalizados)
   * Descripción: Proceso de petición de código postal pre cobro
   * Descripción extendida: Proceso de petición de código postal pre cobro
-  * Modelo: seleccionar de la lista el modelo recién creado, 'Solicitud de código postal'.
+  * Modelo: seleccionar de la lista el modelo recién creado, 'Solicitud de código postal '.
 
   
 
@@ -456,6 +454,8 @@ Para poder probar esta nueva funcionalidad será necesario salir de Ahora TPV y 
 
   
 
+ *
+
   
 
 Cuando tengamos creada la ventana creada y estructurada a nivel de relaciones de procesos y subprocesos, necesitamos crear un procedimiento almacenado en la base de datos que se encargue de recoger los nuevos campos y los inserte en la tabla de tickets correspondiente: utilizaremos el nombre procedure que le hemos indicado al subproceso de guardar creado previamentepPers_GuardaCPTicketVenta
@@ -466,12 +466,14 @@ Cuando tengamos creada la ventana creada y estructurada a nivel de relaciones de
 
     
     
-```sql
+```vb
 IF OBJECT_ID('pPers_GuardaCPTicketVenta', 'P') IS NOT NULL
-
+```
       DROP PROCEDURE pPers_GuardaCPTicketVenta
     GO
     
+
+```sql
 CREATE PROCEDURE [dbo].[pPers_GuardaCPTicketVenta]
       @iXML xml,
       @oXML xml OUTPUT
@@ -552,6 +554,13 @@ CREATE PROCEDURE [dbo].[pPers_GuardaCPTicketVenta]
     
     zpermisos 'pPers_GuardaCPTicketVenta'
     GO
+    
+    ----------------------------------------------------------------------------------------------------------------------------------------------------------
+    ----------------------------------------------------------------------------------------------------------------------------------------------------------
+    ----------------------------------------------------------------------------------------------------------------------------------------------------------
+    ----------------------------------------------------------------------------------------------------------------------------------------------------------
+    ----------------------------------------------------------------------------------------------------------------------------------------------------------
+    
     
     DELETE FROM API_EXEC WHERE ProcName = 'pPers_GuardaCPTicketVenta'
     GO

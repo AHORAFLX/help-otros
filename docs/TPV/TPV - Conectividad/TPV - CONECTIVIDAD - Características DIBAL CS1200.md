@@ -10,15 +10,21 @@ Desde la versión 4.4.2400.16 y para proceder a la homologación de la Balanza p
 
  * IMPORTANTE: cuando trabajamos con balanza pc homologada es necesario ocultar el botón(ELIMINAR LÍNEA) para que únicamente se permita su anulación.
 
+ *
+
 ![](../../docs_assets/images/nh-hkdwQzDUgWGuPRg6gjFtgSH5JCl0uQQ.png)
 
 A continuación se explica la funcionalidad de Balanza pc DIBAL y se visualiza un ejemplo de pesaje y uso de tara.
 
  * NOTA: Antes de iniciar AHORA TPV es necesario asegurarse de que el conector ScaleConnector se encuentra en ejecución, se recomienda definir su ejecución al inicio de la sesión de Windows.
 
+ *
+
 Después de haber dado de alta una balanza DIBAL PC, se procede a realizar la venta de artículos y pesado de los mismos.
 
  * NOTA: Si quieres averiguar como dar de alta y configurar una balanza, consulta el siguiente artículo.[TPV - CONECTIVIDAD - Balanzas](TPV%20-%20CONECTIVIDAD%20-%20Balanzas.md)
+
+ *
 
 En el siguiente vídeo se puede ver de forma rápida el funcionamiento de la balanza. 
 
@@ -45,6 +51,8 @@ Al seleccionar el artículo se abre la gestión de líneas y se observa que apar
 ![](../../docs_assets/images/jljCFosvFQQC-EN2B6j4ZE74ZHbC9qLX0A.png)
 
  * NOTA: Estos botones aparecen si el artículo es susceptible de ser pesado (si está asociado a una sección de la balanza).
+
+ *
 
 Para realizar un pesado del artículo, coloca el artículo en el plato de la balanza y pulsa pesar, de forma automática se visualiza en la barra metrológica el peso del artículo.
 

@@ -45,13 +45,16 @@ En caso de que la ruta de PATH_ACTUALIZACION sea una ruta de red, el servidor en
 
   
 
+```vb
 AhoraTPV.zip
-
+```
 También es posible que el fichero AhoraTPV.zip incluido en PATH_ACTUALIZACION(carpeta TPV) no esté actualizado o sea erróneo. La API, al solicitarle el fichero para la actualización, descomprime la carpeta y verifica la versión del ejecutable. 
 
   
 
  * ATENCIÓN : si se utiliza el actualizador para pasar entre hotfixes, en lugar de aplicar el hotfix desde AHORA Install , los ficheros no se desplegarán y habrá que hacerlo manualmente.
+
+ *
 
 Si este ejecutable no está versionado o es de otra versión diferente a la esperada, dará error en la descarga. 
 

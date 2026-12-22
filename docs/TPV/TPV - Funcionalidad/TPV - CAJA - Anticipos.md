@@ -60,7 +60,7 @@ La opción 'Generar anticipo' despliega un formulario donde cumplimentar los dat
 
   
 
-![](../../docs_assets/images/XTNd2XyO2rOdhACLFbx4Taesc8LKB1hbnw.png)  
+![](../../docs_assets/images/eN97Ak0xARuJXEzL2N0mr1ebgk-wZbtalg.png)
 
   
 
@@ -72,6 +72,7 @@ La opción 'Generar anticipo' despliega un formulario donde cumplimentar los dat
   * Contacto: contacto del cliente que entrega el anticipo.
   * Forma de pago: forma de pago del anticipo. No tiene porqué que coincidir con la forma del pago del cliente, pues éste puede, por ejemplo, tener una forma de pago a crédito y querer abonar el anticipo en contado.
   * Importe: importe del anticipo.
+  * Generar Factura: Al marcarlo aparecerá un desplegable para seleccionar el IVA. En los anticipos no se asignará a la factura si este tiene un IVA diferente al ticket.
 
   
 
@@ -162,3 +163,5 @@ Al pulsar la opción Ver anticipo, el modelo o ventana de anticipo presenta el s
 ![](../../docs_assets/images/6pyloYI25l5uGaibYV1Dp2kffSInwwOeNw.png)
 
  * Nota:_La opción de Imprimir del histórico solo podrá utilizarse cuando el estado sea GENERADO (0), ya que no tiene sentido reimprimir un anticipo ya consumido._
+
+ *

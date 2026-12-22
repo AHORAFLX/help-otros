@@ -42,6 +42,7 @@ El primer concepto que hay que tener claro es que NOcreamos como tal ninguna bas
 
 Veamos un ejemplo de cómo crear una tabla de clientes o cuentas en la base de datos del dispositivo móvil. Lo primero es tener un objeto ya creado por ejemplo Cuentas y asignarle una vista como la que hay a continuación:
 
+`
 
 ```sql
 select clientes_datos.IdCliente,clientes_datos.IdCliente as Codigo, Cliente, NumTelefono AS Telefono, NumFax AS Fax, E_Mail AS Mail, Web, Bloqueado as Bloq,Nivel,Padre,RazonSocial, MiCod, NIF, IdDelegacion, IdLista, FormaPago, Descuento, ProntoPago, NSerie, Direccion, Ciudad, Provincia, CodPostal, Pais, Extension, NumFax, CC.IdEmpleado , clientes_datos.FechaAlta, pers_NumEfectos.NumEfectos,
@@ -53,6 +54,7 @@ inner join Clientes_Datos_Comerciales CC on Clientes_Datos.IdCliente=CC.IdClient
 left join pers_NumEfectos on Clientes_Datos.idcliente=pers_NumEfectos.idcliente  
 where Clientes_Datos.IdTipo In (0,1) And Clientes_Datos.Bloqueado=0
 
+`
 ```
 
 Básicamente indicamos que campos queremos de la tabla de clientes, le hemos añadido además el número de efectos de pago que tiene pendientes como un campo de la propia tabla de clientes y tres campos numéricos inexistentes (regnuevo, regmodificado y regborrado) que me permitan controlar si he añadido un nuevo cliente, si lo he modificado o si lo he borrado. Además estoy excluyendo los clientes bloqueados.
@@ -112,7 +114,8 @@ saveForm(ev,cllBck)
 guarda el contenido del formulario
 
   * ev: evento que provocó el guardado (variable de sistema event)
-  * cllBck: función opcional a la que podemos llamar si el saveForm devuelve true insertReturn(lObjeto,lWhere)
+  * cllBck: función opcional a la que podemos llamar si el saveForm devuelve true __
+insertReturn(lObjeto,lWhere)
 
 Se utiliza en conjunto con la función saveForm. Si es un registro nuevo va a la página anterior si no irá al view correspondiente a la edición.
 
@@ -124,14 +127,14 @@ deleteForm
 borra el objeto cargado y en consecuencia el registro de la tabla.
 
   * ev: evento que provocó el guardado
-  * cllBck: función opcional a la que podemos llamar si el deleteForm devuelve true
+  * cllBck: función opcional a la que podemos llamar si el deleteForm devuelve true __
 
 setSQLDef (ahofield,maxSql,nullValue)
 
 establece el valor en el campo indicado buscando un máximo basádose en una SQL que le indiquemos
 
   * ahofield: campo sobre el que actual
-  * maxSql: _Cadena SQL para obtener el máximo_
+  * maxSql: Cadena SQL para obtener el máximo __
   * nullValue : Valor opcional en el caso de que la consulta anterior vuelva nulo.
 
 setDefault(ahofield,valueID, defValue)
@@ -139,40 +142,41 @@ setDefault(ahofield,valueID, defValue)
 establece el valor en el campo indicado basandose en los defaults que se le hayan pasado a la pantalla en la llamada.
 
   * ahofield: campo sobre el que actual
-  * valueID: _campo pasado como default del que quiero obtener el valor_
-  * defValue: _valor alternativo en el caso de que el default sea nulo._
+  * valueID: campo pasado como default del que quiero obtener el valor __
+  * defValue:__ valor alternativo en el caso de que el default sea nulo.
 
 setMax (ahofield,valueSQL,filterSQL)
 
 calcula el maximo id
 
   * ahofield: campo sobre el que actual
-  * valueSQL: _campo sobre el que tiene que leer y obtener el valor +1_
-  * filterSQL:_permite añadir un where opcional al cálculo del máximo._
+  * valueSQL: campo sobre el que tiene que leer y obtener el valor +1 __
+  * filterSQL:__ permite añadir un where opcional al cálculo del máximo.
 
 setValue(ahofield,value)
 
 establece el valor indicado en el campo indicado
 
   * ahofield: campo sobre el que actual
-  * value: _valor a establecer_
+  * value: valor a establecer __
 
 loadF3(objeto,[whereObj],[lTemp])
 
 Abre una pantalla de busqueda y selección
 
   * Objeto: objeto que queremos abrir
-  * whereObj: _filtro con la condición_
-  * lTemp : _Nombre de la plantilla a cargar._  
+  * whereObj: filtro con la condición __
+  * lTemp : Nombre de la plantilla a cargar._  
+_
 
 deleteTouchStart(object,where,el,ev)
 
 Elimina un elemento manteniendo pulsado el boton o la línea.
 
   * Objeto: objeto que queremos borrar
-  * where: _filtro con la condición_
-  * el: _elemento sobre el que se realiza la acción (this)_
-  * ev: _evento que lo dispara (event)_
+  * where: filtro con la condición __
+  * el: elemento sobre el que se realiza la acción (this)__
+  * ev: evento que lo dispara (event)__
 
 getDate()
 
@@ -196,23 +200,26 @@ Realiza consultas sobre la base de datos.
 
 Ej:
 
-```javascript
-function DameIdClienteProyecto(idproyecto) {
-  var consulta = "select idcliente from Proyectos where idproyecto = " + idproyecto;
-  LeeTabla(consulta, DameIdClienteProyectoRet);
-}
+_functionDameIdClienteProyecto(idproyecto){_  
+_var consulta = \"select idcliente from Proyectos where idproyecto = \" + idproyecto;_  
+_LeeTabla(consulta,DameIdClienteProyectoRet)_
 
-function DameIdClienteProyectoRet(tx, results) {
-  var len = results.rows.length;
+_}_
 
-  if (len > 0) {
-    var idcliente = results.rows.item(0).idcliente;
-    alert(idcliente);
-  } else {
-    alert('No se ha encontrado el cliente');
-  }
-}
+  
+_functionDameIdClienteProyectoRet(tx, results){_  
+  
+_var len=results.rows.length;  
+  
+```vb
+if(len>0){
 ```
+var idcliente = results.rows.item(0).idcliente;   
+alert(idcliente); }_  
+_else{_  
+_alert('No se ha encontrado el cliente');  
+} _  
+ _}_
 
 ExecuteSQL(consulta,querySuccess,queryFail)
 
@@ -359,8 +366,8 @@ Seleccionaremos el objeto Inicio y el modo menú. Agregaremos un título y compl
 
 Este contenido donde básicamente utilizamos la función NavigateTo
 
+`
 
-```html
 <li onclick=\"navigateTo('grid','Pers_Pedido')\"><span class=\"km-icon km-cart\"></span>Pedidos</li>
 
 <li onclick=\"navigateTo('grid','Cuenta','nivel=\\'0\\'','gridClientes',null,null,'nivel=0')\"><span class=\"km-icon km-contacts\"></span>Clientes</li>
@@ -371,7 +378,7 @@ Este contenido donde básicamente utilizamos la función NavigateTo
 
 <li onclick=\"navigateTo('grid','Pers_Stock')\"><span class=\"km-icon km-play\"></span>Stock</li>
 
-```
+`
 
 Produce el siguiente resultado:
 
@@ -384,7 +391,8 @@ Podemos diseñar un panel de inicio para cuando arranque nuestro App. Para ello 
 
 Este contenido donde básicamente utilizamos la función NavigateTo
 
-```html
+`
+
 <div style=\"width:75%;max-width:400px;margin:0 auto;margin-top:5em;text-align:center;\">
 
 <img onclick=\"navigateTo('grid','Pers_Pedido')\" style=\"text-align:center;height:75px;\" src=\"data:image/png;base64,
@@ -407,14 +415,13 @@ Marcadoimagenbase64\"/>
 
 <div>
 
-```
+`
 
 Para las imágenes utilizamos su definición en base64, para ello podemos utilizar webs como <http://www.base64-image.de/> donde subimos la imagen y nos dan la definición base64 de esta.
 
 El resultado sería el que se muestra a continuación:
 
-
-
+  
 ![](../../../docs_assets/images/ZbWpwk3jEGcLC-f01Lh56t03KP1zVz4OeA.png)
 
 ### Grids
@@ -423,9 +430,7 @@ Podemos diseñar grids para los objetos que queramos seleccionaremos el objeto e
 
 Este contenido donde básicamente utilizamos la función NavigateTo
 
-```html
 <li onclick=\"navigateTo('view','Cuenta','IdCliente=\\\'{idcliente}\\\'','viewClientes')\">{cliente} ({idcliente})</li>
-```
 
 En este caso estamos indicando que cuando se haga click navegue a la plantilla viewClientes. ya que podríamos tener varias plantillas de visualización distintas.
 
@@ -455,42 +460,75 @@ Este contenido donde básicamente utilizamos la función navigateTo y los marcad
   * Los de tipo Fecha:{FechaAlta|date:formato}
   * Los de tipo Decimal:{Importe|decimal:Numero de decimales}
 
-```html
+`
+
 <ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
-  <li style=\"text-align:right;\">
-    <img style=\"float:left\" src=\"data:image/png;base64,Imagen en base64\"/>
-    <span style=\"font-size:1.5em;float:none;\"> {IdCliente} {Cliente}</span>
-  </li>
-  <li>
-    <label>{RazonSocial}</label><span>{NIF}</span>
-  </li>
-  <li>
-    <label>Teléfono</label><span><a href=\"tel:{Telefono}\">{Telefono}</a></span>
-  </li>
-  <li>
-    <label>E-Mail</label><span><a href=\"mailto:{Mail}\">{Mail}</a></span>
-  </li>
-  <li>
-    <label>Dirección</label><span><a href=\"http://maps.google.es/maps?q={Direccion}\">{Direccion}</a></span>
-  </li>
-  <li>
-    <label>Población</label><span>{Ciudad}</span>
-  </li>
-  <li>
-    <label>C.P.</label><span>{CodPostal}</span>
-  </li>
-  <li>
-    <label>Recargo Equivalencia</label><span>{RecEquivalencia|bool:Sí,No}</span>
-  </li>
+
+<li style=\"text-align:right;\">
+
+<img style=\"float:left\" src=\"data:image/png;base64,Imagen en base64\"/>
+
+<span style=\"font-size:1.5em;float:none;\"> {IdCliente} {Cliente}</span>
+
+</li>
+
+<li>
+
+<label>{RazonSocial}</label><span>{NIF}</span>
+
+</li>
+
+<li>
+
+<label>Teléfono</label><span><a href=\"tel:{Telefono}\">{Telefono}</a></span>
+
+</li>
+
+<li>
+
+<label>E-Mail</label><span><a href=\"mailto:{Mail}\">{Mail}</a></span>
+
+</li>
+
+<li>
+
+<label>Dirección</label><span><a href=\"http://maps.google.es/maps?q={Direccion}\">{Direccion}</a></span>
+
+</li>
+
+<li>
+
+<label>Población</label><span>{Ciudad}</span>
+
+</li>
+
+<li>
+
+<label>C.P.</label><span>{CodPostal}</span>
+
+</li>
+
+<li>
+
+<label>Recargo Equivalencia</label><span>{RecEquivalencia|bool:Sí,No}</span>
+
+</li>
+
 </ul>
 
 <ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
-  <li onclick=\"navigateTo('grid','Cuenta','padre=\\'{idcliente}\\'','gridPlantas',null,null,'Padre={IdCliente}|nivel=1')\">Plantas<span class=\"km-icon km-globe\"></span></li>
-  <li onclick=\"navigateTo('grid','Contacto','idcliente=\\'{idcliente}\\'',null,null,null,'IdCliente={IdCliente}')\">Contactos<span class=\"km-icon km-contacts\"></span></li>
-  <li onclick=\"navigateTo('grid','Pers_Efecto','idcliente=\\'{idcliente}\\' and sustituido=0','gridEfectos',null,null,'IdCliente={IdCliente}')\">Efectos<span class=\"km-icon km-organize\"></span></li>
-  <li onclick=\"navigateTo('grid','Pers_Pedido','idcliente=\\'{idcliente}\\'','gridPedidos',null,null,'IdCliente={IdCliente}')\">Pedidos<span class=\"km-icon km-cart\"></span></li>
+
+<li onclick=\"navigateTo('grid','Cuenta','padre=\\'{idcliente}\\'','gridPlantas',null,null,'Padre={IdCliente}|nivel=1')\">Plantas<span class=\"km-icon km-globe\"></span></li>
+
+<li onclick=\"navigateTo('grid','Contacto','idcliente=\\'{idcliente}\\'',null,null,null,'IdCliente={IdCliente}')\">Contactos<span class=\"km-icon km-contacts\"></span></li>
+
+<li onclick=\"navigateTo('grid','Pers_Efecto','idcliente=\\'{idcliente}\\' and sustituido=0','gridEfectos',null,null,'IdCliente={IdCliente}')\">Efectos<span class=\"km-icon km-organize\"></span></li>
+
+<li onclick=\"navigateTo('grid','Pers_Pedido','idcliente=\\'{idcliente}\\'','gridPedidos',null,null,'IdCliente={IdCliente}')\">Pedidos<span class=\"km-icon km-cart\"></span> </li>
+
 </ul>
-```
+
+`
 
 Recordar que los filtro si son alfanumericos deben ir entre comitas (‘) y escapados con una barra (\\\’).
 
@@ -501,9 +539,11 @@ El resultado sería el que se muestra a continuación:
 
 En este caso ademas hemos añadido un botón para ir a la pantalla de edición rellenando el campo botonera con el sigueinte valor:
 
-```html
+`
+
 <a href=\"#\" class=\"km-button\" onclick=\"event.preventDefault();navigateTo('edit','Cuenta','Idcliente=\\'{IdCliente}\\'','editCuenta')\"><span class=\"km-icon km-edit\"></span></a>
-```
+
+`
 
 Nota : Event.preventDefault evita que se dispare la opción href tras la ejecución del onclick
 
@@ -525,73 +565,135 @@ Utilizaremos los distinstos tipos de inputs de HTML5 para diseñar el formulario
   * Class: Indicar la clase del fichero de estilos css
   * Style: Para indicar un estilo fijo
 
-```html
+`
+
 <form>
-  <ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
-    <li>
-      <label>Nombre
-        <input type=\"text\" data-ahofield=\"Cliente\" value=\"{Cliente}\" required />
-      </label>
-    </li>
-    <li>
-      <label>Razón Social
-        <input type=\"text\" data-ahofield=\"RazonSocial\" value=\"{RazonSocial}\" required />
-      </label>
-    </li>
-    <li>
-      <label>Dirección
-        <input type=\"text\" data-ahofield=\"Direccion\" value=\"{Direccion}\" required />
-      </label>
-    </li>
-    <li>
-      <label>Población
-        <input type=\"text\" data-ahofield=\"Ciudad\" value=\"{Ciudad}\" required />
-      </label>
-    </li>
-    <li>
-      <label>CP
-        <input type=\"number\" data-ahofield=\"CodPostal\" value=\"{CodPostal}\" required />
-      </label>
-    </li>
-    <li>
-      <label>NIF
-        <input type=\"text\" data-ahofield=\"NIF\" value=\"{NIF}\" required />
-      </label>
-    </li>
-    <li>
-      <label>Teléfono
-        <input type=\"text\" data-ahofield=\"Telefono\" value=\"{Telefono}\" required />
-      </label>
-    </li>
-    <li>
-      <label>E-Mail
-        <input type=\"text\" data-ahofield=\"Mail\" value=\"{Mail}\" required />
-      </label>
-    </li>
-    <li>
-      <label>Recargo de equivalencia
-        <input type=\"checkbox\" data-ahofield=\"RecEquivalencia\" {RecEquivalencia|bool:checked} class=\"km-icon km-check\" />
-      </label>
-    </li>
-  </ul>
 
-  <ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
-    <li style=\"text-align:center\">
-      <button onclick=\"saveForm(event,function(){keyopen}insertReturn('Cuenta','IdCliente=\\'' + $('[data-ahofield=\\'IdCliente\\']').val()+'\\''){keyclose})\" class=\"km-button\" title=\"Guardar\"><span class=\"km-icon icon-save km-notext\"></span></button>
-      <button onclick=\"deleteForm(event)\" class=\"km-button\" title=\"Delete\"><span class=\"km-icon km-delete km-notext\"></span></button>
-    </li>
-  </ul>
+<ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
 
-  <div style=\"display:none\">
-    <input type=\"text\" data-ahofield=\"Padre\" data-ahodef=\"setDefault('Padre','Padre')\" value=\"{Padre}\" readonly />
-    <input type=\"text\" data-ahofield=\"IdCliente\" data-ahodef=\"setMax('IdCliente','IdCliente')\" value=\"{IdCliente}\" readonly />
-    <input type=\"number\" data-ahofield=\"regnuevo\" data-ahodef=\"setValue('regnuevo',1)\" value=\"{regnuevo}\" />
-    <input type=\"number\" data-ahofield=\"regmodificado\" data-ahodef=\"setValue('regmodificado',1)\" value=\"1\" />
-    <input type=\"text\" data-ahofield=\"nivel\" data-ahodef=\"setDefault('nivel','nivel',0)\" value=\"{nivel}\" />
-    <input type=\"date\" data-ahofield=\"fechaalta\" data-ahodef=\"setValue('fechaalta',dameFecha())\" value=\"{fechaalta}\" />
-  </div>
+<li>
+
+<label>Nombre
+
+<input type=\"text\" data-ahofield=\"Cliente\" value=\"{Cliente}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Razón Social
+
+<input type=\"text\" data-ahofield=\"RazonSocial\" value=\"{RazonSocial}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Dirección
+
+<input type=\"text\" data-ahofield=\"Direccion\" value=\"{Direccion}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Población
+
+<input type=\"text\" data-ahofield=\"Ciudad\" value=\"{Ciudad}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>CP
+
+<input type=\"number\" data-ahofield=\"CodPostal\" value=\"{CodPostal}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>NIF
+
+<input type=\"text\" data-ahofield=\"NIF\" value=\"{NIF}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Teléfono
+
+<input type=\"text\" data-ahofield=\"Telefono\" value=\"{Telefono}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>E-Mail
+
+<input type=\"text\" data-ahofield=\"Mail\" value=\"{Mail}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Recargo de equivalencia
+
+<input type=\"checkbox\" data-ahofield=\"RecEquivalencia\" {RecEquivalencia|bool:checked} class=\"km-icon km-check\" />
+
+</label>
+
+</li>
+
+</ul>
+
+<ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
+
+<li style=\"text-align:center\" >
+
+<button onclick=\"saveForm(event,function(){keyopen}insertReturn('Cuenta','IdCliente=\\'' + $('[data-ahofield=\\'IdCliente\\']').val()+'\\''){keyclose})\" class=\"km-button\" title=\"Guardar\" ><span class=\"km-icon icon-save km-notext\"></span></button>
+
+<button onclick=\"deleteForm(event)\" class=\"km-button\" title=\"Delete\"><span class=\"km-icon km-delete km-notext\"></span></button>
+
+</li>
+
+</ul>
+
+<div style=\"display:none\">
+
+<input type=\"text\" data-ahofield=\"Padre\" data-ahodef=\"setDefault('Padre','Padre')\" value=\"{Padre}\" readonly />
+
+<input type=\"text\" data-ahofield=\"IdCliente\" data-ahodef=\"setMax('IdCliente','IdCliente')\" value=\"{IdCliente}\" readonly />
+
+<input type=\"number\" data-ahofield=\"regnuevo\" data-ahodef=\"setValue('regnuevo',1)\" value=\"{regnuevo}\" />
+
+<input type=\"number\" data-ahofield=\"regmodificado\" data-ahodef=\"setValue('regmodificado',1)\" value=\"1\" />
+
+<input type=\"text\" data-ahofield=\"nivel\" data-ahodef=\"setDefault('nivel','nivel',0)\" value=\"{nivel}\" />
+
+<input type=\"date\" data-ahofield=\"fechaalta\" data-ahodef=\"setValue('fechaalta',dameFecha())\" value=\"{fechaalta}\" />
+
+</div>
+
 </form>
-```
+
+`
 
 Nota : Recordar que los filtro si son alfanumericos deben ir entre comitas (‘) y escapados con una barra (\\\’).
 
@@ -604,72 +706,123 @@ El resultado sería el que se muestra a continuación:
 
 Veamos otro ejemplo:
 
-```html
+`
+
 <form>
-  <ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
-    <li>
-      <label>Cliente
-        <input type=\"text\" id=\"Cliente\" onclick=\"loadF3('Cuenta','nivel=0')\" data-ahofield=\"Cliente\" value=\"{Cliente}\" required onkeydown=\"event.preventDefault();\" />
-      </label>
-    </li>
-    <li>
-      <label>Planta
-        <input type=\"text\" id=\"Planta\" onclick=\"loadF3('Cuenta','padre=\\''+$('#IdCliente').val()+'\\'')\" data-ahofield=\"Planta\" value=\"{Planta}\" onkeydown=\"event.preventDefault();\" />
-      </label>
-    </li>
-    <li>
-      <label>Observaciones
-        <input type=\"text\" data-ahofield=\"Observaciones\" value=\"{Observaciones}\" />
-      </label>
-    </li>
-    <li>
-      <label>Descuento
-        <input type=\"number\" id=\"Descuento\" data-ahofield=\"Descuento\" value=\"{Descuento}\" required />
-      </label>
-    </li>
+
+<ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
+
+<li>
+
+<label>Cliente
+
+<input type=\"text\" id=\"Cliente\" onclick=\"loadF3('Cuenta','nivel=0')\" data-ahofield=\"Cliente\" value=\"{Cliente}\" required onkeydown=\"event.preventDefault();\" />
+
+</label>
 
 </li>
 
-    <li>
-      <label>Pronto Pago
-        <input type=\"number\" Id=\"ProntoPago\" data-ahofield=\"ProntoPago\" value=\"{ProntoPago}\" required />
-      </label>
-    </li>
-    <li>
-      <label>Fecha
-        <input type=\"date\" data-ahofield=\"Fecha\" value=\"{Fecha|date:YYYY-MM-DD}\" data-ahodef=\"setValue('Fecha',dameFecha())\" required />
-      </label>
-    </li>
-    <li>
-      <label>Nº Pedido Cli
-        <input type=\"number\" data-ahofield=\"IdPedidoCli\" value=\"{IdPedidoCli}\" />
-      </label>
-    </li>
-    <li>
-      <label>Serie
-        <select id=\"SeriePedido\" data-ahofield=\"SeriePedido\" data-ahosql=\"select Descrip, SerieFactura from series order by descrip\" value=\"{SeriePedido}\" data-ahodef=\"setValue('SeriePedido','0')\"\" required />
-      </label>
-    </li>
-    <li>
-      <label>Forma de Pago
-        <select id=\"FormaPago\" data-ahofield=\"FormaPago\" data-ahosql=\"select descrip,idFormaPago from formas_Pago order by descrip\" value=\"{FormaPago}\" required />
-      </label>
-    </li>
-  </ul>
+<li>
 
-  <ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
-    <li>
-      <button onclick=\"saveForm(event,function(){keyopen}insertReturn('Pers_Pedido','IdPedido=' + $('[data-ahofield=\\'IdPedido\\']').val()){keyclose})\" class=\"km-button\" title=\"Guardar\" style=\"float:right;\"><span class=\"km-icon icon-save km-notext\"></span></button>
-      <button onclick=\"saveForm(event)\" class=\"km-button\" title=\"Delete\" style=\"float:left;\"><span class=\"km-icon km-delete km-notext\"></span></button>
-    </li>
-  </ul>
+<label>Planta
+
+<input type=\"text\" id=\"Planta\" onclick=\"loadF3('Cuenta','padre=\\''+$('#IdCliente').val()+'\\'')\" data-ahofield=\"Planta\" value=\"{Planta}\" onkeydown=\"event.preventDefault();\" />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Observaciones
+
+<input type=\"text\" data-ahofield=\"Observaciones\" value=\"{Observaciones}\" />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Descuento
+
+<input type=\"number\" id=\"Descuento\" data-ahofield=\"Descuento\" value=\"{Descuento}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Pronto Pago
+
+<input type=\"number\" Id=\"ProntoPago\" data-ahofield=\"ProntoPago\" value=\"{ProntoPago}\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Fecha
+
+<input type=\"date\" data-ahofield=\"Fecha\" value=\"{Fecha|date:YYYY-MM-DD}\" data-ahodef=\"setValue('Fecha',dameFecha())\" required />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Nº Pedido Cli
+
+<input type=\"number\" data-ahofield=\"IdPedidoCli\" value=\"{IdPedidoCli}\" />
+
+</label>
+
+</li>
+
+<li>
+
+<label>Serie
+
+<select id=\"SeriePedido\" data-ahofield=\"SeriePedido\" data-ahosql=\"select Descrip, SerieFactura from series order by descrip\" value=\"{SeriePedido}\" data-ahodef=\"setValue('SeriePedido','0')\"\" required />
+
+</label>
+
+</li>
+
+<li >
+
+<label>Forma de Pago
+
+<select id=\"FormaPago\" data-ahofield=\"FormaPago\" data-ahosql=\"select descrip,idFormaPago from formas_Pago order by descrip\" value=\"{FormaPago}\" required />
+
+</label>
+
+</li>
+
+</ul>
+
+<ul data-role=\"listview\" data-style=\"inset\" class=\"km-widget km-listview km-list km-listinset\">
+
+<li >
+
+<button onclick=\"saveForm(event,function(){keyopen}insertReturn('Pers_Pedido','IdPedido=' + $('[data-ahofield=\\'IdPedido\\']').val()){keyclose})\" class=\"km-button\" title=\"Guardar\" style=\"float:right;\" ><span class=\"km-icon icon-save km-notext\"></span></button>
+
+<button onclick=\"saveForm(event)\" class=\"km-button\" title=\"Delete\" style=\"float:left;\"><span class=\"km-icon km-delete km-notext\"></span></button>
+
 </form>
 
 <input id=\"IdPedido\" style=\"display:none;\" type=\"text\" data-ahofield=\"IdPedido\" data-ahodef=\"setMax('IdPedido','IdPedido')\" value=\"{IdPedido}\" readonly required />
+
 <input id=\"IdCliente\" style=\"display:none;\" type=\"text\" data-ahofield=\"IdCliente\" value=\"{IdCliente}\" required />
+
 <input id=\"IdPlanta\" style=\"display:none;\" type=\"text\" data-ahofield=\"IdPlanta\" value=\"{IdPlanta}\" />
+
 <input id=\"IdPlanta\" style=\"display:none;\" type=\"text\" data-ahofield=\"IdLista\" value=\"{IdLista}\" data-ahodef=\"setValue('IdLista','100')\" />
-```
+
+`
 
 Su resultado sería:
 
@@ -684,9 +837,11 @@ Como hemos visto en el punto anterior, es interesante poder diseñar pantallas e
 
 Al crearlo indicaremos el objeto que queramos, el modo buscador, agregaremos un título y completaremos la plantilla HTML con un contenido.
 
-```html
+`
+
 <li onclick=\"funSetClientePlanta('{IdCliente}','{Cliente}','{nivel}','{FormaPago}','{Descuento}','{ProntoPago}')\">{Cliente} ({IdCliente})</li>
-```
+
+`
 
 Este contenido tiene una función personalizada que me permite hacer cosas a la hora de seleccionar un cliente. En este caso quiero pasarle a mi función distintos campos del cliente para que pueda pegarlos en el formulario. En el siguiente punto veremos donde podemos definir nuestra función personalizada.
 
@@ -698,27 +853,48 @@ Para ello en el apartado de cabeceras y código crearemos una entrada nueva indi
 
 EL contenido de la función funSetClientePlanta pega los campos que se le pasan en el formulario que está activo y luego cierrra la ventana modal.
 
-```javascript
+`
+
 <script>
-// PEDIDOS
+
+//PEDIDOS
+
+```vb
 function funSetClientePlanta(IdCliente,Cliente,nivel,FormaPago,Descuento,ProntoPago){
-  if (nivel != 1){
-    $('#IdCliente').val(IdCliente);
-    $('#Cliente').val(Cliente);
-  } else {
-    $('#IdPlanta').val(IdCliente);
-    $('#Planta').val(Cliente);
-  }
-
-  $('#FormaPago').val(FormaPago);
-  $('#Descuento').val(Descuento);
-  $('#ProntoPago').val(ProntoPago);
-
-  // cerramos la ventana modal que se llama popover-people
-  $(\"#popover-people\").data(\"kendoMobilePopOver\").close();
-}
-</script>
+if (nivel!=1){
 ```
+$('#IdCliente').val(IdCliente);
+
+$('#Cliente').val(Cliente);
+
+}
+
+```vb
+else
+```
+{
+
+$('#IdPlanta').val(IdCliente);
+
+$('#Planta').val(Cliente);
+
+}
+
+$('#FormaPago').val(FormaPago);
+
+$('#Descuento').val(Descuento);
+
+$('#ProntoPago').val(ProntoPago);
+
+//cerramos la ventana modal que se llama popover-people
+
+$(\"#popover-people\").data(\"kendoMobilePopOver\").close();
+
+}
+
+</script>
+
+`
 
 Existe también la opción de personalizar el final de la sincronización. Para ello deberemos indicar como nombre de la página sincronizar.html y la función debe llamarse persAfterSync , que se ejecutará si la sincronización ha finalizado con éxito.
 
@@ -728,23 +904,39 @@ Existe también persBeforeSend que se ejecuta antes de enviar los datos
 
 Existe también persAfterSend que se ejecuta después de enviar los datos. En el ejemplo a continuación borramos una serie de tablas una vez completado el envío.
 
-```javascript
+`
+
 <script>
+
+```vb
 function persAfterSync(completa)
+```
 {
-  // despues de cada sincronización
+
+//despues de cada sincronización
+
 }
 
 // cuando termina de enviar datos si ha funcionado se ejecuta persAfterSend()
+
+```vb
 function persAfterSend()
-{
-  EjecutaSQL('delete from pedidos_lineas');
-  EjecutaSQL('delete from pedidos');
-  EjecutaSQL('delete from efectos where regnuevo<>0 and regmodificado<>0');
-  EjecutaSQL('delete from cuentas where regnuevo<>0');
-}
-</script>
 ```
+{
+
+EjecutaSQL('delete from pedidos_lineas');
+
+EjecutaSQL('delete from pedidos');
+
+EjecutaSQL('delete from efectos where regnuevo<>0 and regmodificado<>0');
+
+EjecutaSQL('delete from cuentas where regnuevo<>0');
+
+}
+
+</script>
+
+`
 
 ### Plantillas de impresión
 
@@ -760,26 +952,30 @@ Básicamente deberemos indicar que información de que tablas queremos devolver,
 
 Para ello indicaremos:
 
-- App: Identificador de la aplicación
-- Orden: Orden en que se realiza la sincronización
-- SQL: Instrucción SQL sobre la base de datos del App
-- Tabla: Nombre de la tabla temporal resultante
-- Stored Fin: Nombre de la Stored procedure que se ejecutará una vez finalizado todo el proceso de sincronización.
+  * App: Identificador de la aplicación
+  * Orden: Orden en que se realiza la sincronización
+  * SQL: Instrucción SQL sobre la base de datos del App
+  * Tabla: Nombre de la tabla temporal resultante
+  * Stored Fin: Nombre de la Stored procedure que se ejecutará una vez finalizado todo el proceso de sincronización.
 
+  
 ![](../../../docs_assets/images/zcrxlp23fxbe9YPBmRhtljHZRt9NBdG8Fw.png)
 
 ![](../../../docs_assets/images/pIpLeInOecm-t4P-ejxlHviPU4y_E98xOg.png)
 
 Para que la sincronización de vuelta se pueda llevar acabo deberemos tener en nuestro modelo de datos la sigueinte Stored Procedure pNet_offline_Sync
 
-```sql
+`
+
 Crete Procedure [dbo].[pNet_offline_sync]
 
 @SyncGUID nvarchar(max),
+
 @StoredRet nvarchar(150)
 
 as
 
+```vb
 BEGIN
 
 declare @Json nvarchar(max)
@@ -804,20 +1000,22 @@ SELECT
 
 name,
 
-Select top 1 @FieldsRET=left(S,len(s)-1) from (SELECT parent_id,replace(replace(convert(varchar(max),(SELECT convert(varchar(max),name)
+'Select top 1 @FieldsRET=left(S,len(s)-1) from (SELECT parent_id,replace(replace(convert(varchar(max),(SELECT convert(varchar(max),name)
 
 FROM @TabPropiedades A WHERE A.parent_id = B.parent_id FOR XML PATH(''name''), TYPE)),''<name>'',''''),''</name>'','','') S
 
 FROM @TabPropiedades B where parent_id in (select object_id from @TabPropiedades where parent_id ='+convert(varchar,object_id)+')) Oper' as Fields,
 
-Select distinct @IdsRET=left(S,len(s)-1) from(
+'Select distinct @IdsRET=left(S,len(s)-1) from(
+```
 
 SELECT replace(replace(convert(varchar(max),(SELECT convert(varchar(max),parent_id)
 
 FROM (select distinct parent_id from @TabPropiedades A where parent_id in (select object_id from @TabPropiedades where parent_id ='+convert(varchar,object_id)+') ) X
 
+```vb
 FOR XML PATH(''parent_id''), TYPE)),''<parent_id>'',''''),''</parent_id>'','','') S
-
+```
 ) Oper' as Ids
 
 FROM @TabPropiedades where parent_id =(select object_id FROM @TabPropiedades where parent_id is null)
@@ -826,6 +1024,7 @@ OPEN CursorPivot
 
 FETCH NEXT FROM CursorPivot INTO @name,@Fields, @Ids
 
+```vb
 declare @SqlPivot as nvarchar(max)
 
 set @sqlpivot=''
@@ -890,14 +1089,11 @@ return -1
 
 END
 
-
-```
+`
 
 Y la siguiente tabla encargada de almacenar la información que le llega de cada App y de hacer las funciones de Log Net_Offline_Sync :
 
-
-
-```sql
+`
 
 CREATE TABLE [dbo].[Net_Offline_Sync](Configurar una App Offline en Framework.md) NOT NULL,
 
@@ -931,6 +1127,7 @@ CONSTRAINT [PK_Net_Offline_Sync] PRIMARY KEY CLUSTERED
 
 GO
 
+`
 ```
 
 A partir de aquí ya solo nos quedaría crea nuestra stored procedure de procesado de la vuelta y que tendrá el nombre que hayamos puesto en la lista de sincronizaciones:
@@ -940,8 +1137,9 @@ A partir de aquí ya solo nos quedaría crea nuestra stored procedure de procesa
 
 Aquí tenemos un ejemplo de cómo podría ser esta Stored para una funcionalidad concreta:
 
+`
 
-```sql
+```vb
 Create PrOCEDURE [dbo].[pPersNet_offline_Pedidos_Efectos]
 
 @SyncGUID nvarchar(max)
@@ -977,9 +1175,11 @@ IF (SELECT object_id('tempdb..#cuentas')) IS NOT NULL BEGIN
 delete from PersWP8_Clientes where idEmpleado=@IdEmpleado
 
 IF EXISTS (select * from #cuentas where regnuevo<>0) BEGIN
+```
 
 INSERT INTO PersWP8_Clientes ([IdEmpleado] ,[IdCliente] ,[Cliente] ,[RazonSocial] ,[Direccion] ,[Ciudad] ,[CodPostal],[Nif] ,[NumTelefono] ,[E_Mail] ,[FechaAlta] ,[RecEquivalencia] ,[Padre] ,[Nuevo])
 
+```vb
 select @IdEmpleado,Idcliente, cliente,Razonsocial,Direccion,Ciudad,CodPostal,NIf,telefono,Mail,REPLACE (FechaAlta,'-',''), RecEquivalencia,case when Padre='' then Null else Padre end , 1 
 
 from #cuentas where regnuevo<>0
@@ -987,9 +1187,11 @@ from #cuentas where regnuevo<>0
 END
 
 IF EXISTS (select * from #cuentas where regnuevo=0 and regmodificado <>0) BEGIN
+```
 
 INSERT INTO PersWP8_Clientes ([IdEmpleado] ,[IdCliente] ,[Cliente] ,[RazonSocial] ,[Direccion] ,[Ciudad] ,[CodPostal],[Nif] ,[NumTelefono] ,[E_Mail] ,[FechaAlta] ,[RecEquivalencia] ,[Padre] ,[Nuevo])
 
+```vb
 select @IdEmpleado,Idcliente, Cliente,Razonsocial,Direccion,Ciudad,CodPostal,NIf,telefono,Mail,REPLACE (FechaAlta,'-',''), RecEquivalencia,case when Padre='' then Null else Padre end, 0 from #cuentas where regnuevo=0 and regmodificado <>0
 
 END
@@ -1005,13 +1207,17 @@ delete from PersWP8_Pedidos where idEmpleado=@IdEmpleado
 IF EXISTS (select * from #pedidos ) BEGIN
 
 --PRINT 'PEDIDOS'
+```
 
 INSERT INTO PersWP8_Pedidos ([IdEmpleado],[IdPedido],[IdCliente],[DescripcionPed],[IdPedidoCli],[Fecha],[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],[FechaInsertUpdate])
 
+```sql
 select @IdEmpleado,[IdPedido],[IdCliente],[DescripcionPed],[IdPedidoCli],REPLACE (Fecha,'-',''),[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],GETDATE() from #pedidos where Idplanta =''
+```
 
 INSERT INTO PersWP8_Pedidos ([IdEmpleado],[IdPedido],[IdCliente],[DescripcionPed],[IdPedidoCli],[Fecha],[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],[FechaInsertUpdate])
 
+```vb
 select @IdEmpleado,[IdPedido],IdPlanta,[DescripcionPed],[IdPedidoCli],REPLACE (Fecha,'-',''),[SeriePedido],[Descuento],[ProntoPago],[FormaPago],[IdLista],[Observaciones],GETDATE() from #pedidos where Idplanta <>''
 
 END
@@ -1027,16 +1233,18 @@ delete from PersWP8_Pedidos_Lineas where idEmpleado=@IdEmpleado
 IF EXISTS (select * from #pedidos_lineas ) BEGIN
 
 --PRINT 'PEDIDOS_LINEAS'
+```
 
 INSERT INTO PersWP8_Pedidos_Lineas ([IdEmpleado],[IdPedido],[IdLinea] ,[IdArticulo],[Descrip],[Cantidad],[Precio],[DtoLP1],[DtoLP2],[Descuento],[Observaciones],[FechaInsertUpdate])
 
+```vb
 select @IdEmpleado,[IdPedido],[IdLinea] ,[IdArticulo],[Descrip],[Cantidad],[Precio],[DtoLP1],[DtoLP2],isnull([Descuento_linea],0),[Observaciones], convert(smalldatetime,GETDATE()) from #pedidos_lineas
 
 END
 
 END
 
---LANZAR STORED PARA PROCESAR PEDIDOS
+-- LANZAR STORED PARA PROCESAR PEDIDOS
 
 EXEC @vRet=pPersWP8_ProcesarPedidos @IdEmpleado
 
@@ -1049,9 +1257,11 @@ IF (SELECT object_id('tempdb..#efectos')) IS NOT NULL BEGIN
 IF EXISTS (select * from #efectos where regnuevo<>0 or regmodificado <>0) BEGIN
 
 --PRINT 'EFECTOS'
+```
 
 Insert Into Efectos_Temporal (IdDocEfecto, FormaCobro, ImporteCobrado, FechaCobro,Sustituido,Tipo,Importe,IdDocsPadres)
 
+```vb
 select [IdDoc],formacobro,ImporteCobrado,REPLACE (FechaCobro,'-',''),sustituido,tipo,importeTotal,IdDocsPadres from #efectos where regnuevo<>0 or regmodificado<>0
 
 END
@@ -1096,10 +1306,10 @@ END CATCH
 
 END
 
-```
+`
 
 ### Modo Debug
-
+```
 
 Desde el dispositivo podemos lanzar el modo Debug manteniendo pulsada la barra administración del menú unos 5 segundos.
 

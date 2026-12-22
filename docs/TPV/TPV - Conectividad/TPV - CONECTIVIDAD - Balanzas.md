@@ -2,9 +2,11 @@
 
 Con el objetivo de ampliar el área de conectividad de AHORA TPV, desde la versión 4.4.2200, se implementa la funcionalidad de conectar el dispositivo balanza. Desde la versión 4.4.2300 hotfix 32 se amplía la funcionalidad para poder trabajar con secciones y con balanzas concretas de Dibal y scale connector.
 
-![](../../docs_assets/images/Et1vKTBHj7nq9y1xqDqe64z1UZCXG8aAew.png)
+<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 50.0000%;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043270906826" src="../../../docs_assets/images/Et1vKTBHj7nq9y1xqDqe64z1UZCXG8aAew.png" style='box-sizing: border-box; border: 0px; vertical-align: top; position: relative; max-width: 100%; cursor: pointer; padding: 0px 1px; margin: 5px auto; display: block; float: none; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px;  text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; width: auto;'/></td><td dir="ltr" style="width: 50.0000%;"><img class="fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043270906878" src="../../../docs_assets/images/L2iSasjk-2xwRWYzL4yPU6j6MZrKOtlDCw.png" style='box-sizing: border-box; border: 0px; vertical-align: top; position: relative; max-width: 100%; cursor: pointer; padding: 0px 1px; margin: 5px auto 5px 0px; display: block; float: none; text-align: left; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px;  text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; width: auto;'/> </td></tr></tbody></table>
 
-![](../../docs_assets/images/L2iSasjk-2xwRWYzL4yPU6j6MZrKOtlDCw.png)
+ 
+
+  
 
 NOTA:
 
@@ -50,14 +52,11 @@ Ahora solo queda configurar el software TPV para recibir e interpretar los datos
 
 En este menú podremos realizar cinco procesos:
 
-![](../../docs_assets/images/aCTpWwqcDmnLP8xCvfGHaYmQZrHt23-9Jw.png)
+<table class="fr-no-borders" style="width: 95%; margin-right: calc(5%);"><tbody><tr><td dir="ltr" style="width: 44.3593%;"><img class="fr-fic fr-fil fr-dib" data-attachment="[object Object]" data-id="2043201595961" src="../../../docs_assets/images/aCTpWwqcDmnLP8xCvfGHaYmQZrHt23-9Jw.png" style="width: auto;"/></td><td style="width: 55.6407%;"><ul style="margin-left: 47px;"><li style="margin-bottom: 8pt;"><span style="color: rgb(0, 0, 0);">Nueva balanza: para agregar una nueva configuración al sistema.</span></li><li style="margin-bottom: 8pt;"><span style="color: rgb(0, 0, 0);">Modificar balanza: donde podremos modificar la configuración guardada anteriormente.</span></li><li style="margin-bottom: 8pt;"><span dir="ltr" style="color: rgb(0, 0, 0);">Selección de balanza: donde podremos elegir con que configuración de balanza va a trabajar el TPV.</span></li><li style="margin-bottom: 8pt;"><span dir="ltr" style="color: rgb(0, 0, 0);">Eliminar balanza: donde podremos eliminar  la configuración guardada anteriormente.</span></li><li style="margin-bottom: 8pt;"><span dir="ltr"><font dir="ltr">Mantenimiento de secciones: donde debemos establecer qué familias y/o artículos se asignarán a cada sección para ser establecidas, posteriormente, a las balanzas. Disponible desde la versión 4.4.2300 h 32</font></span></li></ul><br/></td></tr></tbody></table>
 
-- Nueva balanza: para agregar una nueva configuración al sistema.
-- Modificar balanza: donde podremos modificar la configuración guardada anteriormente.
-- Selección de balanza: donde podremos elegir con que configuración de balanza va a trabajar el TPV.
-- Eliminar balanza: donde podremos eliminar  la configuración guardada anteriormente.
-- Mantenimiento de secciones: donde debemos establecer qué familias y/o artículos se asignarán a cada sección para ser establecidas, posteriormente, a las balanzas. Disponible desde la versión 4.4.2300 h 32
+ 
 
+  
 
 #### Mantenimiento de secciones
 
@@ -68,6 +67,8 @@ Una sección es la agrupación de familias y/o artículos que se asignarán a ca
 Esta opción está disponible desde la versión 4.4.2300 hotfix 32. Las versiones previas no tenían secciones de balanzas. 
 
  * IMPORTANTE : Antes de configurar la balanza es necesario establecer las secciones dentro de la tienda. 
+
+ *
 
 Para ello, pulsaremos en el icono Mantenimiento de secciones del menú balanzas.
 
@@ -142,6 +143,7 @@ Para dar de alta una nueva balanza, accede al menú de configuración y desplieg
 
 [TPV - CONECTIVIDAD - Características DIBAL Scale conector ](TPV%20-%20CONECTIVIDAD%20-%20Características%20DIBAL%20CS1200.md)
 
+ *
 
 En ambos casos, debemos indicar:
 
@@ -174,6 +176,7 @@ Si hay algún problema con la conexión, saldrá un mensaje notificándolo:
 
 En caso de no recibir dato alguno es probable que el puerto no sea correcto por lo que, si no sabemos con exactitud el puerto, podemos revisarlo en el administrador de dispositivos de Windows.
 
+ *
 
 Para acceder al administrador de dispositivos de Windows, hay que abrir el panel de control o realizar una búsqueda rápida de “administrador de dispositivos” desde la barra de búsqueda de Windows (1) , pulsar sobre el resultado (2) y buscar Puertos (COM) en el listado de dispositivos (3).![](../../docs_assets/images/WC-SN453Vd8mXrlVkPLcPxjeIYqHLvQjzg.png)  
 
@@ -234,11 +237,14 @@ Si el puerto no se ha establecido correctamente, una notificación nos lo habrá
 Para seleccionar una balanza, pulsar sobre la opción de menú 'Selección de balanza', que se encuentra tanto en el menú Caja como en el menú Configuración
 
   
-![](../../docs_assets/images/70-5vxmClccIOhhFeFqhfqrJEBn-vtepnQ.png)
 
-![](../../docs_assets/images/bGOhQAuDWESXggcph9roMirGuqA0r8w0Rg.png)
+<table style="width: 100%; border: 0px;"><tbody><tr><td style="width: 50%; border: 0px; vertical-align: top;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043201012323" src="../../../docs_assets/images/70-5vxmClccIOhhFeFqhfqrJEBn-vtepnQ.png" style="width: auto;"/></td><td dir="ltr" style="width: 50.0000%; border: 0px;"><img class="fr-fic fr-dib fr-bordered" data-attachment="[object Object]" data-id="2043201597234" src="../../../docs_assets/images/bGOhQAuDWESXggcph9roMirGuqA0r8w0Rg.png" style="width: auto;"/></td></tr></tbody></table>
 
+ 
 
+  
+
+  
 
 En la selección de balanza se abre una ventana con un desplegable, en la que aparecen las configuraciones guardadas para esa caja. En este selector se puede establecer la balanza activa de la caja, o desactivar (versión 4.4.2400.92 o superiores) la existente si se opta por el valor "Sin selección"
 
@@ -254,6 +260,7 @@ En la selección de balanza se abre una ventana con un desplegable, en la que ap
 
 Hasta la versión 4.4.2400.92 , para desactivar la balanza era necesario entrar como administrador en el mantenimiento de balanzas y desmarcar el check "activo" de la balanza activa. A partir de esta versión se puede llevar a cabo la desactivación desde el selector de balanzas accesible por cualquier usuario.
 
+ *
 
 #### Eliminar Balanza
 
@@ -314,6 +321,7 @@ Desde la v.4.4.2200.3 para visualizar este botón es necesario tener activado el
 
 Desde la v.4.4.2200.32. además es necesario que la caja activa tenga ese artículo o su familia en la sección definida. Si la balanza se creó antes de actualizar a dicho hotfix y no se le ha asignado una sección, saldrá el botón de pesar en todos los artículos hasta que se defina la sección.
 
+ *
 
   
 
@@ -382,3 +390,5 @@ Las balanzas requerirán ser configuradas para su uso en la TPV, las configuraci
  * NOTAS:
 
 La configuración del "Protocolo RS232" deberá hacerse sobre la balanza, y la forma de aplicar los cambios estará detallada en su manual.
+
+ *

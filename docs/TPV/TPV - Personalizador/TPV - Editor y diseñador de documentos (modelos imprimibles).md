@@ -27,6 +27,8 @@ Una vez activado, desde el menú del personalizador (1) accedemos a la sección 
 
  * IMPORTANTE: El documento originado con el diseñador se va gestionar como cualquier otro modelo. La única diferencia entre un modelo y un documento es que este último va a ser imprimible.
 
+ *
+
 ## Estructura del diseñador
 
   
@@ -52,9 +54,7 @@ A continuación se explican las distintas secciones en forma de desplegable que 
 
   
 
-Si desplegamos los modelos disponibles, actualmente podemos encontrar la factura simplificada dentro de los modelos estándar, esta puede ser utilizada como modelo base para personalizarla al igual que muchos modelos de la aplicación.
-
-![](../../docs_assets/images/epCI2NJb_T_6x_sJ0LbH57fzBbSg4GHpeg.png)
+Si desplegamos los modelos disponibles, actualmente podemos encontrar la factura simplificada dentro de los modelos estándar, esta puede ser utilizada como modelo base para personalizarla al igual que muchos modelos de la aplicación.![](../../docs_assets/images/epCI2NJb_T_6x_sJ0LbH57fzBbSg4GHpeg.png)
 
   
 NOTA: El resto de modelos de documentos se irán integrando mediante entregas semanales según nuestra política de liberación de versiones.
@@ -187,6 +187,8 @@ Al pulsar sobre la opción configuración, se abre una ventana con la configurac
 
  * NOTA: Para conocer como utilizar las condiciones, puedes consultar el siguiente artículo [TPV condiciones](TPV%20-%20Condiciones.md).
 
+ *
+
 ## Novedades 4.4.2400.72: Bordes
 
   
@@ -295,6 +297,8 @@ Al guardar estos cambios pulsando el botón guardar de la parte inferior, se gen
 
  * IMPORTANTE: El documento estándar de factura simplificada cumple con la normativa legal vigente, mostrando todos los datos requeridos en dicha normativa. La Empresa se exime de cualquier tipo de responsabilidad originado por la eliminación o manipulación de algún campo requerido en esta normativa.
 
+ *
+
 ### Ejemplo 3 clonar documento
 
   
@@ -370,6 +374,8 @@ Abre una ventana para introducir el origen de datos nuevo. Se rellenará de la s
 ![](../../docs_assets/images/bYJ8TBvPhJIACd4VZz39EsLTQDd21gxKZg.png)
 
  * NOTA: Para saber mas acerca de los orígenes de datos consulta el siguiente artículo [TPV - Orígenes de datos](TPV%20-%20Orígenes%20de%20datos.md).
+
+ *
 
 Si ya se ha definido un origen de datos y se quieres visualizar o modificar, se pulsa sobre el icono con forma de pieza de puzzle.
 

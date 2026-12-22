@@ -2,9 +2,12 @@
 
 Los tipos de gastos permiten realizar movimientos de entrada y salida en la caja. 
 
+  
 
-NOTA:
-Si se trabaja con multiempresa y multi delegación, los tipos de gastos deben estar incluidos para todas las delegaciones.
+    
+    
+    NOTA:
+    Si se trabaja con multiempresa y multi delegación, los tipos de gastos deben estar incluidos para todas las delegaciones.
 
   
 

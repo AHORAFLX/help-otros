@@ -146,6 +146,8 @@ También se podrá añadir la cantidad de billetes o monedas contados de forma m
 
  * NOTA : desde la versión 5.0.0.20 , si el plan contable es diferente al Español y, por tanto, la moneda diferente al euro, la visualización del monedero cambia mostrando imágenes genéricas de billetes y monedas. Adicionalmente, si en los datos de carga inicial del plan contable están configuradas las monedas del plan, estas sustituirán a los billetes/monedas de Euro y sus valores por defecto (500€, 200€, etc)
 
+ *
+
   
 
 Para editar de forma rápida los billetes o monedas, pulsaremos haciendo click sobre sobre la línea de la parte derecha, o sobre el icono del billete o moneda que queramos editar, quedando éste seleccionado de forma automática y facilitando así su edición.

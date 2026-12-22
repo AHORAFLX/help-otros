@@ -14,7 +14,9 @@ Para habilitarlo, será suficiente con activarlo desde la ventana de configuraci
 
  * NOTA
 
-Si el desplegable Segundo visor no está vacío o con la opción sin selección, el visor de pantalla no se mostrará aunque esté activado.
+Si el desplegable Segundo visor no está vacío o con la opción sin selección , el visor de pantalla no se mostrará aunque esté activado.
+
+ *
 
 Una vez configurado, bastará con iniciar sesión, siempre que se tenga un segundo monitor conectado, en este aparecerá una ventana con la siguiente apariencia:
 
@@ -44,4 +46,4 @@ Si se elimina el elemento "slider publicitario" y se sustituye con una imagen o 
 
   
 
-Desde la versión 5.0.0.8 , se incluye un mantenimiento para poder colocar imágenes en la ventana secundaria. Consultar el siguiente artículo TPV - Mantenimiento del slider publicitario.
+Desde la versión 5.0.0.8 , se incluye un mantenimiento para poder colocar imágenes en la ventana secundaria. Consultar el siguiente artículo [TPV - Mantenimiento del slider publicitario](../TPV%20-%20Personalizador/TPV%20-%20Mantenimiento%20del%20slider%20publicitario.md).

@@ -26,6 +26,7 @@ En caso de tener seleccionado un cliente de crédito, salen las formas de pago q
 
 En caso de tener el parámetro TPV_USAR_DATOS_ECONOMICOS desactivado (OFF), la forma de pago del cliente de crédito saldrá pero al seleccionarla dará error ya que no se encuentra asociada a la caja. Este parámetro es de control para no permitir usar los datos económicos del cliente.
 
+ *
 
 ![](../../docs_assets/images/VexNrL_LG9f3NmYLyunXXdZEV5ef1bnyBg.png)
 
@@ -33,6 +34,7 @@ En caso de tener el parámetro TPV_USAR_DATOS_ECONOMICOS desactivado (OFF), la f
 
  * NOTA: Si hay mas de tres formas de pago, aparece una barra de desplazamiento y unas flechas a ambos lados, para poder ver las formas de pago que no caben en la pantalla.
 
+ *
 
 ![](../../docs_assets/images/-6nJxnrjVISojXRvsglwa3Yi857Wtumr8g.png)
 

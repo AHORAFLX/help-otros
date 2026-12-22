@@ -3,9 +3,8 @@
 Una vez recibida la licencia desde el área de administración, dispondremos de la misma en un archivo de tipo pdf normalmente. El documento que contiene nuestra licencia tiene el aspecto que se muestra en la imagen a continuación.
 
   
-![](../../../docs_assets/images/4yviTYlRJ-vnuc6x3WC5TT4TIbl6diStaA.png)
 
-![](../../../docs_assets/images/BrKbgqsW1YADRbx8JUQrTgGdGBtMWHdVBA.png)
+<table class="fr-no-borders" style="width: 100%;"><tbody><tr><td style="width: 33.7816%;"><img class="fr-fic fr-dii fr-bordered" data-fileid="2043032591031" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043032591031/original/4yviTYlRJ-vnuc6x3WC5TT4TIbl6diStaA.png?1562756556" data-uniquekey="1562756520499" src="../../../docs_assets/images/4yviTYlRJ-vnuc6x3WC5TT4TIbl6diStaA.png" style="width: 333px;"/><br/></td><td style="width: 66.1393%;"><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><img class="fr-fic fr-dib fr-bordered" data-fileid="2043032591041" data-filelink="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043032591041/original/BrKbgqsW1YADRbx8JUQrTgGdGBtMWHdVBA.png?1562756561" data-uniquekey="1562756520499" src="../../../docs_assets/images/BrKbgqsW1YADRbx8JUQrTgGdGBtMWHdVBA.png" style="width: 463px;"/></td></tr></tbody></table>
 
  
 

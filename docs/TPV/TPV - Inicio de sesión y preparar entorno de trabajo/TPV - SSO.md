@@ -6,9 +6,12 @@ En la versión 5.0.0.64 se publica el inicio de sesión único o SingleSing-On (
 
 Hasta este hotfix, la única forma de realizar un login válido en Ahora TPV era con un empleado y contraseña de Ahora ERP, con usuario de base de datos asociado al mismo. Con el nuevo método de autenticación, siempre que la organización esté dada de alta en Ahora Business Hub y tenga habilitado el SSO, se podrá acceder de forma rápida a los módulos y aplicaciones compatibles con un único login.
 
+  
 
-IMPORTANTE:
-Para hacer uso de la funcionalidad de autenticación por SSO la organización debe de estar registrada y tener publicadas las aplicaciones a las que se concede acceso, así como haber configurado la base de datos con los parámetros de conexión a Ahora SSO desde el ERP.
+    
+    
+    IMPORTANTE:
+    Para hacer uso de la funcionalidad de autenticación por SSO la organización debe de estar registrada y tener publicadas las aplicaciones a las que se concede acceso, así como haber configurado la base de datos con los parámetros de conexión a Ahora SSO desde el ERP.
 
   
 

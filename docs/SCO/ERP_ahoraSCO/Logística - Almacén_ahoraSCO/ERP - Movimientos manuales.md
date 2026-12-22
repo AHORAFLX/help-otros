@@ -28,7 +28,7 @@ La principal diferencia, reside en que podemos elegir que tipo de movimiento nec
 
   
 
-Una vez elegido el tipo de movimiento, en la grid superior indicaremos el artículo y la cantidad a mover. En la parte inferior definiremos el detalle del movimiento, escogiendo el almacén, ubicación, lote o número de serie sobre el que se va a realizar el movimiento. Al igual que veríamos en un detalle de movimientos generado por cualquier documento.
+Una vez elegido el tipo de movimiento, en la grid superior indicaremos el artículo y la cantidad a mover. En la parte inferior definiremos el detalle del movimiento, escogiendo el almacén, ubicación, lote o número de serie sobre el que se va a realizar el movimiento. Al igual que veríamos en un [detalle de movimientos](ERP%20-%20Detalle%20de%20movimientos.md) generado por cualquier documento.
 
   
 

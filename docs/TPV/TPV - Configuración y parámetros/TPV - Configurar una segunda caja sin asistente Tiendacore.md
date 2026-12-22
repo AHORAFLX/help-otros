@@ -139,6 +139,8 @@ Si el tipo de efecto Contado no tiene una subcuenta indicada en el cierre de caj
 
 Además la forma de pago contado siempre tiene que tener marcado el check Es contado, en caso de desactivar este check, se producirá un error en el cierre de caja.
 
+ *
+
 Es importante revisar que las formas de pago y los tipos de efectos asociadas a las mismas, estén debidamente configuradas. Una forma de pago asociada a caja que no se considere como contado debería, obligatoriamente, generar un efecto en cartera. En caso contrario se tendría una configuración por la que el movimiento de cobro no entraría ni como efectivo en caja, ni como efecto pendiente de cobro en cartera, con lo que el importe no se registraría y podría generar inconsistencias en la cartera y los apuntes contables.
 
   
@@ -178,6 +180,8 @@ Si ya existe una apertura, el sistema lo detecta e informa mediante un mensaje.
  * IMPORTANTE
 
 Las opciones "Motivos de no venta y preguntas comerciales" no están disponibles en AHORA TPV.
+
+ *
 
   
 
@@ -246,7 +250,7 @@ Cada uno de los campos y elementos de la captura anterior se explican en la sigu
   * Cliente : cliente de contado asociado a las ventas de esa caja.
   * Empleado : empleado asociado a la caja, imprescindible para trabajar con la TPV.
   * Moneda : la moneda con la que se trabajará en la aplicación.
-  * Checks; Modificar empleado, empleado asociado a login: son utilizados para realizar el cambio rápido de empleado. Consulta el artículo [_TPV - Multiusuario_](../TPV%20-%20Inicio%20de%20sesión%20y%20preparar%20entorno%20de%20trabajo/TPV%20-%20Multiusuario.md) para ampliar información.
+  * Checks; Modificar empleado, empleado asociado a login: son utilizados para realizar el cambio rápido de empleado. Consulta el artículo [_TPV - Multiusuario_](../TPV%20-%20Inicio%20de%20sesión%20y%20preparar%20entorno%20de%20trabajo/TPV%20-%20Multiusuario.md) __ para ampliar información.
 
   
 
@@ -364,6 +368,8 @@ Los modelos no se cambiarán nunca en instalaciones ya existentes. Si alguien qu
   
 
 ![](../../docs_assets/images/XM6CuNhtE6fAjDI_DMtIFHsKISJp2WxvJQ.png)
+
+ *
 
   
 

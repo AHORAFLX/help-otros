@@ -15,6 +15,7 @@ En este artículo se enumeran las opciones disponibles en el menú de la aplicac
   * Gestión de cobros
   * Deshacer último cierre
   * Abrir cajón
+  *   
 
 ![](../../docs_assets/images/MfVnK891Y5jSCIj3DrR-3vapYoakLF3bJg.png)
 

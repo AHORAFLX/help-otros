@@ -16,3 +16,5 @@ Desde la versión 4.4.2300 Hotfix 20 , la tabla líneas que se visualiza en la T
   
 
  * NOTA : Para evitar el descuadre de 1 céntimo, es necesario configurar la tarifa a PVP correctamente así como seguir unos pasos que se explican en el [siguiente artículo.](TPV%20-%20ERP%20-%20Evitar%20descuadre%20de%201%20céntimo%20y%20mostrar%20los%20precios%20a%20PVP.md)
+
+ *

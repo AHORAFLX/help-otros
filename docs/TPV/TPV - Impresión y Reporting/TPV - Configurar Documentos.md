@@ -12,12 +12,10 @@ Con el diseñador también se incorporan nuevos conceptos y funcionalidades impo
 
 Para conocer en detalle estas nuevas funcionalidades consulta los artículos:
 
-  * [TPV - Editor y diseñador de documentos (modelos imprimibles)](../TPV%20-%20Personalizador/TPV%20-%20Editor%20y%20diseñador%20de%20documentos%20(modelos%20imprimibles).md)
+  * [TPV - Editor y diseñador de documentos (modelos imprimibles)](../TPV%20-%20Personalizador/TPV%20-%20Editor%20y%20diseñador%20de%20documentos%20(modelos%20imprimibles).md).md).md).md).md).md).md).md).md)
   * [TPV - Orígenes de datos](../TPV%20-%20Personalizador/TPV%20-%20Orígenes%20de%20datos.md) 
-  * [TPV - Condiciones](../TPV%20-%20Personalizador/TPV%20-%20Condiciones.md).
-  
-IMPORTANTE
-El documento originado con el diseñador se va gestionar como cualquier otro modelo. La única diferencia entre un modelo y un documento es que este último va a ser imprimible
+  * [TPV - Condiciones](../TPV%20-%20Personalizador/TPV%20-%20Condiciones.md).IMPORTANTE
+    El documento originado con el diseñador se va gestionar como cualquier otro modelo. La única diferencia entre un modelo y un documento es que este último va a ser imprimible
 
   
 
@@ -83,12 +81,14 @@ Los listados disponibles son:
 
   
 
-En la [sección del Personalizador- >diseñador](../TPV%20-%20Personalizador/TPV%20-%20Editor%20y%20diseñador%20de%20documentos%20(modelos%20imprimibles).md), se explica con mas detalle el uso de esta herramienta y se pueden visualizar casos de uso.
+En la [sección del Personalizador- >diseñador](../TPV%20-%20Personalizador/TPV%20-%20Editor%20y%20diseñador%20de%20documentos%20(modelos%20imprimibles).md).md).md).md).md).md).md).md).md), se explica con mas detalle el uso de esta herramienta y se pueden visualizar casos de uso.
 
+  
 
-
-IMPORTANTE
-En caso de trabajar en modo albarán, si se recibe este error es debido a que no se ha cambiado el modelo AHOR en el listado correspondiente al ticket.
+    
+    
+    IMPORTANTE
+    En caso de trabajar en modo albarán, si se recibe este error es debido a que no se ha cambiado el modelo AHOR en el listado correspondiente al ticket.
 
   
 
