@@ -1,3 +1,0 @@
-# FAQ - TPV - No puedo emitir una factura al cliente contado
-
-Si al actualizar una factura que viene desde un ticket de TPV , AHORA ERP te indica que no se puede actualizar porque el cliente no tiene NIF, es debido a que Legalmente para emitir facturas simplificadas no es requerido identificar al cliente , pero en AHORA ERP es necesario ponerle un CIF para realizar el proceso de facturación. Normalmente el cliente contado (genérico o de la calle) tiene un CIF inventado tal como 1111111-C o el propio CIF de la empresa.

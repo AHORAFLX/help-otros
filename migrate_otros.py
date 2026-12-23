@@ -4,7 +4,6 @@ migrate_otros.py
 Wrapper específico para descargar en un solo flujo los productos:
 - OTROS
 - SC0
-- TPV
 
 Notas:
 - "SCO" en la petición se corresponde con el producto "SC0" en la BDD.
@@ -24,7 +23,7 @@ import sys
 from pathlib import Path
 
 
-PRODUCTS = ["OTROS", "SC0", "TPV"]
+PRODUCTS = ["OTROS", "SC0"]
 
 
 def build_base_cmd(args: argparse.Namespace, script_path: Path, product: str) -> list[str]:
@@ -46,7 +45,7 @@ def build_base_cmd(args: argparse.Namespace, script_path: Path, product: str) ->
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Descarga OTROS + SC0 + TPV reutilizando migrate.py."
+        description="Descarga OTROS + SC0 reutilizando migrate.py."
     )
     parser.add_argument(
         "--connection-string",
@@ -73,7 +72,7 @@ def main() -> int:
     script_path = Path(__file__).resolve().parent / "migrate.py"
 
     print("================================================================")
-    print(" Lanzando migrate.py específico para OTROS + SC0 + TPV en bloque ")
+    print(" Lanzando migrate.py específico para OTROS + SC0 en bloque ")
     print("================================================================")
     print(f"[*] Output: {Path(args.output_dir).resolve()}")
     print(f"[*] Productos: {', '.join(PRODUCTS)}")
